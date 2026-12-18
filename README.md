@@ -1,48 +1,55 @@
 <p align="center">
   <img src="docs/media/resonantlab.svg" width="100%" alt="ReasonantLab"><br>
-  <img src="docs/media/concert.jpg" width="100%" alt="仿真音乐厅舞台上的机器人乐团">
+  <img src="docs/media/concert.jpg" width="100%" alt="A robot ensemble on a simulated concert stage">
 </p>
 
-<p align="center"><b>面向机器人演奏的物理乐器仿真库</b></p>
+<p align="center"><b>A library of physically modeled instruments for robotic performance</b></p>
 
-<p align="center"><a href="#乐器图鉴">乐器图鉴</a> &nbsp;·&nbsp; <a href="#快速开始">快速开始</a> &nbsp;·&nbsp; <a href="README.en.md">English</a></p>
+<p align="center"><a href="#instrument-library">Instrument library</a> &nbsp;·&nbsp; <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">中文</a></p>
 
-## 从动作到声音
+## From motion to sound
 
-拨弦、运弓、敲击和吹奏，都是向乐器传递能量的方式。ReasonantLab 根据机器人动作产生的接触力或吹奏时的气流变化，计算琴弦、鼓膜、音条或空气柱的振动，生成声音。
+Plucking, bowing, striking and blowing all transfer energy to an instrument. ReasonantLab uses contact forces from a robot’s movements or changes in airflow to model how strings, membranes, bars and air columns vibrate and produce sound.
 
-触弦的位置、落槌的力度和吹奏时的气流速度都会影响起音和音色。乐器的尺寸、材料和张力影响音高，琴体与管腔的共鸣让某些频率更突出，阻尼影响余音的长短。
+Changing the point of contact, applied force or air speed shapes the attack and timbre. Dimensions, materials and tension influence pitch. Resonance brings out particular frequencies, and damping affects how long a note rings out.
 
 <p align="center">
-<a href="catalog/violin/README.md" title="小提琴 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/violin.jpg"><img src="docs/media/octet/violin.gif" width="24%" alt="小提琴"></picture></a>
-<a href="catalog/viola/README.md" title="中提琴 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/viola.jpg"><img src="docs/media/octet/viola.gif" width="24%" alt="中提琴"></picture></a>
-<a href="catalog/cello/README.md" title="大提琴 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/cello.jpg"><img src="docs/media/octet/cello.gif" width="24%" alt="大提琴"></picture></a>
-<a href="catalog/harp/README.md" title="竖琴 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/harp.jpg"><img src="docs/media/octet/harp.gif" width="24%" alt="竖琴"></picture></a><br>
-<a href="catalog/classical_guitar/README.md" title="古典吉他 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/guitar.jpg"><img src="docs/media/octet/guitar.gif" width="24%" alt="古典吉他"></picture></a>
-<a href="catalog/electric_bass/README.md" title="电贝斯 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/bass.jpg"><img src="docs/media/octet/bass.gif" width="24%" alt="电贝斯"></picture></a>
-<a href="catalog/marimba/README.md" title="马林巴 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/marimba.jpg"><img src="docs/media/octet/marimba.gif" width="24%" alt="马林巴"></picture></a>
-<a href="catalog/grand_piano/README.md" title="三角钢琴 · 查看乐器"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/piano.jpg"><img src="docs/media/octet/piano.gif" width="24%" alt="三角钢琴"></picture></a>
+<a href="catalog/violin/README.md" title="Violin · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/violin.jpg"><img src="docs/media/octet/violin.gif" width="24%" alt="Violin"></picture></a>
+<a href="catalog/viola/README.md" title="Viola · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/viola.jpg"><img src="docs/media/octet/viola.gif" width="24%" alt="Viola"></picture></a>
+<a href="catalog/cello/README.md" title="Cello · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/cello.jpg"><img src="docs/media/octet/cello.gif" width="24%" alt="Cello"></picture></a>
+<a href="catalog/harp/README.md" title="Harp · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/harp.jpg"><img src="docs/media/octet/harp.gif" width="24%" alt="Harp"></picture></a><br>
+<a href="catalog/classical_guitar/README.md" title="Classical guitar · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/guitar.jpg"><img src="docs/media/octet/guitar.gif" width="24%" alt="Classical guitar"></picture></a>
+<a href="catalog/electric_bass/README.md" title="Electric bass · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/bass.jpg"><img src="docs/media/octet/bass.gif" width="24%" alt="Electric bass"></picture></a>
+<a href="catalog/marimba/README.md" title="Marimba · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/marimba.jpg"><img src="docs/media/octet/marimba.gif" width="24%" alt="Marimba"></picture></a>
+<a href="catalog/grand_piano/README.md" title="Grand piano · Instrument details"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/octet/piano.jpg"><img src="docs/media/octet/piano.gif" width="24%" alt="Grand piano"></picture></a>
 </p>
 
-## 乐器图鉴
+## Instrument library
 
-乐器库收录 **72 件乐器**，分为 **7 类**。每件乐器都可以独立加载，`.usdz` 文件包含几何、材质和碰撞体。G1 和 H2 机器人的连杆与关节由 `.urdf` 文件描述。
+The library contains **72 instruments across seven families**. Each instrument loads independently from a `.usdz` file containing its geometry, materials and collision shapes. The G1 and H2 robots use `.urdf` files to describe their links and joints.
 
-| 类别 | 件数 | 代表乐器 |
+<p align="center">
+<a href="catalog/README.md"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/instruments.png">
+  <img src="docs/media/instruments.gif" width="100%" alt="72 instruments in rotation. Open the instrument catalog.">
+</picture></a>
+</p>
+
+| Family | Instruments | Examples |
 | :--- | ---: | :--- |
-| [拉弦](catalog/families/bowed.md) | 8 | 小提琴、大提琴、二胡 |
-| [拨弦与击弦](catalog/families/plucked.md) | 12 | 古典吉他、琵琶、竖琴 |
-| [键盘与自由簧](catalog/families/keys.md) | 8 | 三角钢琴、手风琴、口琴 |
-| [气鸣](catalog/families/winds.md) | 16 | 长笛、单簧管、葫芦丝 |
-| [铜管](catalog/families/brass.md) | 4 | 小号、圆号、长号 |
-| [鼓与打击](catalog/families/percussion.md) | 17 | 定音鼓、镲、三角铁 |
-| [条板与钟](catalog/families/bars.md) | 7 | 马林巴、颤音琴、管钟 |
+| [Bowed strings](catalog/families/bowed.md) | 8 | Violin, cello, erhu |
+| [Plucked and struck strings](catalog/families/plucked.md) | 12 | Classical guitar, pipa, harp |
+| [Keyboards and free reeds](catalog/families/keys.md) | 8 | Grand piano, accordion, harmonica |
+| [Winds](catalog/families/winds.md) | 16 | Flute, clarinet, hulusi |
+| [Brass](catalog/families/brass.md) | 4 | Trumpet, horn, trombone |
+| [Drums and percussion](catalog/families/percussion.md) | 17 | Timpani, cymbals, triangle |
+| [Bars and bells](catalog/families/bars.md) | 7 | Marimba, vibraphone, tubular bells |
 
-在本地打开 `catalog/gallery.html`，可逐件滑动查看特写或自动轮播。
+For manual controls and alternate views, open `catalog/gallery.html` in a local checkout.
 
-## 快速开始
+## Quick start
 
-用 Python 3.12 在 CPU 上运行单弦和敲击实验，无需安装 Isaac Sim。
+Run the string and impact experiments on a CPU with Python 3.12. No Isaac Sim installation is required.
 
 ```bash
 python3 -m venv .venv

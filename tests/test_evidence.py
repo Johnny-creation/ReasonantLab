@@ -37,7 +37,7 @@ def test_concert_sources():
 
 
 def test_readme_files():
-    for f in ('README.md','README.en.md','docs/performance.md','docs/octet.md'):
+    for f in ('README.md','README.zh-CN.md','docs/performance.md','docs/octet.md'):
         page=ROOT/f
         paths=re.findall(r'(?:\]\(|(?:href|src|srcset)=")([^)"]+)',page.read_text())
         assert paths
@@ -67,9 +67,15 @@ def test_galleries():
         assert ("../" + key + "/README.md") in family_links
         for filename in ("README.md", "front.png", "side.png", "asset.json"):
             assert (card / filename).stat().st_size > 0
-    for lang in ("README.md", "README.en.md"):
+    for lang in ("README.md", "README.zh-CN.md"):
         page = (ROOT / lang).read_text()
-        assert page.count(".gif") == 8 and ".mp4" not in page
+        assert len(re.findall(r'docs/media/octet/[^"]+\.gif', page)) == 8
+        assert page.count("docs/media/instruments.gif") == 1 and ".mp4" not in page
+        assert 'href="catalog/README.md"' in page
+        if lang == "README.md":
+            assert 'href="README.zh-CN.md">中文' in page and '## Instrument library' in page
+        else:
+            assert 'href="README.md">English' in page and '## 乐器图鉴' in page
         assert all(("catalog/families/" + f.name) in page for f in groups)
 
 
