@@ -1,0 +1,290 @@
+{
+  "violin": {
+    "seat": "violin",
+    "first": 2047,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "violin"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "bb7ffb5a440b7d0b175f77d7e3303e32d3de12b4576c3074410ba1f6e77b35c8",
+    "audio_correlation": [
+      0.9999220528576586,
+      0.9998978327232708
+    ],
+    "animation_sha256": "b93fcc3cd84f7b17e71f37dd2af63db24041022ed8d6413155b87affaf7d5600",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "violin.gif": "74392815f77fabcbacda098928cc57ef185ce9f8b2534e075864be86f4585d9d",
+      "violin.mp4": "dd44c25dd9d68e4bb1c53faed5b0c1b3217b599ef682d55078b1d38803bfbfd3",
+      "violin.jpg": "90aaee60d2ecb5dcd8857d3f39b9d890c07c5d13b1c818ccc9027dbfdbab7146"
+    }
+  },
+  "viola": {
+    "seat": "viola",
+    "first": 2358,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "viola"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "80f5a35560a6d65e31543a163b38f8b7c62ca89986da0e952cfd5bc2d05642c8",
+    "audio_correlation": [
+      0.9998346989632994,
+      0.9998520501807551
+    ],
+    "animation_sha256": "600b7ea7823ca541788c48083c7f2f120d86e675e29e93e60b19a54b636a2068",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "viola.gif": "3edd8fa76bac0e137b4bbec98c9ed5f8cd3bad8592be01fe5003cd38c73e301f",
+      "viola.mp4": "07854f9353cec5af3f807a540dce690e6deb533563123a019f5794ef737c12b8",
+      "viola.jpg": "9da725fa4b48eb49a4a11da710c6fd6b0f272a6bec18f90e73e30a2240a710d0"
+    }
+  },
+  "cello": {
+    "seat": "cello",
+    "first": 7675,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "cello"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "3db8a58f829e77fbfa606e8756ac6003ef87ba607193d9e41bc24bbaeae1693b",
+    "audio_correlation": [
+      0.999797089345863,
+      0.9998008871114566
+    ],
+    "animation_sha256": "a46b1fbdc7700995a4ee9e3062c09c20c4cb68f3c0cb166902b8175fddab06f6",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "cello.gif": "12bbf10cff705cd7754fc9ca70b99e9794cc547b50696720a5b383cc6c5a1fa3",
+      "cello.mp4": "23dba0698008c855ec9759dfd4695c47065fa473451182c4ce4ec197c7e451c1",
+      "cello.jpg": "0de5d139d263953829a07a33ad8dc3659ca722bd3406309d1bfb6a97100b73b7"
+    }
+  },
+  "harp": {
+    "seat": "harp",
+    "first": 2926,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "harp"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "813dab65c079b56cbcb6b5d77c45db05a742fe2d72b0d290c99fa7fcb97af774",
+    "audio_correlation": [
+      0.9999876287395231,
+      0.9999949432624169
+    ],
+    "animation_sha256": "112d9adea3bbe2f34630e382dcaccdb75efd1353c1b4e1454131ed3d4af83463",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "harp.gif": "3f37d7465c6f0c5d933b43d8385122dcf631c4a9ec4660b97313944073246e56",
+      "harp.mp4": "2a6f48ed595a835f6f08fdf976f6c1b37fdab13d5ead77c0a5c536aec753455b",
+      "harp.jpg": "fc5e6b23248787cd7b55f6a70f7d7cefea4068eaedfd3f7d8e782a0c67b16920"
+    }
+  },
+  "guitar": {
+    "seat": "guitar",
+    "first": 6579,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "guitar"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "51126e72321d70c75a9eb99d7625a6d21fff4c2cb5e074e3ec57060063cb6ae9",
+    "audio_correlation": [
+      0.9999784415658749,
+      0.9999819613875113
+    ],
+    "animation_sha256": "8d7614a6f90b32f812621360af17379bcac13d2ac41a115374b9f74f6d61f322",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "guitar.gif": "eeda1e6df0981d26a5d854f1274c9f1266cc402cb8deabfbcc98839eb3c346bd",
+      "guitar.mp4": "331bc5bff45715e473f14ab3b1116ad934894277a05bded850df4bd8bf390903",
+      "guitar.jpg": "d5448ceb14f0dc823e88174cc96796ad49bd3a45a3fe46635830c6a86309a82e"
+    }
+  },
+  "bass": {
+    "seat": "bass",
+    "first": 6977,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "bass"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "253b78e5f53b999bd470bfad029d552ac21e59434e389b8689ed7b628f5cc3a8",
+    "audio_correlation": [
+      0.9999266516385443,
+      0.9999141125036908
+    ],
+    "animation_sha256": "114f0361f7806ed8cbde97df33dedd2e7a3950240d61e280d8bf26d332a21833",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "bass.gif": "b44a347fb798fabb294a61555ba7a66317816a3e5d322a413e825e9abfbc4816",
+      "bass.mp4": "f5710cd9f9ae4949a9aed6976d8b21e2f14fd14704a250aef4d97cab5b8bc37f",
+      "bass.jpg": "bfb3e969c3f70abfa0b5b230d1b9b85afeb23611f0632d104d1f2357b8ce9668"
+    }
+  },
+  "marimba": {
+    "seat": "marimba",
+    "first": 5588,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "marimba"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 239,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "79bb7373b8e917e10f3f22a613b7d552d6b5ba0a29fb5d5484bab80a5b17d46d",
+    "audio_correlation": [
+      0.9990247578207198,
+      0.9999892738646085
+    ],
+    "animation_sha256": "8b483c412589b847cdf8cd063782c6bf7966221384489af24dd02c32d374384c",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "marimba.gif": "9708077e68d150981ff861c943aea6fcb17867983bac91f3a68d723e1caed069",
+      "marimba.mp4": "5e007c05a7347350fc777d83acdaa31173d237a77010921e393907ae317500c3",
+      "marimba.jpg": "8b14e3c3208e66ae1c3d8a22a71d33a19ba7b50dd4306fa741f11ce3d031787d"
+    }
+  },
+  "piano": {
+    "seat": "piano",
+    "first": 3239,
+    "fps": 48,
+    "frames": 240,
+    "max_error_frames": 0,
+    "players": [
+      "piano"
+    ],
+    "wrist_changes": {
+      "left_wrist_yaw_link": 238,
+      "right_wrist_yaw_link": 239
+    },
+    "resolution": [
+      1440,
+      1080
+    ],
+    "renderer": "Isaac Sim RTX",
+    "preview": false,
+    "subframes": 6,
+    "stem_sha256": "b5938cc77fdd7a7f288e70d5243e179a5453e94ca2ef7cb803ebd9b0dc7be493",
+    "audio_correlation": [
+      0.9999519423832511,
+      0.9999579364432455
+    ],
+    "animation_sha256": "68195884434057a0888eef42336435705bf08fb126c6f76d3f0629a48c9c1697",
+    "gif_frames": [
+      60,
+      180
+    ],
+    "files": {
+      "piano.gif": "83a3ea810463de59ec0c80c2b3b52d14883107e37ed368817f4b7077f399ce39",
+      "piano.mp4": "2562a5e7202bd32039ad70c62c94e088adba31d0377f0daa686b34b4cce2e9e6",
+      "piano.jpg": "16887f7a2aaf1770c269885afe1476c89aab1436f9f472a9a99c8599ccfdb761"
+    }
+  }
+}

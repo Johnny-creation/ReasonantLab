@@ -1,0 +1,38 @@
+{
+  "id": "tambourine",
+  "name_zh": "铃鼓",
+  "family": "鼓与打击",
+  "path": "instruments/tambourine/tambourine.usdz",
+  "bytes": 2630200,
+  "sha256": "ba5bd8f61cf7804d46ed022eb54ae3330bfcc576af3996c1938565ceef7fb106",
+  "input": "tool",
+  "engine": "skinset",
+  "mechanism_zh": "手腕 · 皮膜与木框 · 双排铃片",
+  "controls": [
+    "radius_fraction",
+    "azimuth_rad",
+    "tap_m",
+    "frame_grip_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 48,
+  "collision_prims": 84,
+  "rigid_body_prims": 1,
+  "texture_files": 6,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "拍击和摇动应分开，铃片高频不足",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "握框及掌击两条反馈路径、膜铃耦合",
+    "reference": "Versilian Studios · VCSL · Tamb1_Hit_v1_rr1_Mid.wav · v1",
+    "reference_url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v1_rr1_Mid.wav",
+    "reference_sha256": "c3546e3e40f19bb035472c6528e2331925a7ec2abd8eb4af775eb0c40d0e9833",
+    "candidate_selected": false,
+    "js48_selected": 0.746162480106962,
+    "js48_interactive": 0.7709168380404108
+  }
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "subject": "wide",
+    "first": 0,
+    "end_exclusive": 208,
+    "start_s": 0.0,
+    "lens_mm": 53.35818750654365,
+    "focus_m": 14.49564093927769,
+    "gate_m": 9.78,
+    "stop": 8.0
+  },
+  {
+    "subject": "bass",
+    "first": 208,
+    "end_exclusive": 368,
+    "start_s": 4.333333333333333,
+    "lens_mm": 40.880388950217046,
+    "focus_m": 2.509601654999435,
+    "gate_m": 2.21,
+    "stop": 5.0
+  },
+  {
+    "subject": "marimba",
+    "first": 368,
+    "end_exclusive": 688,
+    "start_s": 7.666666666666667,
+    "lens_mm": 28.581463530101974,
+    "focus_m": 2.723178330784716,
+    "gate_m": 3.43,
+    "stop": 6.3
+  },
+  {
+    "subject": "piano",
+    "first": 688,
+    "end_exclusive": 998,
+    "start_s": 14.333333333333334,
+    "lens_mm": 38.45080217664622,
+    "focus_m": 3.0547026173668943,
+    "gate_m": 2.86,
+    "stop": 5.6
+  },
+  {
+    "subject": "neck",
+    "first": 998,
+    "end_exclusive": 1128,
+    "start_s": 20.791666666666668,
+    "lens_mm": 42.46100094866463,
+    "focus_m": 0.7548622390873714,
+    "gate_m": 0.64,
+    "stop": 7.1
+  },
+  {
+    "subject": "guitar",
+    "first": 1128,
+    "end_exclusive": 1328,
+    "start_s": 23.5,
+    "lens_mm": 38.04402757970973,
+    "focus_m": 2.324912796537817,
+    "gate_m": 2.2,
+    "stop": 4.5
+  },
+  {
+    "subject": "duet",
+    "first": 1328,
+    "end_exclusive": 1648,
+    "start_s": 27.666666666666668,
+    "lens_mm": 49.39010718120059,
+    "focus_m": 4.486268068959054,
+    "gate_m": 3.27,
+    "stop": 5.6
+  },
+  {
+    "subject": "violin",
+    "first": 1648,
+    "end_exclusive": 1968,
+    "start_s": 34.333333333333336,
+    "lens_mm": 43.660179703963706,
+    "focus_m": 2.17088115750264,
+    "gate_m": 1.79,
+    "stop": 5.0
+  },
+  {
+    "subject": "viola",
+    "first": 1968,
+    "end_exclusive": 2288,
+    "start_s": 41.0,
+    "lens_mm": 45.20752042804176,
+    "focus_m": 2.2980489550921233,
+    "gate_m": 1.83,
+    "stop": 5.0
+  },
+  {
+    "subject": "cello",
+    "first": 2288,
+    "end_exclusive": 2608,
+    "start_s": 47.666666666666664,
+    "lens_mm": 39.516185615768066,
+    "focus_m": 2.1733902088672434,
+    "gate_m": 1.98,
+    "stop": 5.6
+  },
+  {
+    "subject": "piano",
+    "first": 2608,
+    "end_exclusive": 2928,
+    "start_s": 54.333333333333336,
+    "lens_mm": 41.30781674636028,
+    "focus_m": 3.281676552627511,
+    "gate_m": 2.86,
+    "stop": 5.6
+  },
+  {
+    "subject": "bars",
+    "first": 2928,
+    "end_exclusive": 3248,
+    "start_s": 61.0,
+    "lens_mm": 51.78787446263288,
+    "focus_m": 3.236742153914555,
+    "gate_m": 2.25,
+    "stop": 6.3
+  },
+  {
+    "subject": "harp",
+    "first": 3248,
+    "end_exclusive": 3568,
+    "start_s": 67.66666666666667,
+    "lens_mm": 55.36529120978317,
+    "focus_m": 3.798674146893457,
+    "gate_m": 2.47,
+    "stop": 6.3
+  },
+  {
+    "subject": "guitar",
+    "first": 3568,
+    "end_exclusive": 3730,
+    "start_s": 74.33333333333333,
+    "lens_mm": 29.135004387154467,
+    "focus_m": 1.7804724903261064,
+    "gate_m": 2.2,
+    "stop": 4.5
+  },
+  {
+    "subject": "fingers",
+    "first": 3730,
+    "end_exclusive": 3888,
+    "start_s": 77.70833333333333,
+    "lens_mm": 70.17129790873045,
+    "focus_m": 1.033077441434087,
+    "gate_m": 0.53,
+    "stop": 7.1
+  },
+  {
+    "subject": "wide",
+    "first": 3888,
+    "end_exclusive": 4208,
+    "start_s": 81.0,
+    "lens_mm": 46.98158350559994,
+    "focus_m": 12.763330185687986,
+    "gate_m": 9.78,
+    "stop": 8.0
+  },
+  {
+    "subject": "violin",
+    "first": 4208,
+    "end_exclusive": 4528,
+    "start_s": 87.66666666666667,
+    "lens_mm": 57.18155077514202,
+    "focus_m": 2.8590775387571012,
+    "gate_m": 1.8,
+    "stop": 5.0
+  },
+  {
+    "subject": "viola",
+    "first": 4528,
+    "end_exclusive": 4848,
+    "start_s": 94.33333333333333,
+    "lens_mm": 43.92884079193979,
+    "focus_m": 2.257454318474684,
+    "gate_m": 1.85,
+    "stop": 5.0
+  },
+  {
+    "subject": "harp",
+    "first": 4848,
+    "end_exclusive": 5168,
+    "start_s": 101.0,
+    "lens_mm": 61.475887828775974,
+    "focus_m": 4.217928970474352,
+    "gate_m": 2.47,
+    "stop": 6.3
+  },
+  {
+    "subject": "bass",
+    "first": 5168,
+    "end_exclusive": 5488,
+    "start_s": 107.66666666666667,
+    "lens_mm": 38.524457919222684,
+    "focus_m": 2.364973666707837,
+    "gate_m": 2.21,
+    "stop": 5.0
+  },
+  {
+    "subject": "marimba",
+    "first": 5488,
+    "end_exclusive": 5808,
+    "start_s": 114.33333333333333,
+    "lens_mm": 45.6,
+    "focus_m": 2.51,
+    "gate_m": 1.982,
+    "stop": 6.3
+  },
+  {
+    "subject": "keys",
+    "first": 5808,
+    "end_exclusive": 6128,
+    "start_s": 121.0,
+    "lens_mm": 27.0498850458137,
+    "focus_m": 0.9918291183465023,
+    "gate_m": 1.32,
+    "stop": 5.6
+  },
+  {
+    "subject": "guitar",
+    "first": 6128,
+    "end_exclusive": 6448,
+    "start_s": 127.66666666666667,
+    "lens_mm": 37.4588784357841,
+    "focus_m": 2.289153682186807,
+    "gate_m": 2.2,
+    "stop": 4.5
+  },
+  {
+    "subject": "wide",
+    "first": 6448,
+    "end_exclusive": 6768,
+    "start_s": 134.33333333333334,
+    "lens_mm": 32.695510179325936,
+    "focus_m": 8.882280265383546,
+    "gate_m": 9.78,
+    "stop": 8.0
+  },
+  {
+    "subject": "violin",
+    "first": 6768,
+    "end_exclusive": 7088,
+    "start_s": 141.0,
+    "lens_mm": 39.34948959801997,
+    "focus_m": 2.087709031450504,
+    "gate_m": 1.91,
+    "stop": 5.0
+  },
+  {
+    "subject": "harp",
+    "first": 7088,
+    "end_exclusive": 7408,
+    "start_s": 147.66666666666666,
+    "lens_mm": 41.72706581404574,
+    "focus_m": 2.4108971359226428,
+    "gate_m": 2.08,
+    "stop": 6.3
+  },
+  {
+    "subject": "cello",
+    "first": 7408,
+    "end_exclusive": 7728,
+    "start_s": 154.33333333333334,
+    "lens_mm": 38.52521712554826,
+    "focus_m": 1.8299478134635425,
+    "gate_m": 1.71,
+    "stop": 5.6
+  },
+  {
+    "subject": "violin",
+    "first": 7728,
+    "end_exclusive": 8048,
+    "start_s": 161.0,
+    "lens_mm": 38.169429182601625,
+    "focus_m": 2.1311264626952573,
+    "gate_m": 2.01,
+    "stop": 5.0
+  },
+  {
+    "subject": "bars",
+    "first": 8048,
+    "end_exclusive": 8368,
+    "start_s": 167.66666666666666,
+    "lens_mm": 51.78787446263288,
+    "focus_m": 3.236742153914555,
+    "gate_m": 2.25,
+    "stop": 6.3
+  },
+  {
+    "subject": "duet",
+    "first": 8368,
+    "end_exclusive": 8428,
+    "start_s": 174.33333333333334,
+    "lens_mm": 47.49594377659751,
+    "focus_m": 4.3142148930409405,
+    "gate_m": 3.27,
+    "stop": 5.6
+  },
+  {
+    "subject": "neck",
+    "first": 8428,
+    "end_exclusive": 8688,
+    "start_s": 175.58333333333334,
+    "lens_mm": 48.213552545436805,
+    "focus_m": 1.095519055060203,
+    "gate_m": 0.818,
+    "stop": 7.1
+  },
+  {
+    "subject": "wide",
+    "first": 8688,
+    "end_exclusive": 9008,
+    "start_s": 181.0,
+    "lens_mm": 37.53425247510664,
+    "focus_m": 11.374963736205931,
+    "gate_m": 10.91,
+    "stop": 8.0
+  },
+  {
+    "subject": "wide",
+    "first": 9008,
+    "end_exclusive": 9312,
+    "start_s": 187.66666666666666,
+    "lens_mm": 48.77022795652782,
+    "focus_m": 13.24924526152339,
+    "gate_m": 9.78,
+    "stop": 8.0
+  }
+]

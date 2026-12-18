@@ -1,0 +1,41 @@
+{
+  "id": "tom_tom",
+  "name_zh": "通鼓",
+  "family": "鼓与打击",
+  "path": "instruments/tom_tom/tom_tom.usdz",
+  "bytes": 2568925,
+  "sha256": "a65dae5ef019983b2d0ddec4e5d24bfad71e12fe682e725501546905dc40fd8b",
+  "input": "tool",
+  "engine": "skinset",
+  "mechanism_zh": "鼓棒 · 双层张膜 · 悬挂鼓身",
+  "controls": [
+    "left_radial_fraction",
+    "left_azimuth_rad",
+    "left_drop_m",
+    "right_radial_fraction",
+    "right_azimuth_rad",
+    "right_drop_m",
+    "back_press_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 66,
+  "collision_prims": 72,
+  "rigid_body_prims": 2,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "附加样本跨型号，须按实鼓规格重新配对",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "双面鼓膜分离变刚度、力与辐射投影",
+    "reference": "Philharmonia Orchestra · Sound samples · tom-toms__05_mezzo-forte_struck-singly.mp3 · mezzo-forte",
+    "reference_url": "https://raw.githubusercontent.com/skratchdot/philharmonia-samples/717b7de2bcae05e44aa8a3dde143c8d093b8f6c8/audio/percussion/tom-toms/tom-toms__05_mezzo-forte_struck-singly.mp3",
+    "reference_sha256": "e60ecec21875fcf6ff4add6b516af3b75f8e8e2ddbed29bc047bd42a97438783",
+    "candidate_selected": false,
+    "js48_selected": 0.6240618173476958,
+    "js48_interactive": 0.6347301934692802
+  }
+}

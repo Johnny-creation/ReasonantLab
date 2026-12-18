@@ -1,0 +1,10 @@
+{
+  "seat": "marimba",
+  "robot_sha": "775f19c62061256d802c0dba6df04e6b3489bf95d0a5540f014e73ea3865eee3",
+  "triangles": 292952,
+  "tested": 9312,
+  "step": 1,
+  "frames": 0,
+  "contacts": {},
+  "scope": "Reference static instrument triangle surfaces, except moving keys and displaced guitar strings. Includes touch, string or rubber-pad intersection. Excludes bow and mallets. Not signed depth."
+}

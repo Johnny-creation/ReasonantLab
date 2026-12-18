@@ -1,0 +1,65 @@
+guitar,lowest_mode_Hz,maximum_omega_dt,bound_count,bound_fields
+g01,101.34342931567757,1.212647871463136,8,top_mass top_cross top_drag back_bending back_drag air_bulk plug_mass lining
+g02,110.71805493698507,1.2605460448078474,8,top_mass top_longitudinal top_cross top_drag back_bending back_drag plug_mass lining
+g03,105.83846456731949,1.2431720253364191,8,top_mass top_longitudinal top_cross top_drag back_bending back_drag plug_mass lining
+g04,98.8059219284914,1.1191370352351924,8,top_mass top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g05,94.97951396827301,1.0298092343842087,8,top_mass top_longitudinal top_transverse top_drag back_drag air_bulk plug_mass lining
+g06,97.44585305882656,0.9919724939641859,4,back_bending back_drag plug_mass lining
+g08,101.80293507702419,1.231181672356441,9,top_mass top_longitudinal top_cross top_drag back_bending back_drag air_bulk plug_mass lining
+g09,98.65731201133644,1.1134801554758844,7,top_mass top_longitudinal top_transverse back_bending air_bulk plug_mass lining
+g10,100.77099180549581,1.1276164610018835,6,top_mass top_longitudinal top_transverse back_bending plug_mass lining
+g11,95.25939392983457,1.0075620956071005,7,top_mass top_transverse back_bending back_drag air_bulk plug_mass lining
+g12,101.5388221179469,1.2203699159461294,9,top_mass top_longitudinal top_cross top_drag back_bending back_drag air_bulk plug_mass lining
+g13,87.66177775130463,0.8181425817354546,8,top_mass top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g14,93.22051183779618,0.9758655545697016,6,top_longitudinal top_transverse top_drag back_bending back_drag air_bulk
+g15,95.71230153755684,1.0427833243311047,5,top_mass back_bending back_drag air_bulk plug_mass
+g16,94.37274950313851,0.9521287569911288,6,top_transverse top_drag back_bending back_drag air_bulk lining
+g17,98.2958477523516,1.0756631712455973,7,top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g18,91.2049054941212,0.8959986755989794,6,top_longitudinal top_drag back_bending back_drag air_bulk lining
+g19,93.9602325291676,0.9713151653647171,7,top_mass top_transverse back_bending back_drag air_bulk plug_mass lining
+g20,96.77066423303273,1.0368837769816879,8,top_longitudinal top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g21,88.55927941940466,0.9301650505241529,6,top_longitudinal top_transverse top_drag back_bending back_drag air_bulk
+g22,92.7550033439482,0.9378754840079025,7,top_mass top_longitudinal back_bending back_drag air_bulk plug_mass lining
+g23,97.3861041857068,1.1851844980729302,5,top_mass top_longitudinal back_bending back_drag air_bulk
+g24,95.8768243105407,1.088500218462752,5,top_longitudinal top_transverse back_drag air_bulk plug_mass
+g25,95.56134994634608,0.9907817619257571,5,top_cross top_transverse back_bending back_drag air_bulk
+g26,87.37981689686151,0.8276369792729741,5,top_mass top_cross back_bending back_drag air_bulk
+g27,89.77136123829456,0.8855828287170423,7,top_mass top_cross top_transverse back_bending back_drag air_bulk lining
+g28,91.9192701277958,0.8773154786413001,6,top_transverse back_bending back_drag air_bulk plug_mass lining
+g29,101.01725985207743,1.19773887866433,8,top_longitudinal top_cross top_transverse back_bending back_drag air_bulk plug_mass lining
+g31,100.24925575168656,1.1641122331771994,5,top_cross top_drag back_bending back_drag plug_mass
+g32,94.54450311209739,0.9976641412531138,7,top_mass top_transverse top_drag back_bending back_drag air_bulk lining
+g33,93.61991977130683,0.948106523187175,6,top_longitudinal back_bending back_drag air_bulk plug_mass lining
+g34,98.8216671360494,1.233317564459137,6,top_mass top_longitudinal top_cross top_drag back_bending air_bulk
+g35,102.57336667335416,1.2772707394742646,7,top_mass top_longitudinal top_cross top_drag back_bending air_bulk lining
+g36,102.46983959523352,1.2304340643086267,7,top_mass top_longitudinal top_cross back_bending back_drag plug_mass lining
+g37,101.9505545347221,1.22877781568424,7,top_longitudinal top_cross back_bending back_drag air_bulk plug_mass lining
+g38,98.31096470848736,1.1608170082258782,5,top_longitudinal top_drag back_bending back_drag air_bulk
+g39,89.90781101620722,0.8986093765460714,6,top_mass top_transverse back_bending back_drag air_bulk lining
+g40,97.95934838732583,1.0676610052656565,8,top_longitudinal top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g41,88.9854375680106,1.0059083749667845,7,top_mass top_longitudinal top_transverse top_drag back_drag air_bulk lining
+g42,97.79580787307323,0.9717661867294421,6,top_transverse top_drag back_bending back_drag plug_mass lining
+g43,102.64236898719422,1.2336888585694645,7,top_mass top_longitudinal top_cross back_bending back_drag plug_mass lining
+g44,94.58389213034866,0.9989540169105222,6,top_mass top_transverse back_bending back_drag air_bulk lining
+g45,104.40517852714169,1.2207077806525408,5,top_mass top_longitudinal top_cross back_bending lining
+g46,97.3271094983118,1.0700442334282685,8,top_mass top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g47,77.72375836207321,0.7590250030509104,7,top_mass top_cross top_transverse back_bending back_drag air_bulk lining
+g48,101.34209827032537,1.2124568103960205,8,top_mass top_longitudinal top_cross back_bending back_drag air_bulk plug_mass lining
+g49,92.31783847057088,0.8888888526457333,5,top_transverse back_bending back_drag plug_mass lining
+g50,82.78343813126858,0.8791065241798017,6,top_longitudinal top_cross top_transverse back_bending back_drag air_bulk
+g51,85.26417547722198,0.8243342732314469,7,top_mass top_cross top_transverse top_drag back_bending back_drag air_bulk
+g52,93.35443652549942,0.9467494081413932,8,top_mass top_longitudinal top_transverse top_drag back_bending back_drag plug_mass lining
+g53,101.03843131943094,1.2004797020298892,10,top_mass top_longitudinal top_cross top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g54,94.18665885044307,0.9775009770619204,9,top_mass top_longitudinal top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g55,109.74539443997267,1.1112102240267134,8,top_mass top_cross top_transverse top_drag back_bending back_drag plug_mass lining
+g56,105.46626877671402,1.2004797020295128,9,top_mass top_longitudinal top_cross top_transverse top_drag back_bending back_drag plug_mass lining
+g57,105.70819362179844,1.21545349654504,7,top_mass top_cross top_drag back_bending back_drag plug_mass lining
+g58,56.84675587309944,1.0509626398966474,7,top_mass top_cross top_transverse back_bending back_drag air_bulk plug_mass
+g59,101.79682381825914,1.1844831429443115,8,top_mass top_cross top_transverse top_drag back_bending back_drag plug_mass lining
+g60,101.47821272286589,1.2179191672533618,9,top_mass top_longitudinal top_cross top_drag back_bending back_drag air_bulk plug_mass lining
+g61,99.57978003105117,1.145714165750636,9,top_mass top_longitudinal top_transverse top_drag back_bending back_drag air_bulk plug_mass lining
+g62,100.26107509456791,1.2004797020299054,9,top_mass top_longitudinal top_cross top_transverse top_drag back_drag air_bulk plug_mass lining
+g63,105.34205650434048,1.2383728770057167,6,top_mass top_longitudinal top_cross top_drag back_bending lining
+g64,101.87041570108927,1.2339786117356246,9,top_mass top_longitudinal top_cross top_drag back_bending back_drag air_bulk plug_mass lining
+g65,94.5992495522063,0.9888821473170933,7,top_mass top_transverse back_bending back_drag air_bulk plug_mass lining
+pooled,98.35934344743006,1.1033992587997978,8,top_mass top_longitudinal top_drag back_bending back_drag air_bulk plug_mass lining

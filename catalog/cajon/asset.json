@@ -1,0 +1,39 @@
+{
+  "id": "cajon",
+  "name_zh": "卡洪鼓",
+  "family": "鼓与打击",
+  "path": "instruments/cajon/cajon.usdz",
+  "bytes": 5091274,
+  "sha256": "92d404c528c87cd978195cf75394fb5e6ab63723a29875b64c3ba427fcf7f096",
+  "input": "tool",
+  "engine": "wood",
+  "mechanism_zh": "桦木面板 · 响弦 · 箱内空气",
+  "controls": [
+    "travel_mm",
+    "along",
+    "across",
+    "hardness",
+    "snare_gap_mm"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 20,
+  "collision_prims": 59,
+  "rigid_body_prims": 0,
+  "texture_files": 6,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "试验频谱距离缩小但主峰反向偏至 138 Hz，包络距离升高",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "手掌等效惯量、面板受力与响弦间隙",
+    "reference": "Versilian Studios · VCSL · Cajon_hit1_f_rr1.wav · f",
+    "reference_url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit1_f_rr1.wav",
+    "reference_sha256": "05f56912b64f4491222a58613a25da440291135e1352683b4099bac790659c9e",
+    "candidate_selected": true,
+    "js48_selected": 0.6636617127148695,
+    "js48_interactive": 0.6636617127148695
+  }
+}

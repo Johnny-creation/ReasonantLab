@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ResonantLab · 八重奏分轨试听</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191817;color:#f6ecd9;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(920px,94%);margin:auto;padding:36px 0 20px}
+header,footer,.controls,.row,.nav{display:flex;align-items:center;gap:12px}header,footer,.nav{justify-content:space-between}
+header{margin:26px 0 18px;flex-wrap:wrap}
+.logo,h1{font-family:Georgia,serif;font-weight:400}.logo{font-size:25px;letter-spacing:-.8px}.logo i,em{color:#eab37b}
+h1{font-size:clamp(35px,6vw,58px);letter-spacing:-1px;margin:0;line-height:1.2}small,.t{color:#c0b5a6}.t{font:12px monospace;letter-spacing:1.6px}p{margin:6px 0 0;color:#beb5a7}
+button{font:inherit;cursor:pointer;color:inherit;border:1px solid #575149;background:transparent;border-radius:6px;padding:8px 15px}
+button:hover,button:focus-visible{border-color:#f6cb86}button[aria-pressed=true],#play{color:#211e1b;background:#efbd86;border-color:#efbd86}
+.controls{flex-wrap:wrap}#time{font:14px monospace;margin-left:auto}.row{padding:10px 0;border-top:1px solid #403b35}.row button{padding:5px 12px;font-size:13px}.name{width:86px;font-size:15px}.name small{display:block;font:10px monospace;letter-spacing:1.2px;color:#a89e90;text-transform:uppercase}
+#tracks{margin:20px 0 8px;border-bottom:1px solid #403b35}
+canvas{height:46px;width:1px;flex:1;cursor:crosshair;touch-action:pan-y}
+input{display:block;width:100%;accent-color:#efbc85;cursor:pointer;margin-top:14px}
+footer{margin:16px 0 0;align-items:start;gap:30px}footer small{max-width:720px}button:focus-visible{outline:2px solid #fff3ca}
+@media(max-width:560px){main{padding-top:16px}.nav .t{font-size:10px}.name{width:64px;font-size:14px}.row{gap:6px;padding:5px 0}.row button{font-size:12px;padding:6px}.row canvas{height:42px}.controls{gap:6px}button{padding:7px 10px;font-size:13px}#time{font-size:12px}footer{display:block}}
+</style></head><body><main>
+<div class="nav"><div class="logo">Resonant<i>Lab</i></div><div class="t">LISTENING ROOM &nbsp; / &nbsp; 01</div></div>
+<header><div><h1>Canon in D</h1><p>帕赫贝尔 · 八席机器人合奏</p></div><span class="t">02:56 — 03:04 &nbsp; / &nbsp; 48 kHz</span></header>
+<div class="controls"><button id="play">▶ 播放</button><button id="reset">全部声部</button><button id="loop" aria-pressed="true">循环</button><span id="time">0.00 / 8.00 s</span></div>
+<input type="range" min="0" max="8" step=".01" value="0" aria-label="播放位置">
+<div id="tracks"></div>
+<footer><small>点击「独听」分辨一个声部，点「静音」听它在合奏中的作用。可以点波形跳转。同一列对应同一时刻，各轨保留演奏混音的相对音量和声像。波形按每 20 毫秒内的峰值绘制。</small><small>完全离线 · 8 轨</small></footer>
+</main><script>
+const tracks=/*@tracks@*/[];
+const $=s=>document.querySelector(s),slider=$('input'),len=8,rate=48000;
+let solo=-1,loop=true,playing=false,ctx,offset=0,zero=0,epoch=0;
+const max=Math.max(...tracks.flatMap(t=>t.env));
+for(const [i,t] of tracks.entries()){
+ const el=document.createElement('div');el.className='row';
+ el.innerHTML='<div class="name">'+t.name+'<small>'+t.key+'</small></div><canvas width="1200" height="92"></canvas><button aria-pressed="false">独听</button><button aria-pressed="false">静音</button>';
+ $('#tracks').appendChild(el);t.cv=el.querySelector('canvas');t.cv.setAttribute('aria-label',t.name+'的振幅包络');[t.s,t.m]=el.querySelectorAll('button');
+ t.s.setAttribute('aria-label','独听'+t.name);t.m.setAttribute('aria-label','静音'+t.name);t.muted=false;
+ t.s.onclick=()=>{solo=solo===i?-1:i;t.muted=false;update()};
+ t.m.onclick=()=>{if(solo===i)solo=-1;t.muted=!t.muted;update()};
+ t.cv.onclick=e=>seek(len*e.offsetX/t.cv.clientWidth);
+}
+function update(){
+ tracks.forEach((t,i)=>{
+ t.active=!t.muted&&(solo<0||solo===i);
+ t.s.setAttribute('aria-pressed',String(solo===i));t.m.setAttribute('aria-pressed',String(t.muted));
+ if(t.bus)t.bus.gain.setTargetAtTime(+t.active,ctx.currentTime,.004);
+ });paint()
+}
+function now(){return playing?Math.max(0,ctx.currentTime-zero)%len:offset}
+function paint(){
+ const at=now();$('#time').textContent=at.toFixed(2)+' / 8.00 s';slider.value=at;
+ for(const t of tracks){
+  const g=t.cv.getContext('2d');g.clearRect(0,0,1200,92);
+  for(let j=0;j<400;j++){
+   const v=Math.max(.7,t.env[j]*44/max);
+   g.fillStyle=!t.active?'#4a4540':j/400<=at/len?'#efb97d':'#85c4b9';g.fillRect(j*3,46-v,2,2*v)
+  }g.fillStyle='#fff8df';g.fillRect(1200*at/len,0,2.2,92);
+ }
+}
+function init(){
+ ctx=new AudioContext({sampleRate:rate});
+ for(const t of tracks){
+  const buf=atob(t.data),pcm=new Int16Array(Uint8Array.from(buf,c=>c.charCodeAt(0)).buffer);
+  t.audio=ctx.createBuffer(2,pcm.length,rate);
+  for(let c=0;c<2;c++){let v=t.audio.getChannelData(c);for(let i=0;i<v.length;i++)v[i]=pcm[i]*t.gain[c]}
+  t.bus=ctx.createGain();t.bus.gain.value=+t.active;t.bus.connect(ctx.destination);
+ }
+}
+function pause(){offset=now();playing=false;epoch++;for(const t of tracks)if(t.src){t.src.stop();t.src=null}$('#play').textContent='▶ 播放';paint()}
+function start(){
+ if(offset>=len)offset=0;
+ let when=ctx.currentTime+.025;zero=when-offset;playing=true;const token=++epoch;
+ for(const t of tracks){t.src=ctx.createBufferSource();t.src.buffer=t.audio;t.src.connect(t.bus);t.src.loop=loop;t.src.start(when,offset)}
+ $('#play').textContent='Ⅱ 暂停';
+ function tick(){if(token!==epoch||!playing)return;if(!loop&&ctx.currentTime-zero>=len){pause();offset=len;paint();return}paint();requestAnimationFrame(tick)}tick()
+}
+function seek(t){const on=playing;if(on)pause();offset=Math.max(0,Math.min(len,t));if(on)start();else paint()}
+$('#play').onclick=async()=>{if(playing){pause();return}if(!ctx)init();await ctx.resume();if(!playing)start()};
+$('#reset').onclick=()=>{solo=-1;tracks.forEach(t=>t.muted=false);update()};
+$('#loop').onclick=()=>{loop=!loop;$('#loop').setAttribute('aria-pressed',String(loop));if(playing)seek(now())};
+slider.oninput=()=>seek(+slider.value);update()
+</script></body></html>

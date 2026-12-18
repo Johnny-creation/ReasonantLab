@@ -1,0 +1,39 @@
+{
+  "id": "panpipes",
+  "name_zh": "排箫",
+  "family": "气鸣",
+  "path": "instruments/panpipes/panpipes.usdz",
+  "bytes": 952948,
+  "sha256": "41041af3271321f19e8bf5df076863f8ba63972e2958c49a837e19fea89e712e",
+  "input": "air",
+  "engine": "jetpipes",
+  "mechanism_zh": "八根独立闭管 · 可移动气束",
+  "controls": [
+    "breath_Pa",
+    "jet_angle_deg",
+    "lip_height_mm",
+    "lip_center_mm",
+    "spread_sigma_mm"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 106,
+  "collision_prims": 126,
+  "rigid_body_prims": 0,
+  "texture_files": 2,
+  "driver": "Voice",
+  "group": "Air",
+  "input_shape": "N x channels, supply",
+  "limitation_zh": "Siku排型不同，三条实录音差仍均超25音分。管长测量另列。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "有限阻容供气与负载流量反馈，多管共享唇缝射流，未覆盖管口的气流仍消耗供气",
+    "reference": "Abelchristian111 · Siku Malta Ira · siku.wav · 未知 · 612.58 Hz · 异音观察，未实测等压",
+    "reference_url": "https://commons.wikimedia.org/wiki/File:Registro_sonoro_del_Siku_-_Malta_-_Ira_-_Sonido_individual_de_cada_ca%C3%B1a.wav",
+    "reference_sha256": "2567553e051b61637e4af5a9812db52a6f55c4122b8a794f9a08e081991a0468",
+    "candidate_selected": false,
+    "js48_selected": 0.9966755339340889,
+    "js48_interactive": 0.9966845522333057
+  }
+}

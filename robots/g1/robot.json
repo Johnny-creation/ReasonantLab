@@ -1,0 +1,1063 @@
+{
+  "root": "pelvis",
+  "model": "arco_g1",
+  "urdf": "robot.urdf",
+  "source_url": "https://github.com/unitreerobotics/unitree_ros/blob/42af0795621533717003885bdcbe1c88266a1ce4/robots/g1_description/g1_29dof_rev_1_0_with_inspire_hand_FTP.urdf",
+  "source_sha256": "63097d7366e1903b595c6adbdb187b205f5c1b1189088ca5aea32d25622415cb",
+  "license_file": "LICENSE",
+  "units": {
+    "length": "m",
+    "angle": "rad",
+    "time": "s",
+    "mass": "kg",
+    "inertia": "kg m^2",
+    "effort": "N m"
+  },
+  "body_scale": 1.02,
+  "hand_relative_scale": 0.96,
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint",
+    "left_thumb_1_joint",
+    "left_thumb_2_joint",
+    "left_thumb_3_joint",
+    "left_thumb_4_joint",
+    "left_index_1_joint",
+    "left_index_2_joint",
+    "left_middle_1_joint",
+    "left_middle_2_joint",
+    "left_ring_1_joint",
+    "left_ring_2_joint",
+    "left_little_1_joint",
+    "left_little_2_joint",
+    "right_thumb_1_joint",
+    "right_thumb_2_joint",
+    "right_thumb_3_joint",
+    "right_thumb_4_joint",
+    "right_index_1_joint",
+    "right_index_2_joint",
+    "right_middle_1_joint",
+    "right_middle_2_joint",
+    "right_ring_1_joint",
+    "right_ring_2_joint",
+    "right_little_1_joint",
+    "right_little_2_joint"
+  ],
+  "actuated_joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint",
+    "left_thumb_1_joint",
+    "left_thumb_2_joint",
+    "left_index_1_joint",
+    "left_middle_1_joint",
+    "left_ring_1_joint",
+    "left_little_1_joint",
+    "right_thumb_1_joint",
+    "right_thumb_2_joint",
+    "right_index_1_joint",
+    "right_middle_1_joint",
+    "right_ring_1_joint",
+    "right_little_1_joint"
+  ],
+  "mimic": {
+    "left_thumb_3_joint": {
+      "joint": "left_thumb_2_joint",
+      "multiplier": 0.8024,
+      "offset": 0.0
+    },
+    "left_thumb_4_joint": {
+      "joint": "left_thumb_3_joint",
+      "multiplier": 0.9487,
+      "offset": 0.0
+    },
+    "left_index_2_joint": {
+      "joint": "left_index_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "left_middle_2_joint": {
+      "joint": "left_middle_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "left_ring_2_joint": {
+      "joint": "left_ring_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "left_little_2_joint": {
+      "joint": "left_little_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "right_thumb_3_joint": {
+      "joint": "right_thumb_2_joint",
+      "multiplier": 0.8024,
+      "offset": 0.0
+    },
+    "right_thumb_4_joint": {
+      "joint": "right_thumb_3_joint",
+      "multiplier": 0.9487,
+      "offset": 0.0
+    },
+    "right_index_2_joint": {
+      "joint": "right_index_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "right_middle_2_joint": {
+      "joint": "right_middle_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "right_ring_2_joint": {
+      "joint": "right_ring_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    },
+    "right_little_2_joint": {
+      "joint": "right_little_1_joint",
+      "multiplier": 1.0843,
+      "offset": 0.0
+    }
+  },
+  "links": {
+    "pelvis": {
+      "scale": 1.02,
+      "visual": "meshes/pelvis.stl",
+      "collision": "meshes/pelvis_hull.stl",
+      "mass_kg": 4.046386104000001,
+      "visual_triangles": 5302,
+      "collision_triangles": 1012
+    },
+    "pelvis_contour_link": {
+      "scale": 1.02,
+      "visual": "meshes/pelvis_contour_link.stl",
+      "collision": "meshes/pelvis_contour_link_hull.stl",
+      "mass_kg": 0.0010612080000000001,
+      "visual_triangles": 9026,
+      "collision_triangles": 268
+    },
+    "left_hip_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_hip_pitch_link.stl",
+      "collision": "meshes/left_hip_pitch_link_hull.stl",
+      "mass_kg": 1.4326308000000003,
+      "visual_triangles": 908,
+      "collision_triangles": 474
+    },
+    "left_hip_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_hip_roll_link.stl",
+      "collision": "meshes/left_hip_roll_link_hull.stl",
+      "mass_kg": 1.6130361600000003,
+      "visual_triangles": 959,
+      "collision_triangles": 422
+    },
+    "left_hip_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_hip_yaw_link.stl",
+      "collision": "meshes/left_hip_yaw_link_hull.stl",
+      "mass_kg": 1.8061760160000002,
+      "visual_triangles": 1481,
+      "collision_triangles": 330
+    },
+    "left_knee_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_knee_link.stl",
+      "collision": "meshes/left_knee_link_hull.stl",
+      "mass_kg": 2.0502538560000003,
+      "visual_triangles": 4266,
+      "collision_triangles": 322
+    },
+    "left_ankle_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_ankle_pitch_link.stl",
+      "collision": "meshes/left_ankle_pitch_link_hull.stl",
+      "mass_kg": 0.078529392,
+      "visual_triangles": 650,
+      "collision_triangles": 156
+    },
+    "left_ankle_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_ankle_roll_link.stl",
+      "collision": "meshes/left_ankle_roll_link_hull.stl",
+      "mass_kg": 0.645214464,
+      "visual_triangles": 13066,
+      "collision_triangles": 2466
+    },
+    "right_hip_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_hip_pitch_link.stl",
+      "collision": "meshes/right_hip_pitch_link_hull.stl",
+      "mass_kg": 1.4326308000000003,
+      "visual_triangles": 905,
+      "collision_triangles": 476
+    },
+    "right_hip_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_hip_roll_link.stl",
+      "collision": "meshes/right_hip_roll_link_hull.stl",
+      "mass_kg": 1.6130361600000003,
+      "visual_triangles": 960,
+      "collision_triangles": 420
+    },
+    "right_hip_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_hip_yaw_link.stl",
+      "collision": "meshes/right_hip_yaw_link_hull.stl",
+      "mass_kg": 1.8061760160000002,
+      "visual_triangles": 1481,
+      "collision_triangles": 314
+    },
+    "right_knee_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_knee_link.stl",
+      "collision": "meshes/right_knee_link_hull.stl",
+      "mass_kg": 2.0502538560000003,
+      "visual_triangles": 4245,
+      "collision_triangles": 300
+    },
+    "right_ankle_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_ankle_pitch_link.stl",
+      "collision": "meshes/right_ankle_pitch_link_hull.stl",
+      "mass_kg": 0.078529392,
+      "visual_triangles": 650,
+      "collision_triangles": 154
+    },
+    "right_ankle_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_ankle_roll_link.stl",
+      "collision": "meshes/right_ankle_roll_link_hull.stl",
+      "mass_kg": 0.645214464,
+      "visual_triangles": 13074,
+      "collision_triangles": 2492
+    },
+    "waist_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/waist_yaw_link.stl",
+      "collision": "meshes/waist_yaw_link_hull.stl",
+      "mass_kg": 0.22709851200000003,
+      "visual_triangles": 3095,
+      "collision_triangles": 138
+    },
+    "waist_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/waist_roll_link.stl",
+      "collision": "meshes/waist_roll_link_hull.stl",
+      "mass_kg": 0.091263888,
+      "visual_triangles": 650,
+      "collision_triangles": 380
+    },
+    "torso_link": {
+      "scale": 1.02,
+      "visual": "meshes/torso_link.stl",
+      "collision": "meshes/torso_link_hull.stl",
+      "mass_kg": 7.194990240000001,
+      "visual_triangles": 51403,
+      "collision_triangles": 2588
+    },
+    "logo_link": {
+      "scale": 1.02,
+      "visual": null,
+      "collision": null,
+      "mass_kg": 0.0010612080000000001
+    },
+    "head_link": {
+      "scale": 1.02,
+      "visual": "meshes/head_link.stl",
+      "collision": "meshes/head_link_hull.stl",
+      "mass_kg": 1.099411488,
+      "visual_triangles": 86036,
+      "collision_triangles": 6604
+    },
+    "imu_in_torso": {
+      "scale": 1.02,
+      "visual": null,
+      "collision": null
+    },
+    "imu_in_pelvis": {
+      "scale": 1.02,
+      "visual": null,
+      "collision": null
+    },
+    "d435_link": {
+      "scale": 1.02,
+      "visual": null,
+      "collision": null
+    },
+    "mid360_link": {
+      "scale": 1.02,
+      "visual": null,
+      "collision": null
+    },
+    "left_shoulder_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_shoulder_pitch_link.stl",
+      "collision": "meshes/left_shoulder_pitch_link_hull.stl",
+      "mass_kg": 0.7619473440000001,
+      "visual_triangles": 883,
+      "collision_triangles": 580
+    },
+    "left_shoulder_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_shoulder_roll_link.stl",
+      "collision": "meshes/left_shoulder_roll_link_hull.stl",
+      "mass_kg": 0.6823567440000001,
+      "visual_triangles": 12843,
+      "collision_triangles": 1890
+    },
+    "left_shoulder_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_shoulder_yaw_link.stl",
+      "collision": "meshes/left_shoulder_yaw_link_hull.stl",
+      "mass_kg": 0.7789266720000001,
+      "visual_triangles": 6686,
+      "collision_triangles": 462
+    },
+    "left_elbow_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_elbow_link.stl",
+      "collision": "meshes/left_elbow_link_hull.stl",
+      "mass_kg": 0.6367248000000001,
+      "visual_triangles": 649,
+      "collision_triangles": 366
+    },
+    "left_wrist_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_wrist_roll_link.stl",
+      "collision": "meshes/left_wrist_roll_link_hull.stl",
+      "mass_kg": 0.09067489633584001,
+      "visual_triangles": 1780,
+      "collision_triangles": 772
+    },
+    "left_wrist_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_wrist_pitch_link.stl",
+      "collision": "meshes/left_wrist_pitch_link_hull.stl",
+      "mass_kg": 0.51367726546848,
+      "visual_triangles": 650,
+      "collision_triangles": 472
+    },
+    "left_wrist_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/left_wrist_yaw_link.stl",
+      "collision": "meshes/left_wrist_yaw_link_hull.stl",
+      "mass_kg": 0.08975322657576001,
+      "visual_triangles": 1592,
+      "collision_triangles": 710
+    },
+    "right_shoulder_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_shoulder_pitch_link.stl",
+      "collision": "meshes/right_shoulder_pitch_link_hull.stl",
+      "mass_kg": 0.7619473440000001,
+      "visual_triangles": 882,
+      "collision_triangles": 558
+    },
+    "right_shoulder_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_shoulder_roll_link.stl",
+      "collision": "meshes/right_shoulder_roll_link_hull.stl",
+      "mass_kg": 0.6823567440000001,
+      "visual_triangles": 12851,
+      "collision_triangles": 1868
+    },
+    "right_shoulder_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_shoulder_yaw_link.stl",
+      "collision": "meshes/right_shoulder_yaw_link_hull.stl",
+      "mass_kg": 0.7789266720000001,
+      "visual_triangles": 6688,
+      "collision_triangles": 446
+    },
+    "right_elbow_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_elbow_link.stl",
+      "collision": "meshes/right_elbow_link_hull.stl",
+      "mass_kg": 0.6367248000000001,
+      "visual_triangles": 650,
+      "collision_triangles": 342
+    },
+    "right_wrist_roll_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_wrist_roll_link.stl",
+      "collision": "meshes/right_wrist_roll_link_hull.stl",
+      "mass_kg": 0.09067489633584001,
+      "visual_triangles": 1779,
+      "collision_triangles": 838
+    },
+    "right_wrist_pitch_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_wrist_pitch_link.stl",
+      "collision": "meshes/right_wrist_pitch_link_hull.stl",
+      "mass_kg": 0.51367726546848,
+      "visual_triangles": 650,
+      "collision_triangles": 462
+    },
+    "right_wrist_yaw_link": {
+      "scale": 1.02,
+      "visual": "meshes/right_wrist_yaw_link.stl",
+      "collision": "meshes/right_wrist_yaw_link_hull.stl",
+      "mass_kg": 0.08975322657576001,
+      "visual_triangles": 1707,
+      "collision_triangles": 722
+    },
+    "left_base_link": {
+      "scale": 0.9792,
+      "visual": "meshes/left_base_link.stl",
+      "collision": "meshes/left_base_link_hull.stl",
+      "mass_kg": 0.5846085756046541,
+      "visual_triangles": 64494,
+      "collision_triangles": 1004
+    },
+    "left_palm_force_sensor": {
+      "scale": 0.9792,
+      "visual": "meshes/left_palm_force_sensor.stl",
+      "collision": "meshes/left_palm_force_sensor_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 32283,
+      "collision_triangles": 712
+    },
+    "left_thumb_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_1.stl",
+      "collision": "meshes/left_thumb_1_hull.stl",
+      "mass_kg": 0.007004111351316479,
+      "visual_triangles": 642,
+      "collision_triangles": 180
+    },
+    "left_thumb_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_2.stl",
+      "collision": "meshes/left_thumb_2_hull.stl",
+      "mass_kg": 0.04003422359519231,
+      "visual_triangles": 11526,
+      "collision_triangles": 2086
+    },
+    "left_thumb_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_force_sensor_1.stl",
+      "collision": "meshes/left_thumb_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7192,
+      "collision_triangles": 1162
+    },
+    "left_thumb_3": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_3.stl",
+      "collision": "meshes/left_thumb_3_hull.stl",
+      "mass_kg": 0.01409272270553088,
+      "visual_triangles": 8488,
+      "collision_triangles": 1204
+    },
+    "left_thumb_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_force_sensor_2.stl",
+      "collision": "meshes/left_thumb_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 2548,
+      "collision_triangles": 150
+    },
+    "left_thumb_4": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_4.stl",
+      "collision": "meshes/left_thumb_4_hull.stl",
+      "mass_kg": 0.00912600031297536,
+      "visual_triangles": 10951,
+      "collision_triangles": 2244
+    },
+    "left_thumb_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_force_sensor_3.stl",
+      "collision": "meshes/left_thumb_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 5888,
+      "collision_triangles": 528
+    },
+    "left_thumb_force_sensor_4": {
+      "scale": 0.9792,
+      "visual": "meshes/left_thumb_force_sensor_4.stl",
+      "collision": "meshes/left_thumb_force_sensor_4_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1290,
+      "collision_triangles": 350
+    },
+    "left_index_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_index_1.stl",
+      "collision": "meshes/left_index_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15388,
+      "collision_triangles": 1564
+    },
+    "left_index_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_index_force_sensor_1.stl",
+      "collision": "meshes/left_index_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7208,
+      "collision_triangles": 824
+    },
+    "left_index_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_index_2.stl",
+      "collision": "meshes/left_index_2_hull.stl",
+      "mass_kg": 0.011435667058851838,
+      "visual_triangles": 7400,
+      "collision_triangles": 1764
+    },
+    "left_index_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_index_force_sensor_2.stl",
+      "collision": "meshes/left_index_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7434,
+      "collision_triangles": 940
+    },
+    "left_index_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/left_index_force_sensor_3.stl",
+      "collision": "meshes/left_index_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1732,
+      "collision_triangles": 530
+    },
+    "left_middle_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_middle_1.stl",
+      "collision": "meshes/left_middle_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15388,
+      "collision_triangles": 1548
+    },
+    "left_middle_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_middle_force_sensor_1.stl",
+      "collision": "meshes/left_middle_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7208,
+      "collision_triangles": 790
+    },
+    "left_middle_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_middle_2.stl",
+      "collision": "meshes/left_middle_2_hull.stl",
+      "mass_kg": 0.014656056058183679,
+      "visual_triangles": 7246,
+      "collision_triangles": 1726
+    },
+    "left_middle_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_middle_force_sensor_2.stl",
+      "collision": "meshes/left_middle_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 6538,
+      "collision_triangles": 768
+    },
+    "left_middle_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/left_middle_force_sensor_3.stl",
+      "collision": "meshes/left_middle_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1610,
+      "collision_triangles": 546
+    },
+    "left_ring_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_ring_1.stl",
+      "collision": "meshes/left_ring_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15388,
+      "collision_triangles": 1560
+    },
+    "left_ring_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_ring_force_sensor_1.stl",
+      "collision": "meshes/left_ring_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7208,
+      "collision_triangles": 802
+    },
+    "left_ring_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_ring_2.stl",
+      "collision": "meshes/left_ring_2_hull.stl",
+      "mass_kg": 0.01202716707913728,
+      "visual_triangles": 7400,
+      "collision_triangles": 1762
+    },
+    "left_ring_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_ring_force_sensor_2.stl",
+      "collision": "meshes/left_ring_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7434,
+      "collision_triangles": 926
+    },
+    "left_ring_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/left_ring_force_sensor_3.stl",
+      "collision": "meshes/left_ring_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1732,
+      "collision_triangles": 528
+    },
+    "left_little_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_little_1.stl",
+      "collision": "meshes/left_little_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15388,
+      "collision_triangles": 1546
+    },
+    "left_little_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/left_little_force_sensor_1.stl",
+      "collision": "meshes/left_little_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7208,
+      "collision_triangles": 810
+    },
+    "left_little_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_little_2.stl",
+      "collision": "meshes/left_little_2_hull.stl",
+      "mass_kg": 0.008985166974812159,
+      "visual_triangles": 7628,
+      "collision_triangles": 1730
+    },
+    "left_little_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/left_little_force_sensor_2.stl",
+      "collision": "meshes/left_little_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7954,
+      "collision_triangles": 902
+    },
+    "left_little_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/left_little_force_sensor_3.stl",
+      "collision": "meshes/left_little_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1634,
+      "collision_triangles": 484
+    },
+    "right_base_link": {
+      "scale": 0.9792,
+      "visual": "meshes/right_base_link.stl",
+      "collision": "meshes/right_base_link_hull.stl",
+      "mass_kg": 0.5846085756046541,
+      "visual_triangles": 90344,
+      "collision_triangles": 1024
+    },
+    "right_palm_force_sensor": {
+      "scale": 0.9792,
+      "visual": "meshes/right_palm_force_sensor.stl",
+      "collision": "meshes/right_palm_force_sensor_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 31688,
+      "collision_triangles": 750
+    },
+    "right_thumb_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_1.stl",
+      "collision": "meshes/right_thumb_1_hull.stl",
+      "mass_kg": 0.007004111351316479,
+      "visual_triangles": 642,
+      "collision_triangles": 184
+    },
+    "right_thumb_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_2.stl",
+      "collision": "meshes/right_thumb_2_hull.stl",
+      "mass_kg": 0.04003422359519231,
+      "visual_triangles": 11596,
+      "collision_triangles": 2114
+    },
+    "right_thumb_3": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_3.stl",
+      "collision": "meshes/right_thumb_3_hull.stl",
+      "mass_kg": 0.01409272270553088,
+      "visual_triangles": 8492,
+      "collision_triangles": 1182
+    },
+    "right_thumb_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_force_sensor_2.stl",
+      "collision": "meshes/right_thumb_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 2532,
+      "collision_triangles": 152
+    },
+    "right_thumb_4": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_4.stl",
+      "collision": "meshes/right_thumb_4_hull.stl",
+      "mass_kg": 0.00912600031297536,
+      "visual_triangles": 10947,
+      "collision_triangles": 2246
+    },
+    "right_thumb_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_force_sensor_3.stl",
+      "collision": "meshes/right_thumb_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 5886,
+      "collision_triangles": 518
+    },
+    "right_thumb_force_sensor_4": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_force_sensor_4.stl",
+      "collision": "meshes/right_thumb_force_sensor_4_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1290,
+      "collision_triangles": 350
+    },
+    "right_thumb_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_thumb_force_sensor_1.stl",
+      "collision": "meshes/right_thumb_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7196,
+      "collision_triangles": 1220
+    },
+    "right_index_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_index_1.stl",
+      "collision": "meshes/right_index_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15454,
+      "collision_triangles": 1578
+    },
+    "right_index_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_index_2.stl",
+      "collision": "meshes/right_index_2_hull.stl",
+      "mass_kg": 0.011435667058851838,
+      "visual_triangles": 7446,
+      "collision_triangles": 1744
+    },
+    "right_index_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_index_force_sensor_2.stl",
+      "collision": "meshes/right_index_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7420,
+      "collision_triangles": 956
+    },
+    "right_index_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/right_index_force_sensor_3.stl",
+      "collision": "meshes/right_index_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1744,
+      "collision_triangles": 534
+    },
+    "right_index_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_index_force_sensor_1.stl",
+      "collision": "meshes/right_index_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7180,
+      "collision_triangles": 810
+    },
+    "right_middle_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_middle_1.stl",
+      "collision": "meshes/right_middle_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15454,
+      "collision_triangles": 1562
+    },
+    "right_middle_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_middle_2.stl",
+      "collision": "meshes/right_middle_2_hull.stl",
+      "mass_kg": 0.014656056058183679,
+      "visual_triangles": 7266,
+      "collision_triangles": 1732
+    },
+    "right_middle_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_middle_force_sensor_2.stl",
+      "collision": "meshes/right_middle_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 6538,
+      "collision_triangles": 760
+    },
+    "right_middle_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/right_middle_force_sensor_3.stl",
+      "collision": "meshes/right_middle_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1606,
+      "collision_triangles": 560
+    },
+    "right_middle_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_middle_force_sensor_1.stl",
+      "collision": "meshes/right_middle_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7180,
+      "collision_triangles": 820
+    },
+    "right_ring_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_ring_1.stl",
+      "collision": "meshes/right_ring_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15454,
+      "collision_triangles": 1536
+    },
+    "right_ring_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_ring_2.stl",
+      "collision": "meshes/right_ring_2_hull.stl",
+      "mass_kg": 0.01202716707913728,
+      "visual_triangles": 7446,
+      "collision_triangles": 1740
+    },
+    "right_ring_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_ring_force_sensor_2.stl",
+      "collision": "meshes/right_ring_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7420,
+      "collision_triangles": 940
+    },
+    "right_ring_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/right_ring_force_sensor_3.stl",
+      "collision": "meshes/right_ring_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1744,
+      "collision_triangles": 532
+    },
+    "right_ring_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_ring_force_sensor_1.stl",
+      "collision": "meshes/right_ring_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7180,
+      "collision_triangles": 818
+    },
+    "right_little_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_little_1.stl",
+      "collision": "meshes/right_little_1_hull.stl",
+      "mass_kg": 0.026673834248110078,
+      "visual_triangles": 15454,
+      "collision_triangles": 1562
+    },
+    "right_little_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_little_2.stl",
+      "collision": "meshes/right_little_2_hull.stl",
+      "mass_kg": 0.008985166974812159,
+      "visual_triangles": 7606,
+      "collision_triangles": 1716
+    },
+    "right_little_force_sensor_2": {
+      "scale": 0.9792,
+      "visual": "meshes/right_little_force_sensor_2.stl",
+      "collision": "meshes/right_little_force_sensor_2_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7940,
+      "collision_triangles": 914
+    },
+    "right_little_force_sensor_3": {
+      "scale": 0.9792,
+      "visual": "meshes/right_little_force_sensor_3.stl",
+      "collision": "meshes/right_little_force_sensor_3_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 1634,
+      "collision_triangles": 500
+    },
+    "right_little_force_sensor_1": {
+      "scale": 0.9792,
+      "visual": "meshes/right_little_force_sensor_1.stl",
+      "collision": "meshes/right_little_force_sensor_1_hull.stl",
+      "mass_kg": 0.000938888921088,
+      "visual_triangles": 7180,
+      "collision_triangles": 832
+    }
+  },
+  "poses": {
+    "marimba": {
+      "root_xyz_m": [
+        -0.042193033277621715,
+        0.0,
+        0.8057742357992745
+      ],
+      "q": {
+        "left_hip_pitch_joint": -0.085,
+        "left_hip_roll_joint": 0.0,
+        "left_hip_yaw_joint": 0.0,
+        "left_knee_joint": 0.17,
+        "left_ankle_pitch_joint": -0.085,
+        "left_ankle_roll_joint": 0.0,
+        "right_hip_pitch_joint": -0.085,
+        "right_hip_roll_joint": 0.0,
+        "right_hip_yaw_joint": 0.0,
+        "right_knee_joint": 0.17,
+        "right_ankle_pitch_joint": -0.085,
+        "right_ankle_roll_joint": 0.0,
+        "waist_yaw_joint": -0.037,
+        "waist_roll_joint": -0.06,
+        "waist_pitch_joint": 0.235,
+        "left_shoulder_pitch_joint": 0.1670101180077065,
+        "left_shoulder_roll_joint": 0.7717186959318288,
+        "left_shoulder_yaw_joint": 0.09696338461894996,
+        "left_elbow_joint": -0.7170456662214745,
+        "left_wrist_roll_joint": 1.6791271608716851,
+        "left_wrist_pitch_joint": 0.9541243315674705,
+        "left_wrist_yaw_joint": -0.5446036413649396,
+        "right_shoulder_pitch_joint": -1.5125353192500768,
+        "right_shoulder_roll_joint": -0.547126354365891,
+        "right_shoulder_yaw_joint": 1.101726094188652,
+        "right_elbow_joint": 1.1394617870908572,
+        "right_wrist_roll_joint": -0.34292099120071556,
+        "right_wrist_pitch_joint": 0.9820874426239689,
+        "right_wrist_yaw_joint": -0.11477175425301708,
+        "left_thumb_1_joint": 0.135,
+        "left_thumb_2_joint": 0.27,
+        "left_thumb_3_joint": 0.216648,
+        "left_thumb_4_joint": 0.2055339576,
+        "left_index_1_joint": 1.435,
+        "left_index_2_joint": 1.5559705000000001,
+        "left_middle_1_joint": 1.431,
+        "left_middle_2_joint": 1.5516333000000002,
+        "left_ring_1_joint": 1.435,
+        "left_ring_2_joint": 1.5559705000000001,
+        "left_little_1_joint": 1.432,
+        "left_little_2_joint": 1.5527176,
+        "right_thumb_1_joint": 0.135,
+        "right_thumb_2_joint": 0.27,
+        "right_thumb_3_joint": 0.216648,
+        "right_thumb_4_joint": 0.2055339576,
+        "right_index_1_joint": 1.435,
+        "right_index_2_joint": 1.5559705000000001,
+        "right_middle_1_joint": 1.431,
+        "right_middle_2_joint": 1.5516333000000002,
+        "right_ring_1_joint": 1.435,
+        "right_ring_2_joint": 1.5559705000000001,
+        "right_little_1_joint": 1.432,
+        "right_little_2_joint": 1.5527176
+      },
+      "world_from_seat": [
+        [
+          -0.24192197620868683,
+          0.9702957272529602,
+          0.0,
+          1.2599999904632568
+        ],
+        [
+          -0.9702957272529602,
+          -0.24192197620868683,
+          0.0,
+          2.5399999618530273
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.3199999928474426
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seat_from_instrument": [
+        [
+          7.549790126404332e-08,
+          1.0,
+          0.0,
+          0.6200000047683716
+        ],
+        [
+          -1.0,
+          7.549790126404332e-08,
+          0.0,
+          0.1850000023841858
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "convention": "Column-vector FK in local seat axes, +X forward +Y left +Z up. Root pose is relative to the seat. Visual and hull vertices already in link coordinates, scale=1.",
+  "geometry_source": "work/touch/verts.bin + faces.bin, robot subset, mallets excluded. Lettering and logo geometry excluded.",
+  "inertia_rule": "Uniform constant-density scaling per link. COM scales by s, mass by s^3, inertia about COM by s^5. Actuator limits unmodified.",
+  "collision_rule": "One convex hull of the visual per visible link. Does not encode internal cavities or self-collision exclusions.",
+  "urdf_sha256": "39dd94caac58a727fb623a3b6ddbeebaa3cc37306618ea24ce5a25a3eea1c710"
+}

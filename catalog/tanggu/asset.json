@@ -1,0 +1,41 @@
+{
+  "id": "tanggu",
+  "name_zh": "堂鼓",
+  "family": "鼓与打击",
+  "path": "instruments/tanggu/tanggu.usdz",
+  "bytes": 3627868,
+  "sha256": "d849551dfa5ce338dd651a1c82bc25e6532b9cbb6bc1732d6a52bb1386eb666f",
+  "input": "tool",
+  "engine": "skinset",
+  "mechanism_zh": "木槌 · 皮膜 · 鼓钉与鼓腹",
+  "controls": [
+    "left_radial_fraction",
+    "left_azimuth_rad",
+    "left_drop_m",
+    "right_radial_fraction",
+    "right_azimuth_rad",
+    "right_drop_m",
+    "back_press_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 36,
+  "collision_prims": 174,
+  "rigid_body_prims": 2,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "谱峰仍约低 12 Hz，鼓皮厚度和张力不可由单段音频唯一辨识",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "独立重算前后膜干弹性、鼓腔耦合和槌头惯量",
+    "reference": "CTIS · 【小堂鼓】筒音 自然衰减 力度中强 第一遍.wav · 中强",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "8aff21d63a7ff74ac460c44b4b978277ea87016275285a4f63ffb1b25208f5cb",
+    "candidate_selected": true,
+    "js48_selected": 0.35431561540990053,
+    "js48_interactive": 0.35431561540990053
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "harp",
+  "name_zh": "竖琴",
+  "family": "拨弦与击弦",
+  "path": "instruments/harp/harp.usdz",
+  "bytes": 9666523,
+  "sha256": "3a7cd285cac3eb671f737d6052d5c4362708882c2086cafc65a3fd2512a858f4",
+  "input": "tool",
+  "engine": "strings7",
+  "mechanism_zh": "圆头拨指 · 34 弦 · 弦眼与渐薄音板 · 共鸣箱",
+  "controls": [
+    "pick_x_m",
+    "pick_y_m",
+    "pick_z_m",
+    "pick_radius_m",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 320,
+  "collision_prims": 313,
+  "rigid_body_prims": 0,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "34 弦共用音板模型，端部口辐射与琴颈支承未单独校准。留出 27 对的 48 带距离中位数 0.585 → 0.580。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "圆头与弦的非线性压入、压缩相关耗散和结构参数",
+    "reference": "Versilian Studios · VCSL · EWHarp_Normal_C3_v3_RR1.wav · v3 · 261.50 Hz",
+    "reference_url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C3_v3_RR1.wav",
+    "reference_sha256": "563c0d1d7a723ec8fbbb91678ebbc921cca21c15918e5d79e2eb5b44519b5821",
+    "candidate_selected": true,
+    "js48_selected": 0.22272276219265572,
+    "js48_interactive": 0.22408366381564943
+  }
+}

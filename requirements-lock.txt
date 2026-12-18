@@ -1,0 +1,12 @@
+imageio-ffmpeg==0.8.2
+iniconfig==2.3.1
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+scipy==1.18.1
+usd-core==26.11
+mujoco==3.5.0
+manifold3d==4.0.0

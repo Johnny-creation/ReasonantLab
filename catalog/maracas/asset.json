@@ -1,0 +1,37 @@
+{
+  "id": "maracas",
+  "name_zh": "沙锤",
+  "family": "鼓与打击",
+  "path": "instruments/maracas/maracas.usdz",
+  "bytes": 2882545,
+  "sha256": "a5ef3d3dd3f4541e5a747640bb99bf5f28e36dcefe59967abcbe6d0083d7b57a",
+  "input": "tool",
+  "engine": "mallets",
+  "mechanism_zh": "手柄 · 37 颗粒 · 球壳",
+  "controls": [
+    "grip_dx_m",
+    "grip_dy_m",
+    "grip_dz_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 12,
+  "collision_prims": 46,
+  "rigid_body_prims": 38,
+  "texture_files": 6,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "补充样本为异型沙锤，填充量未匹配",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "三轴握柄、颗粒冲量对壳体的反力",
+    "reference": "wikipedia-ce · Maracas · Maracas.ogg · 未标注",
+    "reference_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Maracas.ogg",
+    "reference_sha256": "b39c6c3a7a0b91446503abc628c80b55091ccd3bfc42bb01ace65f832a7a3a4b",
+    "candidate_selected": true,
+    "js48_selected": 0.3665942476620651,
+    "js48_interactive": 0.3665942476620651
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "seat": "viola",
+  "layer": "75a78e2a4add55f0bebc86b226be063b9a4556c14fe5e87faea367cb65e73f4d",
+  "urdf": "51912bd4180386bd2eecc13e7b4cb5e178d7f7b35918d842114630ca2f13a117",
+  "readback": "4853a0051c60ab7af18a0239097b4eae17f708838710cd3587a92763c7662143",
+  "audio": "80f5a35560a6d65e31543a163b38f8b7c62ca89986da0e952cfd5bc2d05642c8",
+  "wire": "e8a3e3839310639109b61014cbb74bb765050bd9b2b29cd851e5bac825085c02",
+  "max_wire_error_m": 6.208817175668013e-10,
+  "body_mesh_count": 12,
+  "links": {
+    "left_index_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.270158236921226e-07,
+      "tube_broadphase": 502,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    },
+    "left_middle_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.1305352481949527e-07,
+      "tube_broadphase": 52,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    },
+    "left_ring_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.3944013516065112e-07,
+      "tube_broadphase": 370,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    },
+    "left_pinky_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.1557404977491359e-07,
+      "tube_broadphase": 381,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    }
+  }
+}

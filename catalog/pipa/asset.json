@@ -1,0 +1,43 @@
+{
+  "id": "pipa",
+  "name_zh": "琵琶",
+  "family": "拨弦与击弦",
+  "path": "instruments/pipa/pipa.usdz",
+  "bytes": 7132532,
+  "sha256": "130e9ff22dd8d78bd44f27dd8fd0b75bf19bdf56857e4fe92b9cae85d8850c78",
+  "input": "tool",
+  "engine": "zither",
+  "mechanism_zh": "指甲 · 四弦 · 六相二十四品 · 缚弦",
+  "controls": [
+    "pick_x_m",
+    "pick_y_m",
+    "pick_z_m",
+    "pick_radius_m",
+    "left_x_m",
+    "left_y_m",
+    "left_force_N",
+    "push_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 81,
+  "collision_prims": 73,
+  "rigid_body_prims": 5,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "曲背只保留法向运动，横向运动和真实指甲角度未知。没有独立实录文件。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "圆头与弦的非线性压入、压缩相关耗散和结构参数",
+    "reference": "CTIS · 【琵琶】空弦音 自然衰减 力度中强 第一遍.wav · 中强 · 165.58 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "d0e989c57b2717b168a944204656623943edcb2de0142d230fbedf5b20c81fc2",
+    "candidate_selected": true,
+    "js48_selected": 0.6428424771513148,
+    "js48_interactive": 0.6434300939438142
+  }
+}

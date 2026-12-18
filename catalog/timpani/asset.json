@@ -1,0 +1,42 @@
+{
+  "id": "timpani",
+  "name_zh": "定音鼓",
+  "family": "鼓与打击",
+  "path": "instruments/timpani/timpani.usdz",
+  "bytes": 1424178,
+  "sha256": "63adf03f8238ff9bb63f0a7ab921d1012b6b11f32d447b67bb87cffb3a0f4a5d",
+  "input": "tool",
+  "engine": "drums",
+  "mechanism_zh": "毡槌 · 鼓膜 · 铜锅 · 踏板",
+  "controls": [
+    "left_dx_m",
+    "left_dy_m",
+    "left_drop_m",
+    "right_dx_m",
+    "right_dy_m",
+    "right_drop_m",
+    "lever",
+    "mute"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 57,
+  "collision_prims": 52,
+  "rigid_body_prims": 2,
+  "texture_files": 6,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "主峰约 188 Hz，参考约 170 Hz，包络距离略增",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "槌柄反力、踏板张力和锅腔耦合",
+    "reference": "VSCO · Timpani4_Hit_v3_rr1_Sum.wav · v3",
+    "reference_url": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/Timpani/Timpani4_Hit_v3_rr1_Sum.wav",
+    "reference_sha256": "a103fe60daf12c689814334bcaa8c2bdc7dc56983d1be73e8b62c5e6d24fc6d7",
+    "candidate_selected": true,
+    "js48_selected": 0.5322422347304584,
+    "js48_interactive": 0.5322422347304584
+  }
+}

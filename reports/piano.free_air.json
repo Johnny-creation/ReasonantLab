@@ -1,0 +1,14 @@
+{
+  "seat": "piano",
+  "frames": 9312,
+  "seconds": 194,
+  "translation_m": [
+    0,
+    0,
+    0.08
+  ],
+  "max_impact_N": 0.0,
+  "audio_peak": 0.0,
+  "sha256": "7fef180e65832c4c4cd40ce5c0bdc252f834db24c7fcc8bba14ca64d4893b0f7",
+  "rms": 0.0
+}

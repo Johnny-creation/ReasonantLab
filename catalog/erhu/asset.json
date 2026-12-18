@@ -1,0 +1,41 @@
+{
+  "id": "erhu",
+  "name_zh": "二胡",
+  "family": "拉弦",
+  "path": "instruments/erhu/erhu.usdz",
+  "bytes": 3325277,
+  "sha256": "39a68623451f2a7f9f2a93ec88c4b7ec775e637ae15f6acd8999685726f81095",
+  "input": "tool",
+  "engine": "erhu",
+  "mechanism_zh": "夹弓毛 · 双弦 · 琴码 · 皮膜与琴筒",
+  "controls": [
+    "bow_speed_m_s",
+    "bow_bias_N",
+    "bow_bridge_m",
+    "finger_from_nut_m",
+    "finger_load_N",
+    "pluck_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 57,
+  "collision_prims": 52,
+  "rigid_body_prims": 2,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "仍需复核第四与第五分音的比例，膜预紧与弓毛速度不能由单个音反演。留出 9 对的 48 带距离中位数 0.731 → 0.671。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "松香表层和基底热交换、载荷相关热分配、黏滑与弦扭转耦合",
+    "reference": "CTIS · 【二胡】拉弓技法 空弦音 中等力度 第一遍.wav · 中等 · 296.33 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "7f6e1338569fcff578be1729368ddbb8ff90a2eac7db9410ebea06c8e052e052",
+    "candidate_selected": true,
+    "js48_selected": 0.34464118838863494,
+    "js48_interactive": 0.7033601612068494
+  }
+}

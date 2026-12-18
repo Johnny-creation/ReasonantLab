@@ -1,0 +1,59 @@
+{
+  "bpm": 116,
+  "music_seconds": 16.551666666666666,
+  "reference": "Existing 16-bar reduction, flute line. 40 ms contact window either side, 0.01 N. Audio peak >=200 Hz in 10.4\u2013108.8 ms Hann window after nominal attack. Development tests on this passage. No articulation, no orchestra.",
+  "original_duration_choice": {
+    "repeat_drop_multiplier": 1.0,
+    "N": 108,
+    "front_rear_drop_ms": [
+      40.0,
+      40.0
+    ],
+    "hits": 108,
+    "peak_within_15c": 106,
+    "max_force_outside_scored_windows_N": 0.0,
+    "min_head_center_distance_m": 0.17966991731505125,
+    "peak_head_speed_m_s": 3.299248955719465
+  },
+  "two_row_trial": {
+    "repeat_drop_multiplier": 1.0,
+    "N": 108,
+    "front_rear_drop_ms": [
+      45.0,
+      32.0
+    ],
+    "hits": 108,
+    "peak_within_15c": 106,
+    "max_force_outside_scored_windows_N": 0.0,
+    "min_head_center_distance_m": 0.1796701060206856,
+    "peak_head_speed_m_s": 2.986793567148161,
+    "listening_gain": 10.512480100801854
+  },
+  "missing_seven_only": {
+    "repeat_drop_multiplier": 1.0,
+    "N": 7,
+    "front_rear_drop_ms": [
+      45.0,
+      32.0
+    ],
+    "hits": 7,
+    "peak_within_15c": 7,
+    "max_force_outside_scored_windows_N": 0.0,
+    "min_head_center_distance_m": 0.17999999999999983,
+    "peak_head_speed_m_s": 2.913018369553434
+  },
+  "softer_repeats": {
+    "repeat_drop_multiplier": 1.25,
+    "N": 108,
+    "front_rear_drop_ms": [
+      45.0,
+      32.0
+    ],
+    "hits": 108,
+    "peak_within_15c": 108,
+    "max_force_outside_scored_windows_N": 0.0,
+    "min_head_center_distance_m": 0.17967010602068495,
+    "peak_head_speed_m_s": 2.9867961720001444,
+    "listening_gain": 10.49729815453078
+  }
+}

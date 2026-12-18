@@ -1,0 +1,41 @@
+{
+  "id": "banhu",
+  "name_zh": "板胡",
+  "family": "拉弦",
+  "path": "instruments/banhu/banhu.usdz",
+  "bytes": 4652687,
+  "sha256": "977c52cb5534460314f28265790c03373bcc3978a6f9bad14818cd54e166fb13",
+  "input": "tool",
+  "engine": "strings7",
+  "mechanism_zh": "椰壳共鸣腔 · 桐木振板",
+  "controls": [
+    "bow_speed_m_s",
+    "bow_bias_N",
+    "bow_bridge_m",
+    "finger_from_nut_m",
+    "finger_load_N",
+    "pluck_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 192,
+  "collision_prims": 188,
+  "rigid_body_prims": 3,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "木板横向弯曲刚度仍为等效估计，需用扫频测量验证板厚与木纹。没有独立实录文件。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "松香表层和基底热交换、载荷相关热分配、黏滑与弦扭转耦合",
+    "reference": "CTIS · 【板胡】 音阶 慢速 力度中强 6 3弦 第一遍.wav · 中强 · 437.72 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "121c1d5c94ce1e6f027cb38689e2f7cbbfe290807d614ec386c92b1fd4e7ce7f",
+    "candidate_selected": true,
+    "js48_selected": 0.19616174151823712,
+    "js48_interactive": 0.29907043495432106
+  }
+}

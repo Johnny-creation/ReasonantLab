@@ -1,0 +1,38 @@
+{
+  "id": "tubular_bell",
+  "name_zh": "管钟",
+  "family": "条板与钟",
+  "path": "instruments/tubular_bell/tubular_bell.usdz",
+  "bytes": 5285007,
+  "sha256": "01be1af1106ae0a3a67790690db90891738672c1dccff6f23ad743d1cbd48cdd",
+  "input": "tool",
+  "engine": "chimes",
+  "mechanism_zh": "悬挂管壁 · 横向弯曲 · 槌头回弹",
+  "controls": [
+    "rack_m",
+    "span_fraction",
+    "grip_travel_m",
+    "felt_fraction"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 131,
+  "collision_prims": 126,
+  "rigid_body_prims": 0,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "塔钟机构与乐队管钟不能等同",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "槌柄反力、管悬摆和沿管弯曲响应",
+    "reference": "Versilian Studios · VCSL · chimes_C3_f_rr1.wav · f",
+    "reference_url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Tubular%20Bells%201/chimes_C3_f_rr1.wav",
+    "reference_sha256": "4f4fce2fa69161d17d96b5c087c2a0e76959ad6c67cca972c96ada5befb85b16",
+    "candidate_selected": false,
+    "js48_selected": 0.6930290135493883,
+    "js48_interactive": 0.7560445994138599
+  }
+}

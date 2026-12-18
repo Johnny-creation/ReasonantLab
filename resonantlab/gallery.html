@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResonantLab · 乐器试奏室</title>
+<style>
+:root{color:#26372f;background:#f6f5ef;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;--line:#d5d9cf;--accent:#aa492d;--dark:#183d35}*{box-sizing:border-box}body{margin:auto;max-width:1570px;padding:0 4.5vw 30px}header,.row,nav,.metrics,.tools,.banner{display:flex;align-items:center;justify-content:space-between;gap:14px}header{height:84px;border-bottom:1px solid var(--line)}.brand{font:600 29px Georgia,serif;letter-spacing:-1px}.logo{display:inline-flex;vertical-align:middle;align-items:center;gap:3px;height:30px;margin-right:12px}.logo i{width:3px;background:var(--accent);height:14px;border-radius:2px}.logo i:nth-child(even){height:26px}.logo i:nth-child(3){height:35px}.mono,.eyebrow,output{font:12px ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;letter-spacing:.04em}.eyebrow{font-weight:600;letter-spacing:.13em;color:var(--accent)}button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;transition:background-color .16s}button:focus-visible,input:focus-visible{outline:3px solid #d09265;outline-offset:3px}nav{gap:0;overflow:auto;border-bottom:1px solid var(--line)}nav button{padding:20px 8px;white-space:nowrap;border-bottom:3px solid transparent;flex-grow:1}nav .selected{border-color:var(--accent);font-weight:600;color:var(--accent)}nav button:hover{background:#edeee7}main{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(310px,1fr);gap:3.5vw;margin-top:32px}.scene{position:relative;display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(ellipse at 48% 40%,#fffefa,#e7e6dc);border:1px solid #e1e1d8;border-radius:4px;min-height:420px;isolation:isolate}.stage{width:100%;position:absolute;height:100%;inset:0;cursor:grab;touch-action:none;z-index:1}.stage:active{cursor:grabbing}.scene .top,.scene .bottom{padding:22px 26px;position:relative;pointer-events:none;z-index:2}.scene .bottom{margin-top:auto;color:#536359;font-size:13px}.scene button{pointer-events:auto;padding:6px 10px;background:#ffffff8a;border-radius:4px}.scene button:hover{background:#fff}.shadow{position:absolute;top:72%;left:15%;width:65%;height:8%;background:radial-gradient(ellipse,#321d0a27,transparent 66%);filter:blur(9px)}#fallback{position:absolute;width:100%;top:45%;text-align:center;color:#68776e}.sub{font-size:14px;color:#627068}h1{font-size:36px;letter-spacing:.03em;margin:7px 0 3px;color:var(--dark)}.panel{padding:6px 0 0}.controls{padding-top:12px;margin:12px 0 20px;border-top:1px solid var(--line)}label{display:block;padding:7px 0}output{color:var(--accent);font-size:14px;letter-spacing:0}input{width:100%;margin:10px 0 0;display:block;height:5px;accent-color:var(--accent)}.tools{gap:10px}.tools button{border-radius:6px;border:1px solid #9eaba3;min-height:48px;font-weight:500;flex:1}#perform{background:var(--dark);color:white;border-color:transparent;touch-action:none;user-select:none;-webkit-user-select:none}#perform:hover,#perform.active{background:#aa492d}#reset{flex:0 0 57px}.note{min-height:44px;margin:14px 0 0}.monitor{background:#163a34;color:#f2f3e8;margin-top:28px;border-radius:5px;display:grid;grid-template-columns:1fr 1.3fr;padding:22px 30px;gap:3vw;align-items:center}.monitor .sub{color:#b9cfc4;font-size:12px}.metrics>div{min-width:65px}.value{font:23px ui-monospace,Menlo,monospace;display:block;margin-top:6px}.monitor canvas{width:100%;height:66px;display:block}.banner{margin-top:20px;font-size:13px;color:#667469}#dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#aeb7a9;margin-right:8px}#dot.on{background:#478465;box-shadow:0 0 0 4px #47846520}.ch{color:#7d887e;padding:0 10px 0 0;font-size:12px}.right{text-align:right}
+@media(max-width:900px){main{grid-template-columns:1fr;gap:20px}.scene{min-height:0;height:50vw}.monitor{grid-template-columns:1fr;gap:14px}.panel{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}.controls{grid-row:1/5;grid-column:2;margin:0;border:none;padding:0}.tools{grid-column:1/3;margin-top:16px}.note{grid-row:3}.top .mono{font-size:10px}.ch{display:none}.scene .top,.scene .bottom{padding:12px 14px}.banner{flex-wrap:wrap}}
+@media(max-width:550px){header{height:68px}.brand{font-size:23px}main{margin-top:16px}.panel{display:block}.controls{margin:9px 0 0}.scene{height:70vw}h1{font-size:26px}.monitor{padding:18px 16px}.value{font-size:16px}nav button{padding:14px 12px}.note{margin:6px 0 0;min-height:0}.scene .bottom{font-size:11px}.mono{font-size:11px}}
+#board{margin:24px 0 0}#finger{height:170px;width:100%;display:block;touch-action:none;cursor:crosshair;border-radius:4px;margin:10px 0}
+#stroke{display:inline-block;width:auto;height:auto;margin:0 6px 0 0}#select{background:#f6f5ef;color:#194139;border:1px solid #c3cbc2;font:14px inherit;border-radius:4px;padding:7px 10px}
+#board .row{flex-wrap:wrap;gap:6px 20px}#axes{font-variant-numeric:tabular-nums}nav{scrollbar-width:thin;scrollbar-color:#bcc2b9 transparent}
+@media(max-width:650px){#status,#dot{display:none}#finger{height:165px}.row.sub{font-size:12px}#select{max-width:39vw}}
+@media(min-width:1001px){nav{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}nav button{padding:12px 0;font-size:14px}nav .ch{font-size:10px}}
+@media(min-width:1001px) and (max-width:1230px){nav .ch{display:none}}
+#families{display:flex;gap:5px;padding:14px 0 5px;overflow:auto;scrollbar-width:thin}
+#families button{background:transparent;padding:7px 14px;color:#516960;border:1px solid transparent;border-radius:5px;white-space:nowrap;font:inherit;font-size:14px;cursor:pointer}
+#families button[aria-pressed=true]{color:#fff;background:#183d35}
+#families button:hover{border-color:#afbaae}
+#nav button[hidden]{display:none}
+@media(min-width:1001px){#nav{display:flex;gap:24px;justify-content:flex-start;flex-wrap:wrap;row-gap:0}#nav button{padding:10px 0 14px}#nav .ch{display:inline}}
+@media(max-width:680px){#families button{font-size:13px;padding:6px 9px}#families{padding-top:10px}}
+</style>
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i><i></i><i></i></span>ResonantLab</div><div><span id="dot"></span><span id="status" role="status">等待试奏</span></div><a id="hands" style="color:inherit;font-size:13px;font-weight:650;text-decoration:none;white-space:nowrap" href="/arm">双臂操作台 ↗</a><select id="select" aria-label="全部乐器"></select></header>
+<div id="families" role="group" aria-label="选择乐器组"></div>
+<nav id="nav" aria-label="选择乐器"></nav>
+<main>
+<section class="scene" id="scene"><div class="shadow"></div><div id="fallback">正在加载模型…</div><div class="row top"><span class="mono" id="part">OPENUSD</span><button id="home">重置视角</button></div><canvas id="stage" class="stage"></canvas><div class="row bottom"><span>拖动旋转 · 滚轮缩放</span><span>静态结构预览</span></div></section>
+<div class="panel"><div><span class="eyebrow" id="num"></span><h1 id="title"></h1><div class="sub" id="chain"></div></div>
+<div id="bodyParams" hidden><label class="row">琴体参数<select id="profile" aria-label="琴体参数"><option value="baseline">原始估计</option><option value="pooled">实测拟合 · 12 把琴</option></select></label></div><div class="controls" id="controls"></div><div class="tools"><button id="perform">试奏</button><button id="demo">示例动作</button><button id="reset">复位</button></div><p class="sub note" id="note"></p></div></main>
+<section id="board" hidden>
+<div class="row"><strong>自由指板</strong><span class="sub">按住斜向拖动，可跨弦、停顿或折返</span><label><input type="checkbox" id="stroke">另外拨一次起点最近的弦</label></div>
+<div class="row sub" style="margin:5px auto 10px;flex-wrap:wrap;gap:6px"><span id="trajectory" role="status">只保存本页的操作轨迹，最长 15 秒</span>
+<label>滑动工具 <select id="tool"><option value="pad">指腹</option><option data-mesh value="surface">柔性指腹 · 绕纹接触带与品面摩擦</option><option data-mesh value="lattice">柔性指腹 · 自由倾角</option><option data-mesh value="left_edge">柔性指腹 · 向高音弦侧倾 15°</option><option data-mesh value="right_edge">柔性指腹 · 向低音弦侧倾 15°</option><option value="nail">指甲</option><option value="pick">拨片尖端</option><option value="felt">毡垫</option><option value="metal">金属棒</option></select></label>
+<label>接触求解 <select id="physics"><option value="coupled">三方向联立</option><option value="split">分步对照</option></select></label>
+<button id="repeat" disabled>按原轨迹重新求解</button></div>
+<div id="tiltArea" hidden><div class="row sub" style="flex-wrap:wrap;gap:12px;margin-bottom:10px">
+<label>侧倾 <input id="rollPad" type="range" min="-25" max="25" value="0" oninput="this.nextElementSibling.textContent=this.value+'°'"><output>0°</output></label>
+<label>俯仰 <input id="pitchPad" type="range" min="-20" max="20" value="0" oninput="this.nextElementSibling.textContent=this.value+'°'"><output>0°</output></label>
+<label>平面转角 <input id="yawPad" type="range" min="-60" max="60" value="0" oninput="this.nextElementSibling.textContent=this.value+'°'"><output>0°</output></label>
+<span>正侧倾压向高音弦</span></div></div>
+<canvas id="finger"  aria-label="指板与弦的实际横向形变"></canvas>
+<div class="row sub"><span>左侧靠近琴桥　·　绿色为滑动工具，金色为受压琴弦</span><b id="contact"></b><span id="axes"></span></div>
+</section>
+<div class="monitor"><div><div class="row sub"><span>仿真波形</span><span class="mono">48 kHz</span></div><canvas id="wave"></canvas></div>
+<div class="metrics"><div><span class="sub">仿真时间</span><span class="value" id="time">0.00 s</span></div><div><span class="sub" id="unit">峰值反力</span><span class="value" id="force">—</span></div><div><span class="sub">每 30 ms 求解</span><span class="value" id="cost">—</span></div></div></div>
+<div class="banner"><span>工具运动、力或气压驱动物理求解。连续触发保留余振，复位清空状态。</span><span class="mono" id="buffer">2 400 Hz · CONTROL</span></div>
+<script type="module">
+const app=__APP__, $=id=>document.getElementById(id);
+$('hands').href=(app.arm?'':'http://127.0.0.1:57748')+'/arm';
+let cfg, params, renderer, show, target, ctx, gen=0, playing=false, next=0, pend=[], owner, markers=[], dry=0, fresh=true, starved=0;
+const status=(s,on=false)=>{$('status').textContent=s;$('dot').className=on?'on':''};
+let bank=[],recompute=null,reviewing=false;
+function saved(){
+ $('repeat').disabled=!bank.length;
+ $('trajectory').textContent=bank.length?('已保留 '+(bank.length*.03).toFixed(2)+' 秒操作'+(bank.length===500?' · 已达上限':'')+' · 复算从静止开始'):'只保存本页的操作轨迹，最长 15 秒'
+}
+function halt(){
+ recompute=null;reviewing=false;
+ point=null;feedback=null;boardDraw(null);
+ gen++;pend=[];playing=false;markers=[];fresh=true;dry=0;starved=0;next=0;
+ if(ctx){ctx.close().catch(()=>{});ctx=null}
+ $('time').textContent='0.00 s';$('force').textContent='—';$('cost').textContent='—';$('perform').classList.remove('active');
+ $('buffer').textContent='2 400 Hz · CONTROL';status('等待试奏');plot([]);
+}
+const families=['拨弦','弓弦','键盘与扬琴','音条与钟','木器与锣镲','鼓与沙锤','笛与管风琴','簧管与铜管','自由簧'];
+const recent=[];
+families.forEach((name,cat)=>{
+ const first=app.panels.findIndex(p=>p.category===cat);
+ if(first<0)return;
+ const b=document.createElement('button');
+ b.textContent=name;b.dataset.cat=cat;
+ b.onclick=()=>choose(recent[cat]??first);$('families').append(b);
+});
+function choose(i){
+ halt();bank=[];saved();cfg=app.panels[i];params=cfg.knobs.map(v=>v[5]);$('title').textContent=cfg.name;$('chain').textContent=cfg.chain;$('note').textContent=cfg.note;
+ recent[cfg.category]=i;
+ for(const b of $('families').children) {
+   const active=+b.dataset.cat===cfg.category;
+   b.setAttribute('aria-pressed',active);
+   if(active && (b.offsetLeft<$('families').scrollLeft || b.offsetLeft+b.offsetWidth>$('families').scrollLeft+$('families').clientWidth))$('families').scrollLeft=b.offsetLeft-45;
+ }
+ [...$('nav').children].forEach((b,j)=>b.hidden=app.panels[j].category!==cfg.category);
+ history.replaceState(null,'','#'+cfg.kind);$('hands').href=(app.arm?'':'http://127.0.0.1:57748')+'/arm#'+cfg.kind;
+ $('num').textContent='INSTRUMENT  /  '+String(i+1).padStart(2,'0');$('part').textContent='OPENUSD';
+ $('unit').textContent=cfg.unit==='N'?'峰值反力':'峰值压差';
+ $('perform').textContent=cfg.sustained?(cfg.kind==='accordion'?'按住推拉风箱':cfg.kind==='pipe_organ'?'按住开键':cfg.unit==='N'?'按住运弓':'按住吹奏'):'触发动作';
+ [...$('nav').children].forEach((b,j)=>{b.className=j===i?'selected':'';b.setAttribute('aria-pressed',i===j)});
+ $('bodyParams').hidden=cfg.kind!=='classical_guitar';
+ document.querySelectorAll('[data-mesh]').forEach(o=>o.hidden=cfg.kind!=='steel_guitar');
+ $('physics').disabled=false;$('tiltArea').hidden=true;
+ ['rollPad','pitchPad','yawPad'].forEach(k=>{$(k).value=0;$(k).nextElementSibling.textContent='0°'});
+ $('profile').value='baseline';$('tool').value='pad';$('physics').value=cfg.board?'coupled':'split';
+ $('controls').replaceChildren();
+ cfg.knobs.forEach(([name,unit,lo,hi,step,v],j)=>{
+  const label=document.createElement('label');label.innerHTML='<div class="row"><span>'+name+'</span><output></output></div>';
+  const input=document.createElement('input');input.type='range';input.min=lo;input.max=hi;input.step=step;input.value=v;
+  function read(){params[j]=Number(input.value);label.querySelector('output').textContent=input.value+' '+unit}
+  input.oninput=read;read();label.append(input);$('controls').append(label);
+ });
+ $('select').value=i;$('board').hidden=!cfg.board;boardDraw(null);
+ const btn=$('nav').children[i];$('nav').scrollLeft=btn.offsetLeft-$('nav').offsetLeft-12;
+ if(show)show(cfg.kind);
+}
+app.panels.forEach((p,i)=>{let b=document.createElement('button');b.innerHTML='<span class="ch">'+String(i+1).padStart(2,'0')+'</span>'+p.name;b.onclick=()=>choose(i);$('nav').append(b);$('select').add(new Option(String(i+1).padStart(2,'0')+' · '+p.name,i))});
+function plot(samples){
+ let c=$('wave'),w=c.width=Math.round(c.clientWidth*devicePixelRatio),h=c.height=Math.round(c.clientHeight*devicePixelRatio),p=c.getContext('2d');
+ p.beginPath();p.moveTo(0,h/2);p.lineTo(w,h/2);p.strokeStyle='#42645b';p.stroke();
+ p.beginPath();p.strokeStyle='#ffd299';p.lineWidth=1.25*devicePixelRatio;
+ for(let i=0;i<samples.length;i++)p.lineTo(i*w/(samples.length-1),h*(.5-.47*samples[i]));
+ p.stroke()
+}
+function update(){
+ let mark;
+ while(ctx&&markers.length&&markers[0][0]<=ctx.currentTime)mark=markers.shift()[1];
+ if(mark){
+ $('time').textContent=(mark[0]/2400).toFixed(2)+' s';$('force').textContent=mark[1].toFixed(2)+' '+cfg.unit;$('cost').textContent=mark[3].toFixed(1)+' ms';
+ $('buffer').textContent='排队 '+Math.max(0,Math.round((next-ctx.currentTime)*1000))+' ms · 补缓冲 '+starved+' 次';
+ plot(mark.subarray(5,5+app.size*20));
+ if(cfg.board&&mark.length>=5+app.size*20+319)boardDraw(mark.subarray(5+app.size*20))
+ }
+ requestAnimationFrame(update);
+}
+async function stream(id){
+ let api=ctx;
+ try{
+  await api.resume();
+  while(id===gen){
+   if(next-api.currentTime>.115){await new Promise(r=>setTimeout(r,5));continue}
+   const copy=recompute?.shift();
+   if(recompute&&!copy){recompute=null;if(bank.at(-1)?.event==='manual')pend.push('release')}
+   let event=copy?copy.event:(pend.shift()||(point?'manual':'next'));
+   if(!copy&&event==='manual'&&!point){if(fresh){halt();return}event='release'}
+   const cmd=copy||{event,params:params.slice(),touch:point?.slice()||null,pose:['lattice','surface'].includes($('tool').value)?['rollPad','pitchPad','yawPad'].map(k=>+$(k).value):null};
+   const r=await fetch('/block',{method:'POST',headers:{'X-Session':app.token,'Content-Type':'application/json'},body:JSON.stringify({kind:cfg.kind,profile:$('profile').value,physics:$('physics').value,tool:$('tool').value,owner,...cmd,start:fresh,feedback:!!cfg.board})});
+   if(id!==gen)return;
+   if(!r.ok)throw Error(r.status===409?'其他窗口已接管试奏':'求解超出工作范围，请复位');
+   let data=new Float32Array(await r.arrayBuffer());if(id!==gen)return;
+   if(cfg.board&&!copy&&!recompute){
+      if(fresh)bank=[]
+      if(bank.length<500 && !reviewing){
+        bank.push(cmd);saved()
+      }
+   }
+   const buffer=api.createBuffer(1,app.size*20,48000);buffer.copyToChannel(data.subarray(5,5+app.size*20),0);
+   const src=api.createBufferSource();src.buffer=buffer;src.connect(api.destination);
+   if(fresh||next<api.currentTime){if(!fresh)starved++;next=api.currentTime+.085}
+   fresh=false;markers.push([next,data]);src.start(next);next+=buffer.duration;
+   dry=data[4]?0:dry+1;status(data[4]?'物理求解中':'自由衰减',true);
+   if(dry>=165&&!pend.length&&!recompute?.length){playing=false;status('试奏结束');fresh=true;return}
+  }
+ }catch(e){if(id===gen){halt();status(e.message)}}
+}
+$('repeat').onclick=()=>{
+ if(!bank.length)return;
+ halt();recompute=bank.slice();reviewing=true;
+ if(!ctx)ctx=new AudioContext({latencyHint:'interactive'});
+ playing=true;owner=crypto.randomUUID();status('按原轨迹重新求解');stream(gen);
+};
+function send(action){
+ if(reviewing&&action!=='release'){let drag=point;halt();point=drag}
+ if(!playing&&action==='release')return;
+ if(!ctx)ctx=new AudioContext({latencyHint:'interactive'});
+ pend.push(action);
+ if(!playing){playing=true;owner=crypto.randomUUID();status('正在启动');stream(gen)}
+}
+$('perform').onpointerdown=e=>{if(cfg.sustained){e.preventDefault();e.target.setPointerCapture(e.pointerId);e.target.classList.add('active');send('trigger')}};
+$('perform').onlostpointercapture=()=>{if(cfg.sustained){$('perform').classList.remove('active');send('release')}};
+$('perform').onclick=()=>{if(!cfg.sustained)send('trigger')};
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&e.target.tagName!=='INPUT'){e.preventDefault();send('trigger')}});
+document.addEventListener('keyup',e=>{if(e.code==='Space'&&cfg.sustained)send('release')});
+$('demo').onclick=()=>send('demo');$('reset').onclick=halt;
+document.onvisibilitychange=()=>{if(document.hidden&&playing)halt()};
+let point=null,feedback=null;
+function boardDraw(data) {
+ if(!cfg?.board)return;
+ feedback=data;
+ const board=$('finger'),[L,sp,ta,frets]=cfg.board,w=Math.round(board.clientWidth),h=board.clientHeight;
+ if(w<50)return;
+ const px=devicePixelRatio;
+ board.width=w*px;board.height=h*px;
+ const p=board.getContext('2d');p.scale(px,px);
+ const origin=frets>20?169:190,X=x=>w*(x-origin)/(644-origin),Y=y=>h*(.5-y/64);
+ const g=p.createLinearGradient(0,0,w,0);
+ g.addColorStop(0,'#432e24');g.addColorStop(.65,'#583e32');g.addColorStop(1,'#332820');
+ p.fillStyle=g;p.fillRect(0,0,w,h);
+ p.font='11px ui-monospace, monospace';p.textAlign='center';
+ for(let i=1;i<=frets;i++){
+   const x=L*2**(-i/12),m=X(x*(1+2**(1/12))*.5);
+   p.fillStyle='#bbaa92';p.fillRect(X(x)-.7,0,1.4,h);
+   if(m>12 && m<w-10 && (w>650||[3,5,7,9,12,15,17].includes(i))){
+     p.fillStyle='#dfc5a1';p.fillText(i,m,h-5)
+   }
+   if([3,5,7,9,12,15,17].includes(i)) for(let y of i===12?[-10,10]:[0]){
+     p.beginPath();p.fillStyle='#d2bea1';p.arc(m,Y(y),3.5,0,7);p.fill()
+   }
+ }
+ const active=[];
+ for(let j=0;j<6;j++){
+   const pressed=data && data[j]>.001;
+   if(pressed)active.push(6-j);
+   p.strokeStyle=pressed?'#ffbf6a':j<3?'#dfc296':'#dbd7cf';
+   p.lineWidth=(6-j)*.28+.65+(pressed?.65:0);p.beginPath();
+   for(let i=0;i<=48;i++){
+     const x=i*L/48,y=(2.5-j)*(sp-ta*i/48)+(data?data[19+j*49+i]:0);
+     p.lineTo(X(x),Y(y))
+   }
+   p.stroke();
+   const y=(2.5-j)*(sp-ta*195/L);
+   p.fillStyle='#251d17';p.fillRect(2,Y(y)-6,14,12);p.fillStyle='#f4ead7';p.fillText(6-j,9,Y(y)+4)
+ }
+ if(data&&data[15]>0&&data[14]-data[15]<16){
+    p.fillStyle='#53d9b987';p.strokeStyle='#e0fff6';p.lineWidth=1.4;p.beginPath();
+    p.arc(X(data[12]),Y(data[13]),9.5,0,7);p.fill();p.stroke()
+ }
+ if(point){
+    p.strokeStyle='#fff';p.lineWidth=1.2;p.beginPath();p.arc(X(point[0]),Y(point[1]),5,0,7);p.stroke()
+ }
+ const played=data?[...data.slice(313,319)].flatMap((x,i)=>x>.001?[6-i]:[]):[];
+ $('contact').textContent=(active.length?'工具 '+active.join('、')+' 弦':'工具未触弦')+(played.length?'　拨指 '+played.join('、')+' 弦':'');
+ $('axes').textContent='触点三轴峰值  '+(data?[...data.slice(16,19)].map(q=>q.toFixed(2)).join(' / '):'— / — / —')+' N';
+}
+function touchAt(e) {
+ const b=$('finger').getBoundingClientRect(),clamp=x=>Math.max(0,Math.min(1,x));
+ const start=cfg.board[3]>20?169:190;return [start+(644-start)*clamp((e.clientX-b.left)/b.width),32-64*clamp((e.clientY-b.top)/b.height),
+   e.pointerType==='pen'&&e.pressure>0?2.4*e.pressure:params[3],Number($('stroke').checked),params[4]]
+}
+const finger=$('finger');
+finger.onpointerdown=e=>{
+ if(point||!cfg.board)return;
+ e.preventDefault();finger.setPointerCapture(e.pointerId);point=touchAt(e);
+ send('manual');boardDraw(feedback)
+};
+finger.onpointermove=e=>{if(point&&finger.hasPointerCapture(e.pointerId)){point=touchAt(e);boardDraw(feedback)}};
+finger.onlostpointercapture=()=>{if(point){point=null;send('release');boardDraw(feedback)}};
+new ResizeObserver(()=>boardDraw(feedback)).observe(finger);
+$('tool').onchange=$('physics').onchange=()=>{halt();$('tiltArea').hidden=!['lattice','surface'].includes($('tool').value);const mesh=!!$('tool').selectedOptions[0].hasAttribute('data-mesh');$('physics').disabled=mesh;if(mesh)$('physics').value='coupled';status('接触条件已切换 · 可复算原轨迹')};
+$('profile').onchange=()=>{halt();status('琴体已切换 · 保留动作参数')};
+$('select').onchange=e=>choose(+e.target.value);
+
+choose(Math.max(0,app.panels.findIndex(v=>v.kind===location.hash.slice(1))));update();
+
+async function view(){
+const T=await import('/three.js'),can=$('stage'),sc=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.001,100);
+renderer=new T.WebGLRenderer({canvas:can,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.03;
+const key=new T.DirectionalLight(0xffeed7,2.15),rim=new T.DirectionalLight(0xfffafa,2.8);
+key.position.set(-2,4,4);rim.position.set(1,2,-4);sc.add(new T.HemisphereLight(0xfffaf0,0x879b96,1.6),key,rim);
+const studio=new T.Scene();studio.background=new T.Color(0x999992);
+for(const [x,y,z,w,h,power] of [[-3,3,1,2,4,3],[1.4,1,-3,4,1,4],[-1,-4,2,5,1,.05],[0,4,0,4,1,3]]){
+ const lamp=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(power,power,power),side:T.DoubleSide}));
+ lamp.position.set(x,y,z);lamp.lookAt(0,0,0);studio.add(lamp)
+}
+let pm=new T.PMREMGenerator(renderer);sc.environment=pm.fromScene(studio,.03).texture;pm.dispose();
+let group,zoom=1,dx=0,dy=0,pose,loadid=0;
+function draw(){
+ if(!group)return;let w=can.clientWidth,h=can.clientHeight;
+ renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+ group.rotation.set(pose[0]+dy,pose[1]+dx,pose[2],'YXZ');
+ cam.position.z=1.94*Math.max(1,1/cam.aspect)/zoom;renderer.render(sc,cam);
+}
+function reset(){zoom=1;dx=dy=0;draw()}
+$('home').onclick=reset;new ResizeObserver(draw).observe(can);
+let start;can.onpointerdown=e=>{can.setPointerCapture(e.pointerId);start=[e.clientX,e.clientY,dx,dy]};
+can.onpointermove=e=>{if(start){dx=start[2]+(e.clientX-start[0])*.009;dy=start[3]+(e.clientY-start[1])*.009;draw()}};
+can.onlostpointercapture=()=>{start=null};can.onwheel=e=>{e.preventDefault();zoom=Math.max(.48,Math.min(3.25,zoom*Math.exp(-e.deltaY*.0015)));draw()};
+show=async kind=>{
+ const ticket=++loadid;
+ if(group){sc.remove(group);for(let mesh of group.children){mesh.geometry.dispose();mesh.material.dispose()}group=null;renderer.clear()}
+ $('fallback').textContent='正在加载模型…';
+ const response=await fetch('/'+kind);if(!response.ok){$('fallback').textContent='暂无预览 · 可直接试奏';return}
+ const data=await response.arrayBuffer();if(ticket!==loadid)return;
+ const len=new DataView(data).getUint32(0,true),head=JSON.parse(new TextDecoder().decode(new Uint8Array(data,4,len)));
+ let off=len+4;
+ group=new T.Group();
+ for(const [m,v,f] of head.meshes){
+  const geom=new T.BufferGeometry();
+  geom.setAttribute('position',new T.BufferAttribute(new Float32Array(data,off,v*3),3));off+=v*12;
+  geom.setIndex(new T.BufferAttribute(new Uint32Array(data,off,f*3),1));off+=f*12;
+  geom.computeVertexNormals();
+  let material=new T.MeshStandardMaterial({color:new T.Color(...m.slice(0,3)),roughness:m[3],metalness:m[4],side:T.DoubleSide});
+  group.add(new T.Mesh(geom,material))
+ }
+ const box=new T.Box3().setFromObject(group),center=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3());
+ for(const mesh of group.children)mesh.position.sub(center);
+ let max=Math.max(...size.toArray());
+ pose=kind==='triangle'?[-1.39,-.36,.04]:kind==='grand_piano'?[-.91,-.26,-.14]:[-.45,-.18,.29];
+ if(['violin','cello','viola','double_bass'].includes(kind))pose=size.y>size.x?[-.38,-.12,-1.27]:[-.38,-.12,.31];
+ if(cfg.unit==='Pa')pose=[-.52,-.24,.38];
+ if(['ukulele','electric_bass','zhongruan','mandolin','guqin'].includes(kind))pose=[-.48,-.17,.15];
+ if(['glockenspiel','xylophone','vibraphone'].includes(kind))pose=[-.79,-.36,.11];
+ if(['erhu','maracas','gong','sheng','zhonghu','gaohu','banhu','panpipes','saxophone','bassoon','harp','upright_piano','small_gong','suspended_cymbal','hi_hat','djembe','tuba'].includes(kind))pose=[-1.22,-.25,.1];
+ if(['timpani','snare','yangqin'].includes(kind))pose=[-.83,-.27,.07];
+ if(['trombone','trumpet'].includes(kind))pose=[-1.34,-.2,.19];
+ group.scale.setScalar((kind==='triangle'?.73:kind==='grand_piano'?.64:kind==='violin'?.85:
+ ['gong','sheng','timpani','snare','yangqin','upright_piano','harp','hi_hat','bassoon','saxophone','tuba','suspended_cymbal','panpipes','zhonghu','gaohu','banhu'].includes(kind)?.79:1.07)/max);
+ sc.add(group);$('fallback').textContent='';$('part').textContent='OPENUSD  /  '+head.parts+' 部件';reset()
+};
+show(cfg.kind)
+}
+view().catch(e=>{$('fallback').textContent='三维预览需要 WebGL 2 · 可直接试奏';console.warn(e)});
+</script></html>

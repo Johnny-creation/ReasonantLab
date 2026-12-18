@@ -1,0 +1,40 @@
+{
+  "id": "marimba",
+  "name_zh": "马林巴琴",
+  "family": "条板与钟",
+  "path": "instruments/marimba/marimba.usdz",
+  "bytes": 8268871,
+  "sha256": "cf9ed10e491d6ac627ab02801debc350031adfec78a93c587fb2719f7270ae20",
+  "input": "tool",
+  "engine": "mallets",
+  "mechanism_zh": "双槌 · 削切音条 · 共鸣管",
+  "controls": [
+    "left_dx_m",
+    "left_dy_m",
+    "left_drop_m",
+    "right_dx_m",
+    "right_dy_m",
+    "right_drop_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 348,
+  "collision_prims": 641,
+  "rigid_body_prims": 0,
+  "texture_files": 6,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "同型号异槌条件仅作外部对照，拟合改善很小",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "双槌三轴弹性反馈与管口耦合",
+    "reference": "University of Iowa · Musical Instrument Samples · Marimba.cord.ff.C4.stereo.aif · ff",
+    "reference_url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Percussion/Marimba/Marimba.cord.ff.C4.stereo.aif",
+    "reference_sha256": "14f11ba09aacaaffb9414e233eeb341ca2e233b7b117456253ca76168dbdbc4a",
+    "candidate_selected": true,
+    "js48_selected": 0.018330552004305865,
+    "js48_interactive": 0.018330552004305865
+  }
+}

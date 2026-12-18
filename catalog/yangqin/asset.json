@@ -1,0 +1,43 @@
+{
+  "id": "yangqin",
+  "name_zh": "扬琴",
+  "family": "拨弦与击弦",
+  "path": "instruments/yangqin/yangqin.usdz",
+  "bytes": 9723515,
+  "sha256": "9d2767ef8c85145d8ed63f8d89c366530ad5c8147cf73c96a0f7b3941a747abe",
+  "input": "tool",
+  "engine": "yangqin",
+  "mechanism_zh": "双琴竹 · 跨码复弦 · 五排琴码",
+  "controls": [
+    "left_x_m",
+    "left_y_m",
+    "left_z_m",
+    "left_hardness",
+    "right_x_m",
+    "right_y_m",
+    "right_z_m",
+    "right_hardness",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 1022,
+  "collision_prims": 1020,
+  "rigid_body_prims": 47,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "实录音高低于标准 C4，另测同录音预张力。琴竹的实际刚度、左右击弦位置未核实。留出 17 对的 48 带距离中位数 0.470 → 0.490。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "琴竹弯曲与多根弦的非线性压入接触",
+    "reference": "CTIS · 【扬琴】 空弦音 自然衰减 力度弱 第一遍.wav · 弱 · 256.41 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "a6b572e09056fb152116326cf687372286b986063278d1b3b61941e66e0fe186",
+    "candidate_selected": true,
+    "js48_selected": 0.0823434540328985,
+    "js48_interactive": 0.08229289932702026
+  }
+}

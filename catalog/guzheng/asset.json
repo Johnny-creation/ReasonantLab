@@ -1,0 +1,43 @@
+{
+  "id": "guzheng",
+  "name_zh": "古筝",
+  "family": "拨弦与击弦",
+  "path": "instruments/guzheng/guzheng.usdz",
+  "bytes": 7930255,
+  "sha256": "4f34c2093b96d02cf1390e1fe7e3736ef88612e22e20a9a270e03dce487c62d3",
+  "input": "tool",
+  "engine": "zither",
+  "mechanism_zh": "指甲 · 双弦段 · 活动筝码 · 桐木面板",
+  "controls": [
+    "pick_x_m",
+    "pick_y_m",
+    "pick_z_m",
+    "pick_radius_m",
+    "left_x_m",
+    "left_y_m",
+    "left_force_N",
+    "push_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 189,
+  "collision_prims": 184,
+  "rigid_body_prims": 21,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "各琴码左右弦段的摩擦滑移与按弦力尚缺实测。留出 41 对的 48 带距离中位数 0.616 → 0.602。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "圆头与弦的非线性压入、压缩相关耗散和结构参数",
+    "reference": "CTIS · 【古筝】音阶 速度慢 力度中强 第一遍.wav · 中强 · 295.43 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "4770264cea866aab3bad7f0ea398fc9399cbe6246ece0d67b436cfd3264fdb24",
+    "candidate_selected": true,
+    "js48_selected": 0.15356739755806179,
+    "js48_interactive": 0.1573662669705526
+  }
+}

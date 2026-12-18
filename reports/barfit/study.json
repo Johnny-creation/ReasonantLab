@@ -1,0 +1,2019 @@
+{
+  "source": "10.3390/app12126275",
+  "train": [
+    "T1A",
+    "T2A"
+  ],
+  "parameters": {
+    "stainless": {
+      "rigidity_ratio": 1.0868553661542313,
+      "loss_factor": 0.0003854739235766531,
+      "hammer_mass": 0.002190429023932314
+    },
+    "aluminium": {
+      "rigidity_ratio": 0.9349425739751759,
+      "loss_factor": 0.00044859836641652725,
+      "hammer_mass": 0.002190429023932314
+    }
+  },
+  "mic_exploratory_m": [
+    0.12973255160599215,
+    0.10652910614342916,
+    -0.024399785286386293
+  ],
+  "hashes": {
+    "resonantlab/barfit.py": "a6ee227fc369142b55e2191d8b485d6f1fc3e2734c0ae0ada5a99a09f22cb702",
+    "resonantlab/ringing.py": "aceaf34fa2723611a6e6338273e07fac06a7bb46399add6e6b51f7412e275533",
+    "resonantlab/ringing.c": "bdcec95d04231dd5a78543e7127629766bf1ae96c464111acf7f63309df4c9bf",
+    "resonantlab/triangle.py": "bc0075844389e8926428680fddfba11b16b6e5f091d9af1bb2a15f1ddf531df6",
+    "tools/barfit_data.py": "c566c4be1d76a780553a52dcbaf4ed31adaa95ffb35e0e7abb9dd97dada67c90",
+    "tools/barfit_study.py": "70b973748d27f11792919fe4c1fc4a9f2c04be3e684964c7d897962e50a77fbe",
+    "runs/barfit/measured.json": "d090bcf7cb349e544868bf9a675e3874615fccc6bf4760f877b2be63c1452307"
+  },
+  "structural": {
+    "T1": {
+      "stock_mm": 442.40841125060547,
+      "fillet_mm": 6.056621836508964,
+      "hook_arc": 0.6725828462366217,
+      "straight_mm": [
+        138.50962325693533,
+        140.0192465138707,
+        138.50962325693533
+      ],
+      "elastic_Hz": [
+        158.95410615865367,
+        159.00552748812683,
+        265.7541512204014,
+        819.4608762512478,
+        999.821191635333,
+        1477.545828576169,
+        1515.3464853331345,
+        1633.3682139447053,
+        1640.328455622874
+      ],
+      "out_of_plane_fraction": [
+        0.999999998344134,
+        1.6764712282634234e-09,
+        9.771379994278237e-16,
+        1.0,
+        3.838839450658974e-19,
+        1.0,
+        2.558148820728043e-17,
+        1.0,
+        2.0509267397157947e-17
+      ],
+      "refinement": {
+        "mode_max_delta_pct": 0.0888241419307656,
+        "pulse_max_delta_pct": 0.013797751697075533,
+        "impulse_delta_pct": 0.0003901336999012628
+      }
+    },
+    "T2": {
+      "stock_mm": 453.5198776437241,
+      "fillet_mm": 14.77693286102713,
+      "hook_arc": 0.6670194401867049,
+      "straight_mm": [
+        135.53893483800022,
+        120.5445363426671,
+        135.53893483800022
+      ],
+      "elastic_Hz": [
+        169.55723168287685,
+        169.9546882227664,
+        298.8045066452428,
+        854.0946492265078,
+        1041.8924379912746,
+        1564.9977136641985,
+        1612.5351637972085,
+        1856.9564201923922,
+        1888.6464186636024
+      ],
+      "out_of_plane_fraction": [
+        0.9999999999990677,
+        9.425343961969195e-13,
+        7.178127200328824e-16,
+        1.0,
+        8.493294178007248e-18,
+        1.0,
+        1.3611634365421195e-16,
+        1.0,
+        4.4863713262494906e-17
+      ],
+      "refinement": {
+        "mode_max_delta_pct": 0.05359237971684916,
+        "pulse_max_delta_pct": 0.022659801648006184,
+        "impulse_delta_pct": 0.0008427773911412473
+      }
+    },
+    "T3": {
+      "stock_mm": 605.2917752760222,
+      "fillet_mm": 16.50288740811759,
+      "hook_arc": 0.6662800453105588,
+      "straight_mm": [
+        184.71616053755167,
+        166.73232107510333,
+        184.71616053755167
+      ],
+      "elastic_Hz": [
+        94.97819535977175,
+        96.37102279162008,
+        168.6787464840725,
+        495.9237181109348,
+        599.1616204576045,
+        884.8951000272571,
+        909.1621848634647,
+        1038.4757907255453,
+        1053.912436745693
+      ],
+      "out_of_plane_fraction": [
+        0.9999999999987234,
+        1.2961521271900815e-12,
+        2.9018968275129e-16,
+        1.0,
+        1.830213916930307e-18,
+        1.0,
+        1.0758725451913102e-16,
+        1.0,
+        3.151545114143968e-17
+      ],
+      "refinement": {
+        "mode_max_delta_pct": 0.05910980186814019,
+        "pulse_max_delta_pct": 0.011209298709957682,
+        "impulse_delta_pct": 0.0007096230746239662
+      }
+    }
+  },
+  "comparisons": {
+    "nominal": {
+      "rows": {
+        "T1A": {
+          "train": true,
+          "pulse": {
+            "impulse_mNs": 0.2550036967343808,
+            "approach_m_s": 0.06723355872671932,
+            "impulse_relative_error": -1.0293897478863556e-07,
+            "peak_observed_N": 7.79063,
+            "peak_predicted_N": 8.550331888163457,
+            "peak_error_pct": 9.75148207736034,
+            "fwhm_observed_us": 29.41176462,
+            "fwhm_predicted_us": 30.381944444444446,
+            "force_relative_l2": 0.2197561259305366,
+            "force_cosine": 0.9845463091336978
+          },
+          "dominant_observed_Hz": 1657.1,
+          "dominant_predicted_Hz": 3228.1494140625,
+          "dominant_error_pct": 94.80715793026977,
+          "strongest_Hz": [
+            3228.1494140625,
+            1640.2587890625,
+            3956.1767578125,
+            4636.04736328125,
+            1515.380859375,
+            999.755859375,
+            3767.76123046875,
+            2904.78515625
+          ],
+          "relative_dB": [
+            0.0,
+            -4.725450889687898,
+            -5.513107012902321,
+            -6.412379978609827,
+            -11.374363071560191,
+            -15.335620890112507,
+            -27.47250620174306,
+            -32.98512203931036
+          ],
+          "decay_observed_per_s": 10.309,
+          "decay_digitized_per_s": 9.26380266624226,
+          "decay_predicted_per_s": 10.308854998851423,
+          "predicted_negative_peak_Pa_proxy": [
+            0.12484069148727228,
+            0.09818970319894725,
+            0.08622979465798311,
+            0.0648529841006682,
+            0.05278727585692812,
+            0.044186065086391356,
+            0.03728655651592396,
+            0.029375423810765675,
+            0.022497045110136338,
+            0.01999949685895423
+          ],
+          "envelope_rmse_dB": 0.9608591293422941,
+          "modes": [
+            {
+              "rank": 1,
+              "train": true,
+              "observed_Hz": 159.43,
+              "nominal_Hz": 152.54035183885267,
+              "corrected_Hz": 159.00552748812683,
+              "nominal_error_pct": -4.321425177913396,
+              "corrected_error_pct": -0.2662438135063505,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 527.0813895596813
+            },
+            {
+              "rank": 5,
+              "train": true,
+              "observed_Hz": 997.3,
+              "nominal_Hz": 959.0458434101979,
+              "corrected_Hz": 999.821191635333,
+              "nominal_error_pct": -3.835772244039115,
+              "corrected_error_pct": 0.2528017281994366,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 0.2462508146996889
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1531.33,
+              "nominal_Hz": 1453.5408729655815,
+              "corrected_Hz": 1515.3464853331345,
+              "nominal_error_pct": -5.079840859541607,
+              "corrected_error_pct": -1.043766834507609,
+              "detectable_peak_Hz": 1515.380859375,
+              "detectable_peak_error_pct": -1.0415221163955435
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1657.1,
+              "nominal_Hz": 1566.745027549402,
+              "corrected_Hz": 1633.3682139447053,
+              "nominal_error_pct": -5.452596249508046,
+              "corrected_error_pct": -1.4321275756016272,
+              "detectable_peak_Hz": 1640.2587890625,
+              "detectable_peak_error_pct": -1.0163062541488133
+            }
+          ]
+        },
+        "T1B": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.22754481578896804,
+            "approach_m_s": 0.05983204529733146,
+            "impulse_relative_error": -1.1541444278062585e-07,
+            "peak_observed_N": 6.57496,
+            "peak_predicted_N": 7.44175497320653,
+            "peak_error_pct": 13.183273711270193,
+            "fwhm_observed_us": 34.106412,
+            "fwhm_predicted_us": 30.381944444444446,
+            "force_relative_l2": 0.26607158500742284,
+            "force_cosine": 0.9734512279850894
+          },
+          "dominant_observed_Hz": 1657.1,
+          "dominant_predicted_Hz": 3956.1767578125,
+          "dominant_error_pct": 138.74097868641,
+          "strongest_Hz": [
+            3956.1767578125,
+            1640.2587890625,
+            999.755859375,
+            3767.76123046875,
+            4869.873046875,
+            1630.92041015625,
+            3946.6552734375,
+            3965.51513671875
+          ],
+          "relative_dB": [
+            0.0,
+            -0.27513734476239715,
+            -4.638517318746298,
+            -20.611367146353334,
+            -33.02398029132165,
+            -35.54218561682716,
+            -38.83102286952723,
+            -38.83201477219781
+          ],
+          "decay_observed_per_s": 9.0087,
+          "decay_digitized_per_s": 8.759556951738482,
+          "decay_predicted_per_s": 9.425544757351995,
+          "predicted_negative_peak_Pa_proxy": [
+            0.10553979607290967,
+            0.08804773632367506,
+            0.06963340010499677,
+            0.05403346499899987,
+            0.04549054764309448,
+            0.038706777132583116,
+            0.031799782457132775,
+            0.02790734668025304,
+            0.022425929960078722,
+            0.01948069972017905
+          ],
+          "envelope_rmse_dB": 1.0363518102660447,
+          "modes": [
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 996.97,
+              "nominal_Hz": 959.0458434101979,
+              "corrected_Hz": 999.821191635333,
+              "nominal_error_pct": -3.8039416020343775,
+              "corrected_error_pct": 0.2859857002049271,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 0.2794326183335416
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1657.1,
+              "nominal_Hz": 1566.745027549402,
+              "corrected_Hz": 1633.3682139447053,
+              "nominal_error_pct": -5.452596249508046,
+              "corrected_error_pct": -1.4321275756016272,
+              "detectable_peak_Hz": 1640.2587890625,
+              "detectable_peak_error_pct": -1.0163062541488133
+            }
+          ]
+        },
+        "T1C": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.28107164710029203,
+            "approach_m_s": 0.07417208303629237,
+            "impulse_relative_error": -1.1042727077192893e-07,
+            "peak_observed_N": 8.20364,
+            "peak_predicted_N": 9.613895307737373,
+            "peak_error_pct": 17.19060450894203,
+            "fwhm_observed_us": 33.519552960000006,
+            "fwhm_predicted_us": 29.51388888888889,
+            "force_relative_l2": 0.2885954090761373,
+            "force_cosine": 0.9690913811056832
+          },
+          "dominant_observed_Hz": 1657.1,
+          "dominant_predicted_Hz": 3228.1494140625,
+          "dominant_error_pct": 94.80715793026977,
+          "strongest_Hz": [
+            3228.1494140625,
+            1640.2587890625,
+            3956.1767578125,
+            4636.04736328125,
+            1515.380859375,
+            999.755859375,
+            3767.76123046875,
+            2904.78515625
+          ],
+          "relative_dB": [
+            0.0,
+            -4.733605462862806,
+            -5.509080098213288,
+            -6.40344716755677,
+            -11.377966259891787,
+            -15.350377487222922,
+            -27.469512520619716,
+            -32.98672692689618
+          ],
+          "decay_observed_per_s": 9.7275,
+          "decay_digitized_per_s": 10.85296761314127,
+          "decay_predicted_per_s": 10.054031159094036,
+          "predicted_negative_peak_Pa_proxy": [
+            0.1514790204812528,
+            0.12658668014531513,
+            0.09031605087948497,
+            0.06660051142146657,
+            0.05685687835372254,
+            0.04651712097803556,
+            0.04170176818357634,
+            0.03277594968698588,
+            0.029648673906310128,
+            0.024640750983089155
+          ],
+          "envelope_rmse_dB": 0.8064018550783373,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 159.53,
+              "nominal_Hz": 152.54035183885267,
+              "corrected_Hz": 159.00552748812683,
+              "nominal_error_pct": -4.381400464581786,
+              "corrected_error_pct": -0.3287610555213205,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 526.6883090171127
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 996.97,
+              "nominal_Hz": 959.0458434101979,
+              "corrected_Hz": 999.821191635333,
+              "nominal_error_pct": -3.8039416020343775,
+              "corrected_error_pct": 0.2859857002049271,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 0.2794326183335416
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1531.66,
+              "nominal_Hz": 1453.5408729655815,
+              "corrected_Hz": 1515.3464853331345,
+              "nominal_error_pct": -5.100291646606858,
+              "corrected_error_pct": -1.0650872038745929,
+              "detectable_peak_Hz": 1515.380859375,
+              "detectable_peak_error_pct": -1.0628429693926855
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1657.1,
+              "nominal_Hz": 1566.745027549402,
+              "corrected_Hz": 1633.3682139447053,
+              "nominal_error_pct": -5.452596249508046,
+              "corrected_error_pct": -1.4321275756016272,
+              "detectable_peak_Hz": 1640.2587890625,
+              "detectable_peak_error_pct": -1.0163062541488133
+            }
+          ]
+        },
+        "T2A": {
+          "train": true,
+          "pulse": {
+            "impulse_mNs": 0.13041607808741398,
+            "approach_m_s": 0.03685337510249782,
+            "impulse_relative_error": -4.4813257438214293e-08,
+            "peak_observed_N": 3.40924,
+            "peak_predicted_N": 3.096835390906408,
+            "peak_error_pct": -9.16346778442092,
+            "fwhm_observed_us": 36.488027519999996,
+            "fwhm_predicted_us": 42.53472222222222,
+            "force_relative_l2": 0.11155128969175557,
+            "force_cosine": 0.9937660246055948
+          },
+          "dominant_observed_Hz": 1876.06,
+          "dominant_predicted_Hz": 3449.15771484375,
+          "dominant_error_pct": 83.8511409466515,
+          "strongest_Hz": [
+            3449.15771484375,
+            1888.73291015625,
+            4180.84716796875,
+            1612.60986328125,
+            1041.8701171875,
+            3908.38623046875,
+            3045.95947265625,
+            4814.94140625
+          ],
+          "relative_dB": [
+            0.0,
+            -3.4945576584243336,
+            -4.0682409771788555,
+            -10.608725717715906,
+            -17.09848791943405,
+            -27.86468695396101,
+            -30.1323790463237,
+            -34.944231476617595
+          ],
+          "decay_observed_per_s": 10.632,
+          "decay_digitized_per_s": 12.209644783575643,
+          "decay_predicted_per_s": 10.633231513884946,
+          "predicted_negative_peak_Pa_proxy": [
+            0.14607086757508614,
+            0.12364473293927489,
+            0.09550649429487541,
+            0.07304916288762613,
+            0.06027329028254129,
+            0.05094582253561784,
+            0.04408692735469413,
+            0.03149699796298346,
+            0.025378464239873822,
+            0.022649620003692132
+          ],
+          "envelope_rmse_dB": 2.613583299364405,
+          "modes": [
+            {
+              "rank": 1,
+              "train": true,
+              "observed_Hz": 168.13,
+              "nominal_Hz": 175.73656287822524,
+              "corrected_Hz": 169.9546882227664,
+              "nominal_error_pct": 4.524215118197383,
+              "corrected_error_pct": 1.0852841389201284,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 519.6812687726759
+            },
+            {
+              "rank": 4,
+              "train": false,
+              "observed_Hz": 878.13,
+              "nominal_Hz": 883.3107030190596,
+              "corrected_Hz": 854.0946492265078,
+              "nominal_error_pct": 0.5899699382847068,
+              "corrected_error_pct": -2.7371062113231703,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 18.64645521591337
+            },
+            {
+              "rank": 5,
+              "train": true,
+              "observed_Hz": 1053.0,
+              "nominal_Hz": 1077.522927021642,
+              "corrected_Hz": 1041.8924379912746,
+              "nominal_error_pct": 2.3288629650182413,
+              "corrected_error_pct": -1.0548491936111515,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": -1.0569689280626737
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1605.8,
+              "nominal_Hz": 1667.6878360582461,
+              "corrected_Hz": 1612.5351637972085,
+              "nominal_error_pct": 3.8540189350010134,
+              "corrected_error_pct": 0.41942731331476857,
+              "detectable_peak_Hz": 1612.60986328125,
+              "detectable_peak_error_pct": 0.42407916809379387
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1876.06,
+              "nominal_Hz": 1920.477368111732,
+              "corrected_Hz": 1856.9564201923922,
+              "nominal_error_pct": 2.367587822976458,
+              "corrected_error_pct": -1.0182819210263871,
+              "detectable_peak_Hz": 1888.73291015625,
+              "detectable_peak_error_pct": 0.6755066552375677
+            }
+          ]
+        },
+        "T2B": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.1744757330224428,
+            "approach_m_s": 0.04963390397359153,
+            "impulse_relative_error": -3.470221499046744e-08,
+            "peak_observed_N": 4.35794,
+            "peak_predicted_N": 4.443848862130441,
+            "peak_error_pct": 1.9713181487225784,
+            "fwhm_observed_us": 39.018250439999996,
+            "fwhm_predicted_us": 39.93055555555556,
+            "force_relative_l2": 0.3189972297957602,
+            "force_cosine": 0.9519750565600479
+          },
+          "dominant_observed_Hz": 1876.29,
+          "dominant_predicted_Hz": 1888.73291015625,
+          "dominant_error_pct": 0.6631656170554612,
+          "strongest_Hz": [
+            1888.73291015625,
+            4180.84716796875,
+            1041.8701171875,
+            3908.38623046875,
+            1857.0556640625,
+            1879.0283203125,
+            1898.25439453125,
+            4168.5791015625
+          ],
+          "relative_dB": [
+            0.0,
+            -1.5266362463965613,
+            -9.087872865845512,
+            -23.10425575957555,
+            -37.37776679992463,
+            -40.62670658896135,
+            -40.62786586249526,
+            -46.22303744580396
+          ],
+          "decay_observed_per_s": 9.5081,
+          "decay_digitized_per_s": 10.128180472506171,
+          "decay_predicted_per_s": 10.805608067714441,
+          "predicted_negative_peak_Pa_proxy": [
+            0.19566400338967616,
+            0.1460328799289185,
+            0.10164747253006388,
+            0.0889589431157101,
+            0.07607130165590947,
+            0.057579102977717206,
+            0.04979820127983581,
+            0.03634699152733672,
+            0.03077684259983782,
+            0.027690068452063347
+          ],
+          "envelope_rmse_dB": 0.582424856889836,
+          "modes": [
+            {
+              "rank": 4,
+              "train": false,
+              "observed_Hz": 878.1,
+              "nominal_Hz": 883.3107030190596,
+              "corrected_Hz": 854.0946492265078,
+              "nominal_error_pct": 0.5934065617879014,
+              "corrected_error_pct": -2.7337832562911,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 18.65050873334473
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 1052.9,
+              "nominal_Hz": 1077.522927021642,
+              "corrected_Hz": 1041.8924379912746,
+              "nominal_error_pct": 2.3385817287151722,
+              "corrected_error_pct": -1.0454518006197566,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": -1.0475717363947257
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1606.0,
+              "nominal_Hz": 1667.6878360582461,
+              "corrected_Hz": 1612.5351637972085,
+              "nominal_error_pct": 3.8410856823316353,
+              "corrected_error_pct": 0.40692178064809514,
+              "detectable_peak_Hz": 1857.0556640625,
+              "detectable_peak_error_pct": 15.632357662671236
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1876.29,
+              "nominal_Hz": 1920.477368111732,
+              "corrected_Hz": 1856.9564201923922,
+              "nominal_error_pct": 2.355039365542222,
+              "corrected_error_pct": -1.030415330658252,
+              "detectable_peak_Hz": 1888.73291015625,
+              "detectable_peak_error_pct": 0.6631656170554612
+            }
+          ]
+        },
+        "T2C": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.3188998983265872,
+            "approach_m_s": 0.09195793211993432,
+            "impulse_relative_error": -5.17499140206823e-08,
+            "peak_observed_N": 9.25364,
+            "peak_predicted_N": 9.213328826729434,
+            "peak_error_pct": -0.4356250434484843,
+            "fwhm_observed_us": 30.30303024,
+            "fwhm_predicted_us": 34.72222222222222,
+            "force_relative_l2": 0.15048570381898216,
+            "force_cosine": 0.9911466616897874
+          },
+          "dominant_observed_Hz": 1876.57,
+          "dominant_predicted_Hz": 3449.15771484375,
+          "dominant_error_pct": 83.80117527423705,
+          "strongest_Hz": [
+            3449.15771484375,
+            1888.73291015625,
+            4180.84716796875,
+            1612.60986328125,
+            1041.8701171875,
+            3908.38623046875,
+            3045.95947265625,
+            4814.94140625
+          ],
+          "relative_dB": [
+            0.0,
+            -3.6047489761829263,
+            -3.9957301300166344,
+            -10.723293853785524,
+            -17.24996608300829,
+            -27.82085456808956,
+            -30.166226025129447,
+            -34.798409332609154
+          ],
+          "decay_observed_per_s": 16.2703,
+          "decay_digitized_per_s": 14.464680517710224,
+          "decay_predicted_per_s": 11.151488321078402,
+          "predicted_negative_peak_Pa_proxy": [
+            0.4191381858050312,
+            0.3179251375403586,
+            0.2716540043258551,
+            0.21230253076485273,
+            0.16211984500220827,
+            0.1273977638366909,
+            0.0919028838456741,
+            0.0786506979360019,
+            0.06430678740733291,
+            0.06581313283111066
+          ],
+          "envelope_rmse_dB": 4.2108253761667385,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 168.2,
+              "nominal_Hz": 175.73656287822524,
+              "corrected_Hz": 169.9546882227664,
+              "nominal_error_pct": 4.480715147577441,
+              "corrected_error_pct": 1.0432153524176035,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 519.423375260107
+            },
+            {
+              "rank": 4,
+              "train": false,
+              "observed_Hz": 878.17,
+              "nominal_Hz": 883.3107030190596,
+              "corrected_Hz": 854.0946492265078,
+              "nominal_error_pct": 0.5853881388637294,
+              "corrected_error_pct": -2.7415364648635365,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 18.641050956819292
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 1054.71,
+              "nominal_Hz": 1077.522927021642,
+              "corrected_Hz": 1041.8924379912746,
+              "nominal_error_pct": 2.1629573078516318,
+              "corrected_error_pct": -1.2152688424993952,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": -1.2173851402281222
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1597.66,
+              "nominal_Hz": 1667.6878360582461,
+              "corrected_Hz": 1612.5351637972085,
+              "nominal_error_pct": 4.3831501106772475,
+              "corrected_error_pct": 0.9310594117151627,
+              "detectable_peak_Hz": 1612.60986328125,
+              "detectable_peak_error_pct": 0.9357349674680382
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1876.57,
+              "nominal_Hz": 1920.477368111732,
+              "corrected_Hz": 1856.9564201923922,
+              "nominal_error_pct": 2.339767134278614,
+              "corrected_error_pct": -1.0451824236563323,
+              "detectable_peak_Hz": 1888.73291015625,
+              "detectable_peak_error_pct": 0.6481458275603869
+            }
+          ]
+        },
+        "T3A": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.30537066597792295,
+            "approach_m_s": 0.08773527329085595,
+            "impulse_relative_error": -2.7287943793474767e-08,
+            "peak_observed_N": 8.48995,
+            "peak_predicted_N": 8.767671174229779,
+            "peak_error_pct": 3.2711756162259853,
+            "fwhm_observed_us": 35.465484599999996,
+            "fwhm_predicted_us": 35.59027777777778,
+            "force_relative_l2": 0.2922737194383341,
+            "force_cosine": 0.9608509366756381
+          },
+          "dominant_observed_Hz": 1052.09,
+          "dominant_predicted_Hz": 4978.6376953125,
+          "dominant_error_pct": 373.2140496832495,
+          "strongest_Hz": [
+            4978.6376953125,
+            1982.666015625,
+            4001.5869140625,
+            2950.5615234375,
+            1053.955078125,
+            2373.96240234375,
+            909.11865234375,
+            4960.87646484375
+          ],
+          "relative_dB": [
+            0.0,
+            -1.7450047751398818,
+            -2.517975435491519,
+            -6.473457972206495,
+            -9.76102720261761,
+            -11.572751464647508,
+            -16.013525481828594,
+            -18.816167391449618
+          ],
+          "decay_observed_per_s": 7.5857,
+          "decay_digitized_per_s": 8.779754767405583,
+          "decay_predicted_per_s": 9.54037268724117,
+          "predicted_negative_peak_Pa_proxy": [
+            0.26608198022608265,
+            0.211524782396943,
+            0.15166740111378363,
+            0.15953246699823498,
+            0.10796435846094674,
+            0.08309562481627479,
+            0.08195419625934161,
+            0.06275278504681818,
+            0.052015692821348575,
+            0.05030584925306997
+          ],
+          "envelope_rmse_dB": 1.6195141367327575,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 96.29,
+              "nominal_Hz": 99.61913169587831,
+              "corrected_Hz": 96.37102279162008,
+              "nominal_error_pct": 3.457401283496009,
+              "corrected_error_pct": 0.08414455459557768,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": 522.2048953681586
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 612.7,
+              "nominal_Hz": 619.6451368274951,
+              "corrected_Hz": 599.1616204576045,
+              "nominal_error_pct": 1.133529758037377,
+              "corrected_error_pct": -2.2096261698050457,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": -2.216240615309295
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1052.09,
+              "nominal_Hz": 1073.9986542108434,
+              "corrected_Hz": 1038.4757907255453,
+              "nominal_error_pct": 2.0823935415072325,
+              "corrected_error_pct": -1.2940156521262125,
+              "detectable_peak_Hz": 1053.955078125,
+              "detectable_peak_error_pct": 0.17727362915720413
+            }
+          ]
+        },
+        "T3B": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.16932525667499204,
+            "approach_m_s": 0.048102980642390616,
+            "impulse_relative_error": -2.3469429843991918e-08,
+            "peak_observed_N": 4.32731,
+            "peak_predicted_N": 4.291201599091738,
+            "peak_error_pct": -0.8344306487924724,
+            "fwhm_observed_us": 38.4376936,
+            "fwhm_predicted_us": 39.0625,
+            "force_relative_l2": 0.20746968468925947,
+            "force_cosine": 0.9800372914794985
+          },
+          "dominant_observed_Hz": 1052.24,
+          "dominant_predicted_Hz": 4001.5869140625,
+          "dominant_error_pct": 280.29222554383983,
+          "strongest_Hz": [
+            4001.5869140625,
+            1053.955078125,
+            2373.96240234375,
+            599.12109375,
+            4295.83740234375,
+            2302.18505859375,
+            3261.474609375,
+            4013.85498046875
+          ],
+          "relative_dB": [
+            0.0,
+            -14.031613758733423,
+            -16.75700241082265,
+            -20.040242554103965,
+            -27.196242986427244,
+            -30.460318512128246,
+            -35.948518287325385,
+            -44.967444886954766
+          ],
+          "decay_observed_per_s": 5.5211,
+          "decay_digitized_per_s": 8.489648924556539,
+          "decay_predicted_per_s": 9.180999794897378,
+          "predicted_negative_peak_Pa_proxy": [
+            0.1315168298961534,
+            0.12383739089518901,
+            0.09353028832183981,
+            0.06592416739216195,
+            0.07012260776548221,
+            0.05022095667542571,
+            0.04211516924974121,
+            0.03682514937366553,
+            0.029722216347497055,
+            0.027854843165723932
+          ],
+          "envelope_rmse_dB": 2.2362624347489928,
+          "modes": [
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 612.83,
+              "nominal_Hz": 619.6451368274951,
+              "corrected_Hz": 599.1616204576045,
+              "nominal_error_pct": 1.1120762409632556,
+              "corrected_error_pct": -2.2303705011823105,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": -2.2369835435602115
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1052.24,
+              "nominal_Hz": 1073.9986542108434,
+              "corrected_Hz": 1038.4757907255453,
+              "nominal_error_pct": 2.0678413870260925,
+              "corrected_error_pct": -1.3080864892471955,
+              "detectable_peak_Hz": 1053.955078125,
+              "detectable_peak_error_pct": 0.1629930552915715
+            }
+          ]
+        },
+        "T3C": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.3300984120213953,
+            "approach_m_s": 0.09497912962381039,
+            "impulse_relative_error": -2.5928258540197646e-08,
+            "peak_observed_N": 9.32173,
+            "peak_predicted_N": 9.6405072799265,
+            "peak_error_pct": 3.4197223039768243,
+            "fwhm_observed_us": 32.20433093,
+            "fwhm_predicted_us": 34.72222222222222,
+            "force_relative_l2": 0.16786798455478882,
+            "force_cosine": 0.9899949979300903
+          },
+          "dominant_observed_Hz": 1045.47,
+          "dominant_predicted_Hz": 4978.6376953125,
+          "dominant_error_pct": 376.2104790488967,
+          "strongest_Hz": [
+            4978.6376953125,
+            1982.666015625,
+            4001.5869140625,
+            2950.5615234375,
+            1053.955078125,
+            2373.96240234375,
+            909.11865234375,
+            4960.87646484375
+          ],
+          "relative_dB": [
+            0.0,
+            -1.7643284426334904,
+            -2.5268187475582433,
+            -6.4880639213250015,
+            -9.790331899478131,
+            -11.590683452129479,
+            -16.02420815027446,
+            -18.81665162503581
+          ],
+          "decay_observed_per_s": 12.9946,
+          "decay_digitized_per_s": 10.321462672239582,
+          "decay_predicted_per_s": 10.292462163109262,
+          "predicted_negative_peak_Pa_proxy": [
+            0.2817386491713855,
+            0.24391426654561432,
+            0.1978254822491048,
+            0.16864748148142517,
+            0.09969224003769697,
+            0.0925411264056717,
+            0.08295474707334233,
+            0.077922404242481,
+            0.04785908057838874,
+            0.049210289232101856
+          ],
+          "envelope_rmse_dB": 2.9716695190963054,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 96.41,
+              "nominal_Hz": 99.61913169587831,
+              "corrected_Hz": 96.37102279162008,
+              "nominal_error_pct": 3.3286294947394657,
+              "corrected_error_pct": -0.04042859493820217,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": 521.4304467897521
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 612.86,
+              "nominal_Hz": 619.6451368274951,
+              "corrected_Hz": 599.1616204576045,
+              "nominal_error_pct": 1.1071267218443204,
+              "corrected_error_pct": -2.2351564047899175,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": -2.241769123453974
+            },
+            {
+              "rank": 6,
+              "train": false,
+              "observed_Hz": 899.7,
+              "nominal_Hz": 915.1646511024774,
+              "corrected_Hz": 884.8951000272571,
+              "nominal_error_pct": 1.718867522782852,
+              "corrected_error_pct": -1.6455373983264354,
+              "detectable_peak_Hz": 909.11865234375,
+              "detectable_peak_error_pct": 1.0468658823774568
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1045.47,
+              "nominal_Hz": 1073.9986542108434,
+              "corrected_Hz": 1038.4757907255453,
+              "nominal_error_pct": 2.7287874554835057,
+              "corrected_error_pct": -0.6690014323179727,
+              "detectable_peak_Hz": 1053.955078125,
+              "detectable_peak_error_pct": 0.8116041708513766
+            }
+          ]
+        }
+      },
+      "scores": {
+        "held_out": {
+          "cases": [
+            "T1B",
+            "T1C",
+            "T2B",
+            "T2C",
+            "T3A",
+            "T3B",
+            "T3C"
+          ],
+          "modal_count": 24,
+          "modal_nominal_mape_pct": 2.908813016574133,
+          "modal_mape_pct": 1.19746986132113,
+          "modal_max_abs_pct": 2.7415364648635365,
+          "visible_at_minus40dB_within_3pct": 17,
+          "dominant_within_3pct": 1,
+          "dominant_mape_pct": 192.53274739770833,
+          "peak_force_mape_pct": 5.758021425911223,
+          "force_cosine_mean": 0.973792507632262,
+          "force_l2_relative_mean": 0.24168018805438352,
+          "pressure_envelope_mean_rmse_dB": 1.923349998425573,
+          "decay_MAE_per_s": 2.2109151403016223
+        },
+        "other_sides": {
+          "cases": [
+            "T1B",
+            "T1C",
+            "T2B",
+            "T2C"
+          ],
+          "modal_count": 15,
+          "modal_nominal_mape_pct": 3.4049905994599396,
+          "modal_mape_pct": 1.134860631625217,
+          "modal_max_abs_pct": 2.7415364648635365,
+          "visible_at_minus40dB_within_3pct": 10,
+          "dominant_within_3pct": 1,
+          "dominant_mape_pct": 79.50311937699307,
+          "peak_force_mape_pct": 8.19520535309582,
+          "force_cosine_mean": 0.9714160818351519,
+          "force_l2_relative_mean": 0.2560374819245756,
+          "pressure_envelope_mean_rmse_dB": 1.659000974600239,
+          "decay_MAE_per_s": 1.7899239157705176
+        },
+        "larger": {
+          "cases": [
+            "T3A",
+            "T3B",
+            "T3C"
+          ],
+          "modal_count": 9,
+          "modal_nominal_mape_pct": 2.0818503784311235,
+          "modal_mape_pct": 1.3018185774809856,
+          "modal_max_abs_pct": 2.2351564047899175,
+          "visible_at_minus40dB_within_3pct": 7,
+          "dominant_within_3pct": 0,
+          "dominant_mape_pct": 343.2389180919954,
+          "peak_force_mape_pct": 2.5084428563317607,
+          "force_cosine_mean": 0.9769610753617424,
+          "force_l2_relative_mean": 0.2225371295607941,
+          "pressure_envelope_mean_rmse_dB": 2.2758153635260183,
+          "decay_MAE_per_s": 2.7722367730097623
+        }
+      }
+    },
+    "exploratory": {
+      "rows": {
+        "T1A": {
+          "train": true,
+          "pulse": {
+            "impulse_mNs": 0.2550036967343808,
+            "approach_m_s": 0.06723355872671932,
+            "impulse_relative_error": -1.0293897478863556e-07,
+            "peak_observed_N": 7.79063,
+            "peak_predicted_N": 8.550331888163457,
+            "peak_error_pct": 9.75148207736034,
+            "fwhm_observed_us": 29.41176462,
+            "fwhm_predicted_us": 30.381944444444446,
+            "force_relative_l2": 0.2197561259305366,
+            "force_cosine": 0.9845463091336978
+          },
+          "dominant_observed_Hz": 1657.1,
+          "dominant_predicted_Hz": 1640.2587890625,
+          "dominant_error_pct": -1.0163062541488133,
+          "strongest_Hz": [
+            1640.2587890625,
+            1515.380859375,
+            4636.04736328125,
+            3228.1494140625,
+            3956.1767578125,
+            3767.76123046875,
+            4544.86083984375,
+            999.755859375
+          ],
+          "relative_dB": [
+            0.0,
+            -3.974242370361413,
+            -5.752645023449795,
+            -9.583170617698132,
+            -9.583258257017931,
+            -15.310463449688548,
+            -15.76781217933008,
+            -18.34694854204918
+          ],
+          "decay_observed_per_s": 10.309,
+          "decay_digitized_per_s": 9.26380266624226,
+          "decay_predicted_per_s": 9.687001020158252,
+          "predicted_negative_peak_Pa_proxy": [
+            0.04228723708344137,
+            0.03402649495292157,
+            0.027780696368075137,
+            0.023928947143604756,
+            0.019650521601710692,
+            0.014789458709947308,
+            0.013061472755568,
+            0.010438268015458618,
+            0.008617762923150588,
+            0.0076745876582150875
+          ],
+          "envelope_rmse_dB": 0.7868021091822351,
+          "modes": [
+            {
+              "rank": 1,
+              "train": true,
+              "observed_Hz": 159.43,
+              "nominal_Hz": 152.54035183885267,
+              "corrected_Hz": 159.00552748812683,
+              "nominal_error_pct": -4.321425177913396,
+              "corrected_error_pct": -0.2662438135063505,
+              "detectable_peak_Hz": 158.935546875,
+              "detectable_peak_error_pct": -0.3101380699993772
+            },
+            {
+              "rank": 5,
+              "train": true,
+              "observed_Hz": 997.3,
+              "nominal_Hz": 959.0458434101979,
+              "corrected_Hz": 999.821191635333,
+              "nominal_error_pct": -3.835772244039115,
+              "corrected_error_pct": 0.2528017281994366,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 0.2462508146996889
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1531.33,
+              "nominal_Hz": 1453.5408729655815,
+              "corrected_Hz": 1515.3464853331345,
+              "nominal_error_pct": -5.079840859541607,
+              "corrected_error_pct": -1.043766834507609,
+              "detectable_peak_Hz": 1515.380859375,
+              "detectable_peak_error_pct": -1.0415221163955435
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1657.1,
+              "nominal_Hz": 1566.745027549402,
+              "corrected_Hz": 1633.3682139447053,
+              "nominal_error_pct": -5.452596249508046,
+              "corrected_error_pct": -1.4321275756016272,
+              "detectable_peak_Hz": 1640.2587890625,
+              "detectable_peak_error_pct": -1.0163062541488133
+            }
+          ]
+        },
+        "T1B": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.22754481578896804,
+            "approach_m_s": 0.05983204529733146,
+            "impulse_relative_error": -1.1541444278062585e-07,
+            "peak_observed_N": 6.57496,
+            "peak_predicted_N": 7.44175497320653,
+            "peak_error_pct": 13.183273711270193,
+            "fwhm_observed_us": 34.106412,
+            "fwhm_predicted_us": 30.381944444444446,
+            "force_relative_l2": 0.26607158500742284,
+            "force_cosine": 0.9734512279850894
+          },
+          "dominant_observed_Hz": 1657.1,
+          "dominant_predicted_Hz": 1640.2587890625,
+          "dominant_error_pct": -1.0163062541488133,
+          "strongest_Hz": [
+            1640.2587890625,
+            3956.1767578125,
+            999.755859375,
+            3767.76123046875,
+            4869.873046875,
+            1631.8359375,
+            819.39697265625,
+            1649.96337890625
+          ],
+          "relative_dB": [
+            0.0,
+            -8.524773586265148,
+            -12.104465336415464,
+            -12.903944240112413,
+            -16.764346767590933,
+            -24.732296840488658,
+            -39.847912556918395,
+            -40.9359042281677
+          ],
+          "decay_observed_per_s": 9.0087,
+          "decay_digitized_per_s": 8.759556951738482,
+          "decay_predicted_per_s": 8.897089474142838,
+          "predicted_negative_peak_Pa_proxy": [
+            0.029679574494809124,
+            0.02237956936131892,
+            0.019044797271638856,
+            0.01608603626951438,
+            0.013727080097385543,
+            0.010411070480565311,
+            0.008833377697013806,
+            0.007374952244892938,
+            0.0074952515429577505,
+            0.005677849937978094
+          ],
+          "envelope_rmse_dB": 1.2567199449149877,
+          "modes": [
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 996.97,
+              "nominal_Hz": 959.0458434101979,
+              "corrected_Hz": 999.821191635333,
+              "nominal_error_pct": -3.8039416020343775,
+              "corrected_error_pct": 0.2859857002049271,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 0.2794326183335416
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1657.1,
+              "nominal_Hz": 1566.745027549402,
+              "corrected_Hz": 1633.3682139447053,
+              "nominal_error_pct": -5.452596249508046,
+              "corrected_error_pct": -1.4321275756016272,
+              "detectable_peak_Hz": 1640.2587890625,
+              "detectable_peak_error_pct": -1.0163062541488133
+            }
+          ]
+        },
+        "T1C": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.28107164710029203,
+            "approach_m_s": 0.07417208303629237,
+            "impulse_relative_error": -1.1042727077192893e-07,
+            "peak_observed_N": 8.20364,
+            "peak_predicted_N": 9.613895307737373,
+            "peak_error_pct": 17.19060450894203,
+            "fwhm_observed_us": 33.519552960000006,
+            "fwhm_predicted_us": 29.51388888888889,
+            "force_relative_l2": 0.2885954090761373,
+            "force_cosine": 0.9690913811056832
+          },
+          "dominant_observed_Hz": 1657.1,
+          "dominant_predicted_Hz": 1640.2587890625,
+          "dominant_error_pct": -1.0163062541488133,
+          "strongest_Hz": [
+            1640.2587890625,
+            1515.380859375,
+            4636.04736328125,
+            3956.1767578125,
+            3228.1494140625,
+            3767.76123046875,
+            4544.86083984375,
+            999.755859375
+          ],
+          "relative_dB": [
+            0.0,
+            -3.969641725598241,
+            -5.735578630988066,
+            -9.571098261959987,
+            -9.575038045121099,
+            -15.29931859308679,
+            -15.751547283662637,
+            -18.35356913649481
+          ],
+          "decay_observed_per_s": 9.7275,
+          "decay_digitized_per_s": 10.85296761314127,
+          "decay_predicted_per_s": 9.967655600484012,
+          "predicted_negative_peak_Pa_proxy": [
+            0.04485253956782337,
+            0.037242269586864406,
+            0.03347976900141,
+            0.027807292289677814,
+            0.02215708951988798,
+            0.018680540826997265,
+            0.01240501878936706,
+            0.01189292204450901,
+            0.009237899645918373,
+            0.008132959138372548
+          ],
+          "envelope_rmse_dB": 1.482973164676639,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 159.53,
+              "nominal_Hz": 152.54035183885267,
+              "corrected_Hz": 159.00552748812683,
+              "nominal_error_pct": -4.381400464581786,
+              "corrected_error_pct": -0.3287610555213205,
+              "detectable_peak_Hz": 158.935546875,
+              "detectable_peak_error_pct": -0.37262779727951223
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 996.97,
+              "nominal_Hz": 959.0458434101979,
+              "corrected_Hz": 999.821191635333,
+              "nominal_error_pct": -3.8039416020343775,
+              "corrected_error_pct": 0.2859857002049271,
+              "detectable_peak_Hz": 999.755859375,
+              "detectable_peak_error_pct": 0.2794326183335416
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1531.66,
+              "nominal_Hz": 1453.5408729655815,
+              "corrected_Hz": 1515.3464853331345,
+              "nominal_error_pct": -5.100291646606858,
+              "corrected_error_pct": -1.0650872038745929,
+              "detectable_peak_Hz": 1515.380859375,
+              "detectable_peak_error_pct": -1.0628429693926855
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1657.1,
+              "nominal_Hz": 1566.745027549402,
+              "corrected_Hz": 1633.3682139447053,
+              "nominal_error_pct": -5.452596249508046,
+              "corrected_error_pct": -1.4321275756016272,
+              "detectable_peak_Hz": 1640.2587890625,
+              "detectable_peak_error_pct": -1.0163062541488133
+            }
+          ]
+        },
+        "T2A": {
+          "train": true,
+          "pulse": {
+            "impulse_mNs": 0.13041607808741398,
+            "approach_m_s": 0.03685337510249782,
+            "impulse_relative_error": -4.4813257438214293e-08,
+            "peak_observed_N": 3.40924,
+            "peak_predicted_N": 3.096835390906408,
+            "peak_error_pct": -9.16346778442092,
+            "fwhm_observed_us": 36.488027519999996,
+            "fwhm_predicted_us": 42.53472222222222,
+            "force_relative_l2": 0.11155128969175557,
+            "force_cosine": 0.9937660246055948
+          },
+          "dominant_observed_Hz": 1876.06,
+          "dominant_predicted_Hz": 1888.73291015625,
+          "dominant_error_pct": 0.6755066552375677,
+          "strongest_Hz": [
+            1888.73291015625,
+            1612.60986328125,
+            4180.84716796875,
+            3908.38623046875,
+            4814.94140625,
+            1856.87255859375,
+            1041.8701171875,
+            3045.95947265625
+          ],
+          "relative_dB": [
+            0.0,
+            -4.611976895957131,
+            -7.068394518479328,
+            -14.455957092268505,
+            -18.507970101534397,
+            -18.57691147389237,
+            -18.774839762537724,
+            -18.94621571396075
+          ],
+          "decay_observed_per_s": 10.632,
+          "decay_digitized_per_s": 12.209644783575643,
+          "decay_predicted_per_s": 11.534821248901846,
+          "predicted_negative_peak_Pa_proxy": [
+            0.046513289539084755,
+            0.03457882870120028,
+            0.025147587081181127,
+            0.020830036570395626,
+            0.01999839365323076,
+            0.012482115119716633,
+            0.00964123583165403,
+            0.00895110135302493,
+            0.007509405439641346,
+            0.005371313200065009
+          ],
+          "envelope_rmse_dB": 1.3468708356568206,
+          "modes": [
+            {
+              "rank": 1,
+              "train": true,
+              "observed_Hz": 168.13,
+              "nominal_Hz": 175.73656287822524,
+              "corrected_Hz": 169.9546882227664,
+              "nominal_error_pct": 4.524215118197383,
+              "corrected_error_pct": 1.0852841389201284,
+              "detectable_peak_Hz": 169.921875,
+              "detectable_peak_error_pct": 1.0657675608160444
+            },
+            {
+              "rank": 4,
+              "train": false,
+              "observed_Hz": 878.13,
+              "nominal_Hz": 883.3107030190596,
+              "corrected_Hz": 854.0946492265078,
+              "nominal_error_pct": 0.5899699382847068,
+              "corrected_error_pct": -2.7371062113231703,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 18.64645521591337
+            },
+            {
+              "rank": 5,
+              "train": true,
+              "observed_Hz": 1053.0,
+              "nominal_Hz": 1077.522927021642,
+              "corrected_Hz": 1041.8924379912746,
+              "nominal_error_pct": 2.3288629650182413,
+              "corrected_error_pct": -1.0548491936111515,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": -1.0569689280626737
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1605.8,
+              "nominal_Hz": 1667.6878360582461,
+              "corrected_Hz": 1612.5351637972085,
+              "nominal_error_pct": 3.8540189350010134,
+              "corrected_error_pct": 0.41942731331476857,
+              "detectable_peak_Hz": 1612.60986328125,
+              "detectable_peak_error_pct": 0.42407916809379387
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1876.06,
+              "nominal_Hz": 1920.477368111732,
+              "corrected_Hz": 1856.9564201923922,
+              "nominal_error_pct": 2.367587822976458,
+              "corrected_error_pct": -1.0182819210263871,
+              "detectable_peak_Hz": 1888.73291015625,
+              "detectable_peak_error_pct": 0.6755066552375677
+            }
+          ]
+        },
+        "T2B": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.1744757330224428,
+            "approach_m_s": 0.04963390397359153,
+            "impulse_relative_error": -3.470221499046744e-08,
+            "peak_observed_N": 4.35794,
+            "peak_predicted_N": 4.443848862130441,
+            "peak_error_pct": 1.9713181487225784,
+            "fwhm_observed_us": 39.018250439999996,
+            "fwhm_predicted_us": 39.93055555555556,
+            "force_relative_l2": 0.3189972297957602,
+            "force_cosine": 0.9519750565600479
+          },
+          "dominant_observed_Hz": 1876.29,
+          "dominant_predicted_Hz": 1888.73291015625,
+          "dominant_error_pct": 0.6631656170554612,
+          "strongest_Hz": [
+            1888.73291015625,
+            4180.84716796875,
+            3908.38623046875,
+            1041.8701171875,
+            1856.87255859375,
+            4785.82763671875,
+            1879.0283203125,
+            1898.25439453125
+          ],
+          "relative_dB": [
+            0.0,
+            -8.021381825081312,
+            -13.190093214490297,
+            -14.258815729090749,
+            -21.25997981483397,
+            -31.081523411734963,
+            -40.60791778987104,
+            -40.627332567551456
+          ],
+          "decay_observed_per_s": 9.5081,
+          "decay_digitized_per_s": 10.128180472506171,
+          "decay_predicted_per_s": 10.057858740802446,
+          "predicted_negative_peak_Pa_proxy": [
+            0.05654544292334001,
+            0.043843185588172004,
+            0.037211955293062746,
+            0.025500806430458052,
+            0.020880005646131947,
+            0.017685143415868267,
+            0.015423598772149284,
+            0.01187842534945045,
+            0.01083648184906328,
+            0.009532546359144316
+          ],
+          "envelope_rmse_dB": 0.8165403670490954,
+          "modes": [
+            {
+              "rank": 4,
+              "train": false,
+              "observed_Hz": 878.1,
+              "nominal_Hz": 883.3107030190596,
+              "corrected_Hz": 854.0946492265078,
+              "nominal_error_pct": 0.5934065617879014,
+              "corrected_error_pct": -2.7337832562911,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 18.65050873334473
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 1052.9,
+              "nominal_Hz": 1077.522927021642,
+              "corrected_Hz": 1041.8924379912746,
+              "nominal_error_pct": 2.3385817287151722,
+              "corrected_error_pct": -1.0454518006197566,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": -1.0475717363947257
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1606.0,
+              "nominal_Hz": 1667.6878360582461,
+              "corrected_Hz": 1612.5351637972085,
+              "nominal_error_pct": 3.8410856823316353,
+              "corrected_error_pct": 0.40692178064809514,
+              "detectable_peak_Hz": 1856.87255859375,
+              "detectable_peak_error_pct": 15.620956325887292
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1876.29,
+              "nominal_Hz": 1920.477368111732,
+              "corrected_Hz": 1856.9564201923922,
+              "nominal_error_pct": 2.355039365542222,
+              "corrected_error_pct": -1.030415330658252,
+              "detectable_peak_Hz": 1888.73291015625,
+              "detectable_peak_error_pct": 0.6631656170554612
+            }
+          ]
+        },
+        "T2C": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.3188998983265872,
+            "approach_m_s": 0.09195793211993432,
+            "impulse_relative_error": -5.17499140206823e-08,
+            "peak_observed_N": 9.25364,
+            "peak_predicted_N": 9.213328826729434,
+            "peak_error_pct": -0.4356250434484843,
+            "fwhm_observed_us": 30.30303024,
+            "fwhm_predicted_us": 34.72222222222222,
+            "force_relative_l2": 0.15048570381898216,
+            "force_cosine": 0.9911466616897874
+          },
+          "dominant_observed_Hz": 1876.57,
+          "dominant_predicted_Hz": 1888.73291015625,
+          "dominant_error_pct": 0.6481458275603869,
+          "strongest_Hz": [
+            1888.73291015625,
+            1612.60986328125,
+            4180.84716796875,
+            3908.38623046875,
+            4814.94140625,
+            1856.87255859375,
+            1041.8701171875,
+            3045.95947265625
+          ],
+          "relative_dB": [
+            0.0,
+            -4.616349990167491,
+            -6.885694885149797,
+            -14.301896290333811,
+            -18.25126119036065,
+            -18.575430387622546,
+            -18.81612943243433,
+            -18.869872319187895
+          ],
+          "decay_observed_per_s": 16.2703,
+          "decay_digitized_per_s": 14.464680517710224,
+          "decay_predicted_per_s": 11.443562696627373,
+          "predicted_negative_peak_Pa_proxy": [
+            0.13559173912683062,
+            0.09792952208589051,
+            0.06732418085271083,
+            0.06111069095754545,
+            0.046906716548531055,
+            0.036933335669563826,
+            0.02501561907189173,
+            0.021289058107788108,
+            0.019967656816105177,
+            0.018437041184886715
+          ],
+          "envelope_rmse_dB": 3.2110562986722533,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 168.2,
+              "nominal_Hz": 175.73656287822524,
+              "corrected_Hz": 169.9546882227664,
+              "nominal_error_pct": 4.480715147577441,
+              "corrected_error_pct": 1.0432153524176035,
+              "detectable_peak_Hz": 169.921875,
+              "detectable_peak_error_pct": 1.0237068965517349
+            },
+            {
+              "rank": 4,
+              "train": false,
+              "observed_Hz": 878.17,
+              "nominal_Hz": 883.3107030190596,
+              "corrected_Hz": 854.0946492265078,
+              "nominal_error_pct": 0.5853881388637294,
+              "corrected_error_pct": -2.7415364648635365,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": 18.641050956819292
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 1054.71,
+              "nominal_Hz": 1077.522927021642,
+              "corrected_Hz": 1041.8924379912746,
+              "nominal_error_pct": 2.1629573078516318,
+              "corrected_error_pct": -1.2152688424993952,
+              "detectable_peak_Hz": 1041.8701171875,
+              "detectable_peak_error_pct": -1.2173851402281222
+            },
+            {
+              "rank": 7,
+              "train": false,
+              "observed_Hz": 1597.66,
+              "nominal_Hz": 1667.6878360582461,
+              "corrected_Hz": 1612.5351637972085,
+              "nominal_error_pct": 4.3831501106772475,
+              "corrected_error_pct": 0.9310594117151627,
+              "detectable_peak_Hz": 1612.60986328125,
+              "detectable_peak_error_pct": 0.9357349674680382
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1876.57,
+              "nominal_Hz": 1920.477368111732,
+              "corrected_Hz": 1856.9564201923922,
+              "nominal_error_pct": 2.339767134278614,
+              "corrected_error_pct": -1.0451824236563323,
+              "detectable_peak_Hz": 1888.73291015625,
+              "detectable_peak_error_pct": 0.6481458275603869
+            }
+          ]
+        },
+        "T3A": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.30537066597792295,
+            "approach_m_s": 0.08773527329085595,
+            "impulse_relative_error": -2.7287943793474767e-08,
+            "peak_observed_N": 8.48995,
+            "peak_predicted_N": 8.767671174229779,
+            "peak_error_pct": 3.2711756162259853,
+            "fwhm_observed_us": 35.465484599999996,
+            "fwhm_predicted_us": 35.59027777777778,
+            "force_relative_l2": 0.2922737194383341,
+            "force_cosine": 0.9608509366756381
+          },
+          "dominant_observed_Hz": 1052.09,
+          "dominant_predicted_Hz": 4978.6376953125,
+          "dominant_error_pct": 373.2140496832495,
+          "strongest_Hz": [
+            4978.6376953125,
+            2950.5615234375,
+            1053.955078125,
+            1982.666015625,
+            909.11865234375,
+            4001.5869140625,
+            4960.87646484375,
+            2373.96240234375
+          ],
+          "relative_dB": [
+            0.0,
+            -13.771520052912509,
+            -13.846140380736838,
+            -15.126874072452175,
+            -15.54493368577549,
+            -15.956617476310253,
+            -16.72573507724978,
+            -19.78493711925151
+          ],
+          "decay_observed_per_s": 7.5857,
+          "decay_digitized_per_s": 8.779754767405583,
+          "decay_predicted_per_s": 11.844658595182569,
+          "predicted_negative_peak_Pa_proxy": [
+            0.15779905048817788,
+            0.1147755169157419,
+            0.08282854444263134,
+            0.0645160047551448,
+            0.048805734357042115,
+            0.03819797295651696,
+            0.029250735136856942,
+            0.02653966689605825,
+            0.020534080240107187,
+            0.01968678058459714
+          ],
+          "envelope_rmse_dB": 2.0882093815231815,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 96.29,
+              "nominal_Hz": 99.61913169587831,
+              "corrected_Hz": 96.37102279162008,
+              "nominal_error_pct": 3.457401283496009,
+              "corrected_error_pct": 0.08414455459557768,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": 522.2048953681586
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 612.7,
+              "nominal_Hz": 619.6451368274951,
+              "corrected_Hz": 599.1616204576045,
+              "nominal_error_pct": 1.133529758037377,
+              "corrected_error_pct": -2.2096261698050457,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": -2.216240615309295
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1052.09,
+              "nominal_Hz": 1073.9986542108434,
+              "corrected_Hz": 1038.4757907255453,
+              "nominal_error_pct": 2.0823935415072325,
+              "corrected_error_pct": -1.2940156521262125,
+              "detectable_peak_Hz": 1053.955078125,
+              "detectable_peak_error_pct": 0.17727362915720413
+            }
+          ]
+        },
+        "T3B": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.16932525667499204,
+            "approach_m_s": 0.048102980642390616,
+            "impulse_relative_error": -2.3469429843991918e-08,
+            "peak_observed_N": 4.32731,
+            "peak_predicted_N": 4.291201599091738,
+            "peak_error_pct": -0.8344306487924724,
+            "fwhm_observed_us": 38.4376936,
+            "fwhm_predicted_us": 39.0625,
+            "force_relative_l2": 0.20746968468925947,
+            "force_cosine": 0.9800372914794985
+          },
+          "dominant_observed_Hz": 1052.24,
+          "dominant_predicted_Hz": 4001.5869140625,
+          "dominant_error_pct": 280.29222554383983,
+          "strongest_Hz": [
+            4001.5869140625,
+            1053.955078125,
+            4295.83740234375,
+            2373.96240234375,
+            3261.474609375,
+            2302.18505859375,
+            599.12109375,
+            1038.57421875
+          ],
+          "relative_dB": [
+            0.0,
+            -4.677780122747363,
+            -8.984627476709372,
+            -11.530546065750482,
+            -13.628148343928508,
+            -17.662936627013707,
+            -19.925854716219128,
+            -26.270747507309622
+          ],
+          "decay_observed_per_s": 5.5211,
+          "decay_digitized_per_s": 8.489648924556539,
+          "decay_predicted_per_s": 11.485385547627214,
+          "predicted_negative_peak_Pa_proxy": [
+            0.050344774235172605,
+            0.04302008397733647,
+            0.03546610844302419,
+            0.02576428858816343,
+            0.017786825197543574,
+            0.015633424591097202,
+            0.013132089297657,
+            0.009273087564221679,
+            0.009912991672548081,
+            0.006255515243702447
+          ],
+          "envelope_rmse_dB": 1.8499608525440665,
+          "modes": [
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 612.83,
+              "nominal_Hz": 619.6451368274951,
+              "corrected_Hz": 599.1616204576045,
+              "nominal_error_pct": 1.1120762409632556,
+              "corrected_error_pct": -2.2303705011823105,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": -2.2369835435602115
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1052.24,
+              "nominal_Hz": 1073.9986542108434,
+              "corrected_Hz": 1038.4757907255453,
+              "nominal_error_pct": 2.0678413870260925,
+              "corrected_error_pct": -1.3080864892471955,
+              "detectable_peak_Hz": 1053.955078125,
+              "detectable_peak_error_pct": 0.1629930552915715
+            }
+          ]
+        },
+        "T3C": {
+          "train": false,
+          "pulse": {
+            "impulse_mNs": 0.3300984120213953,
+            "approach_m_s": 0.09497912962381039,
+            "impulse_relative_error": -2.5928258540197646e-08,
+            "peak_observed_N": 9.32173,
+            "peak_predicted_N": 9.6405072799265,
+            "peak_error_pct": 3.4197223039768243,
+            "fwhm_observed_us": 32.20433093,
+            "fwhm_predicted_us": 34.72222222222222,
+            "force_relative_l2": 0.16786798455478882,
+            "force_cosine": 0.9899949979300903
+          },
+          "dominant_observed_Hz": 1045.47,
+          "dominant_predicted_Hz": 4978.6376953125,
+          "dominant_error_pct": 376.2104790488967,
+          "strongest_Hz": [
+            4978.6376953125,
+            2950.5615234375,
+            1053.955078125,
+            1982.666015625,
+            909.11865234375,
+            4001.5869140625,
+            4960.87646484375,
+            2373.96240234375
+          ],
+          "relative_dB": [
+            0.0,
+            -13.786123952472932,
+            -13.875426563358618,
+            -15.146196136371259,
+            -15.555583373157747,
+            -15.965459122289957,
+            -16.72622312245466,
+            -19.802872602791453
+          ],
+          "decay_observed_per_s": 12.9946,
+          "decay_digitized_per_s": 10.321462672239582,
+          "decay_predicted_per_s": 11.514054140920274,
+          "predicted_negative_peak_Pa_proxy": [
+            0.20251769449418014,
+            0.11597657009003394,
+            0.08887005097063638,
+            0.08121918862632772,
+            0.06335655641932247,
+            0.040436991485179666,
+            0.033412640230745284,
+            0.02990972860808791,
+            0.02925898442272584,
+            0.022446268282521845
+          ],
+          "envelope_rmse_dB": 1.1164455221864125,
+          "modes": [
+            {
+              "rank": 1,
+              "train": false,
+              "observed_Hz": 96.41,
+              "nominal_Hz": 99.61913169587831,
+              "corrected_Hz": 96.37102279162008,
+              "nominal_error_pct": 3.3286294947394657,
+              "corrected_error_pct": -0.04042859493820217,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": 521.4304467897521
+            },
+            {
+              "rank": 5,
+              "train": false,
+              "observed_Hz": 612.86,
+              "nominal_Hz": 619.6451368274951,
+              "corrected_Hz": 599.1616204576045,
+              "nominal_error_pct": 1.1071267218443204,
+              "corrected_error_pct": -2.2351564047899175,
+              "detectable_peak_Hz": 599.12109375,
+              "detectable_peak_error_pct": -2.241769123453974
+            },
+            {
+              "rank": 6,
+              "train": false,
+              "observed_Hz": 899.7,
+              "nominal_Hz": 915.1646511024774,
+              "corrected_Hz": 884.8951000272571,
+              "nominal_error_pct": 1.718867522782852,
+              "corrected_error_pct": -1.6455373983264354,
+              "detectable_peak_Hz": 909.11865234375,
+              "detectable_peak_error_pct": 1.0468658823774568
+            },
+            {
+              "rank": 8,
+              "train": false,
+              "observed_Hz": 1045.47,
+              "nominal_Hz": 1073.9986542108434,
+              "corrected_Hz": 1038.4757907255453,
+              "nominal_error_pct": 2.7287874554835057,
+              "corrected_error_pct": -0.6690014323179727,
+              "detectable_peak_Hz": 1038.57421875,
+              "detectable_peak_error_pct": -0.659586716978966
+            }
+          ]
+        }
+      },
+      "scores": {
+        "held_out": {
+          "cases": [
+            "T1B",
+            "T1C",
+            "T2B",
+            "T2C",
+            "T3A",
+            "T3B",
+            "T3C"
+          ],
+          "modal_count": 24,
+          "modal_nominal_mape_pct": 2.908813016574133,
+          "modal_mape_pct": 1.19746986132113,
+          "modal_max_abs_pct": 2.7415364648635365,
+          "visible_at_minus40dB_within_3pct": 19,
+          "dominant_within_3pct": 4,
+          "dominant_mape_pct": 147.5800968898428,
+          "peak_force_mape_pct": 5.758021425911223,
+          "force_cosine_mean": 0.973792507632262,
+          "force_l2_relative_mean": 0.24168018805438352,
+          "pressure_envelope_mean_rmse_dB": 1.6888436473666621,
+          "decay_MAE_per_s": 2.4902931674865365
+        },
+        "other_sides": {
+          "cases": [
+            "T1B",
+            "T1C",
+            "T2B",
+            "T2C"
+          ],
+          "modal_count": 15,
+          "modal_nominal_mape_pct": 3.4049905994599396,
+          "modal_mape_pct": 1.134860631625217,
+          "modal_max_abs_pct": 2.7415364648635365,
+          "visible_at_minus40dB_within_3pct": 12,
+          "dominant_within_3pct": 4,
+          "dominant_mape_pct": 0.8359809882283686,
+          "peak_force_mape_pct": 8.19520535309582,
+          "force_cosine_mean": 0.9714160818351519,
+          "force_l2_relative_mean": 0.2560374819245756,
+          "pressure_envelope_mean_rmse_dB": 1.6918224438282439,
+          "decay_MAE_per_s": 1.4320655426290614
+        },
+        "larger": {
+          "cases": [
+            "T3A",
+            "T3B",
+            "T3C"
+          ],
+          "modal_count": 9,
+          "modal_nominal_mape_pct": 2.0818503784311235,
+          "modal_mape_pct": 1.3018185774809856,
+          "modal_max_abs_pct": 2.2351564047899175,
+          "visible_at_minus40dB_within_3pct": 7,
+          "dominant_within_3pct": 0,
+          "dominant_mape_pct": 343.2389180919954,
+          "peak_force_mape_pct": 2.5084428563317607,
+          "force_cosine_mean": 0.9769610753617424,
+          "force_l2_relative_mean": 0.2225371295607941,
+          "pressure_envelope_mean_rmse_dB": 1.6848719187512202,
+          "decay_MAE_per_s": 3.9012633339631697
+        }
+      }
+    }
+  },
+  "listen_gain": 1.377933347440828
+}

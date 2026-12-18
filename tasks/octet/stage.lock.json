@@ -1,0 +1,58 @@
+{
+  "filename": "octet-stage.zip",
+  "sha256": "eee3fb6605a09f931babd68390891b532b887491946c48c576d5147bcd82f6f5",
+  "members": {
+    "NOTICE.md": {
+      "bytes": 4540,
+      "sha256": "64700f2e230e9d71e32e3fef69c8316fc8b1e57eafff2a859d4a6eaf534bd80c"
+    },
+    "stage/Hall.usdc": {
+      "bytes": 8625767,
+      "sha256": "4b465dbee56b51e4012e960e49cea78768b8f0fe2237467a4a56c04fe861b912"
+    },
+    "stage/Lens.usdc": {
+      "bytes": 1864457,
+      "sha256": "773ace2a132c9d713cf33d337f3aca8d68d55aea8b9bf1f8c7f22766883c9a33"
+    },
+    "stage/Octet.usda": {
+      "bytes": 585,
+      "sha256": "1ce7704f7ff54111263650702f30964f03f51b91cb8276f954074b56e70b40b4"
+    },
+    "stage/bass.usdc": {
+      "bytes": 109864661,
+      "sha256": "bc9b0a851da21fb4220526daa16464e9af9b5815a2613c48e1f1cdea96bd8232"
+    },
+    "stage/cello.usdc": {
+      "bytes": 109856750,
+      "sha256": "8c5868479e6b1f9fd17b947059f521bb78f811b9b86f1af148037c52a0117a70"
+    },
+    "stage/guitar.usdc": {
+      "bytes": 114046562,
+      "sha256": "7d1c18358ed11cf840fab6f53e2232b0660898fc8e977291a2c6be7e60427168"
+    },
+    "stage/harp.usdc": {
+      "bytes": 414047603,
+      "sha256": "a5443fd901c9944a8082b2a008a9a03467283a040aa5a4ba4241fac421030464"
+    },
+    "stage/marimba.usdc": {
+      "bytes": 48757426,
+      "sha256": "825f8e146ffd5b01de67c38d1c1f7c52e458ce4c664a80b6e758e43b9883c84f"
+    },
+    "stage/piano.usdc": {
+      "bytes": 64885173,
+      "sha256": "90b08a14abfdc9b409cd74c8f16f63cd3ab5f67d9f4056dd9fec725953b2fda3"
+    },
+    "stage/shots.json": {
+      "bytes": 7031,
+      "sha256": "38d21d5c4cee24780e42c1504f90cfef29cdf6719fc949312b0e78dd5cfd7a8b"
+    },
+    "stage/viola.usdc": {
+      "bytes": 95948633,
+      "sha256": "75a78e2a4add55f0bebc86b226be063b9a4556c14fe5e87faea367cb65e73f4d"
+    },
+    "stage/violin.usdc": {
+      "bytes": 107636229,
+      "sha256": "fb8dc91f2a598252328e4bfab34b1143286396761810dd865299a0670dbf3486"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "trombone",
+  "name_zh": "长号",
+  "family": "铜管",
+  "path": "instruments/trombone/trombone.usdz",
+  "bytes": 6544890,
+  "sha256": "27664e6e69efc9372cbf085610e198b84a2cedfb63e75a6dc7467a0048301d64",
+  "input": "air",
+  "engine": "brass",
+  "mechanism_zh": "双唇 · 号嘴 · 双程滑管",
+  "controls": [
+    "pressure_pa",
+    "lip_tension_ratio",
+    "rest_gap_mm",
+    "slide_mm",
+    "lip_damping_ratio"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 36,
+  "collision_prims": 17,
+  "rigid_body_prims": 1,
+  "texture_files": 2,
+  "driver": "Voice",
+  "group": "Air",
+  "input_shape": "N x channels, supply",
+  "limitation_zh": "185 mm定管与连续滑动分测。降三半音后仍有超过60音分偏差。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "有限阻容供气与负载流量反馈，唇缝流量和滑管反馈",
+    "reference": "Iowa · TenorTrombone.mf. E2B2.aiff · mf · 116.18 Hz · 同音近邻，未实测等压",
+    "reference_url": "https://theremin.music.uiowa.edu/sound%20files/MIS/Brass/tenortrombone/TenorTrombone.mf.%20E2B2.aiff",
+    "reference_sha256": "c2419dcabc67b2f3545684db1052fc96f13d90e7fa1027024a77b950480eb7cc",
+    "candidate_selected": false,
+    "js48_selected": 0.26573883269835635,
+    "js48_interactive": 0.24095422172844685
+  }
+}

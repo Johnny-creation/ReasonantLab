@@ -1,0 +1,40 @@
+{
+  "id": "triangle",
+  "name_zh": "三角铁",
+  "family": "鼓与打击",
+  "path": "instruments/triangle/triangle.usdz",
+  "bytes": 1101669,
+  "sha256": "dcb39785aaf980c034f8207b3e421c3ec904785ba196809fe89b93de64c96a1a",
+  "input": "tool",
+  "engine": "ringing",
+  "mechanism_zh": "击棒 · 悬挂钢杆 · 空气",
+  "controls": [
+    "grip_travel_m",
+    "arc_fraction",
+    "out_of_plane_rad",
+    "pinch_N",
+    "pinch_arc",
+    "finger_impedance_Ns_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 6,
+  "collision_prims": 3,
+  "rigid_body_prims": 0,
+  "texture_files": 4,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "48 带改善但粗频带偏差变大，强峰与实录不符",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "带速度差的槌头夹持和开放钢杆接触",
+    "reference": "Iowa · 6triangle.ff.stereo.aif · ff",
+    "reference_url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Percussion/Hand%20Percussion/Triangles/6triangle.ff.stereo.aif",
+    "reference_sha256": "f6b8e5251ba82080c8a70f2f6fb7200c1a24bc13d939709133afaedc3dd260c7",
+    "candidate_selected": false,
+    "js48_selected": 0.6499681824097259,
+    "js48_interactive": 0.5463599134071935
+  }
+}

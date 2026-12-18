@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70" role="img">
+<title>Pluck point · B · 50%</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 0H360V58Q360 70 348 70H12Q0 70 0 58Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+
+<g transform="translate(0 31)">
+<circle cx="37" r="17.5" fill="#f5ddbb"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5ddbb" font-size="16" text-anchor="middle" font-weight="600">B</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.03V0.02M91.6 -0.02V0.02M94.2 -21.00V15.79M96.8 -16.77V14.45M99.4 -11.83V11.12M102.0 -10.09V9.91M104.6 -8.65V8.58M107.2 -8.12V8.10M109.8 -7.70V7.68M112.4 -7.19V7.16M115.0 -6.66V6.68M117.6 -6.00V6.03M120.2 -5.65V5.63M122.8 -5.36V5.36M125.4 -5.20V5.21M128.0 -4.92V4.91M130.6 -4.60V4.58M133.2 -4.18V4.20M135.8 -4.03V4.04M138.4 -3.81V3.80M141.0 -3.58V3.57M143.6 -3.35V3.36M146.2 -3.06V3.07M148.8 -2.78V2.77M151.4 -2.50V2.51M154.0 -2.35V2.36M156.6 -2.23V2.24M159.2 -2.21V2.22M161.8 -2.17V2.17M164.4 -2.10V2.10M167.0 -2.01V2.01M169.6 -1.88V1.89M172.2 -1.72V1.73M174.8 -1.62V1.62M177.4 -1.53V1.53M180.0 -1.44V1.45M182.6 -1.35V1.35M185.2 -1.27V1.26M187.8 -1.17V1.18M190.4 -1.07V1.08M193.0 -1.00V1.00M195.6 -0.91V0.91M198.2 -0.81V0.82M200.8 -0.78V0.78M203.4 -0.76V0.76M206.0 -0.73V0.74M208.6 -0.70V0.70M211.2 -0.66V0.66M213.8 -0.62V0.62M216.4 -0.59V0.59M219.0 -0.54V0.55M221.6 -0.50V0.50M224.2 -0.45V0.46M226.8 -0.41V0.42M229.4 -0.39V0.39M232.0 -0.38V0.37M234.6 -0.37V0.36M237.2 -0.36V0.35M239.8 -0.34V0.34M242.4 -0.32V0.32" stroke="#f5ddbb" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">50%</text>
+</g></g>
+</svg>

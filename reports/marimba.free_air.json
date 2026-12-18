@@ -1,0 +1,14 @@
+{
+  "seat": "marimba",
+  "frames": 9312,
+  "seconds": 194,
+  "translation_m": [
+    0,
+    0,
+    0.08
+  ],
+  "max_impact_N": 0.0,
+  "audio_peak": 0.0,
+  "sha256": "775f19c62061256d802c0dba6df04e6b3489bf95d0a5540f014e73ea3865eee3",
+  "rms": 0.0
+}

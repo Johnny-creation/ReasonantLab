@@ -1,0 +1,74 @@
+{
+  "violin": {
+    "readback_sha256": "089a9dfd595701b08008b695b5c616e03728cf1c423f854edc77ca03b52c09b3",
+    "layer_sha256": "fb8dc91f2a598252328e4bfab34b1143286396761810dd865299a0670dbf3486",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 0.0,
+    "max_quat_diff": 0.0
+  },
+  "viola": {
+    "readback_sha256": "4853a0051c60ab7af18a0239097b4eae17f708838710cd3587a92763c7662143",
+    "layer_sha256": "75a78e2a4add55f0bebc86b226be063b9a4556c14fe5e87faea367cb65e73f4d",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 0.0,
+    "max_quat_diff": 0.0
+  },
+  "cello": {
+    "readback_sha256": "333bf8e3453710ba6fc6e518e2a677aed987788a9890de57aaafa21e14425f99",
+    "layer_sha256": "8c5868479e6b1f9fd17b947059f521bb78f811b9b86f1af148037c52a0117a70",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 2.482534153247273e-16,
+    "max_quat_diff": 8.560065398421926e-08
+  },
+  "guitar": {
+    "readback_sha256": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8",
+    "layer_sha256": "7d1c18358ed11cf840fab6f53e2232b0660898fc8e977291a2c6be7e60427168",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 1.1102230246251565e-16,
+    "max_quat_diff": 6.143906154658885e-08
+  },
+  "bass": {
+    "readback_sha256": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663",
+    "layer_sha256": "bc9b0a851da21fb4220526daa16464e9af9b5815a2613c48e1f1cdea96bd8232",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 0.0,
+    "max_quat_diff": 0.0
+  },
+  "harp": {
+    "readback_sha256": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9",
+    "layer_sha256": "a5443fd901c9944a8082b2a008a9a03467283a040aa5a4ba4241fac421030464",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 0.0,
+    "max_quat_diff": 0.0
+  },
+  "marimba": {
+    "readback_sha256": "775f19c62061256d802c0dba6df04e6b3489bf95d0a5540f014e73ea3865eee3",
+    "layer_sha256": "825f8e146ffd5b01de67c38d1c1f7c52e458ce4c664a80b6e758e43b9883c84f",
+    "contact_events": 0,
+    "compared_links": 18,
+    "samples": 2304,
+    "max_position_error_m": 4.965068306494546e-16,
+    "max_quat_diff": 8.940696716308594e-08
+  },
+  "piano": {
+    "readback_sha256": "7fef180e65832c4c4cd40ce5c0bdc252f834db24c7fcc8bba14ca64d4893b0f7",
+    "layer_sha256": "90b08a14abfdc9b409cd74c8f16f63cd3ab5f67d9f4056dd9fec725953b2fda3",
+    "contact_events": 0,
+    "compared_links": 64,
+    "samples": 8192,
+    "max_position_error_m": 0.0,
+    "max_quat_diff": 6.143906154658885e-08
+  }
+}

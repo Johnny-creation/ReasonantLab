@@ -1,0 +1,1794 @@
+{
+  "filename": "octet-motion.zip",
+  "sha256": "925359cdce2e73340331879b0cc3b723b4f24ffd6b28f8105daaaa24020f7bce",
+  "members": {
+    "NOTICE.md": {
+      "bytes": 4540,
+      "sha256": "64700f2e230e9d71e32e3fef69c8316fc8b1e57eafff2a859d4a6eaf534bd80c"
+    },
+    "concert/bowed/study/shell/ballast.json": {
+      "bytes": 64207,
+      "sha256": "e37fc3b5a067f40d705db44e90607d797c6c32fa5cf01b0f07c7288d42d3ef08"
+    },
+    "concert/bowed/study/shell/manifest.json": {
+      "bytes": 3588,
+      "sha256": "1646859b4491183c8918c86055f974a6934df11fbd3565745268684335d1fb19"
+    },
+    "concert/bowed/study/shell/meshes/left_index_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/left_index_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/left_middle_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/left_middle_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/left_pinky_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/left_pinky_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/left_ring_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/left_ring_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/right_index_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/right_index_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/right_middle_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/right_middle_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/right_pinky_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/right_pinky_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/meshes/right_ring_DP.stl": {
+      "bytes": 398784,
+      "sha256": "86f1a66bb5760f1d56d576880d02c1a5b9cbd9ff5ed248eafc15bb3336a91e9c"
+    },
+    "concert/bowed/study/shell/meshes/right_ring_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "b466132a8fd32d0499a5cc109d877a9285554d1415474de7ff4f9f976bd81be0"
+    },
+    "concert/bowed/study/shell/robot_both.urdf": {
+      "bytes": 97943,
+      "sha256": "bd84bf0fe7af6246f9883abba97739d17463efc38702b6dacd1770ea9d39b772"
+    },
+    "concert/bowed/study/shell/robot_left.urdf": {
+      "bytes": 98191,
+      "sha256": "51912bd4180386bd2eecc13e7b4cb5e178d7f7b35918d842114630ca2f13a117"
+    },
+    "concert/bowed/study/shell/robot_right.urdf": {
+      "bytes": 98191,
+      "sha256": "3c5b239571a494e2ec0ad77ee5ead0cc5a0e1f5297320bfce04b09f21d6deaef"
+    },
+    "concert/bowed/study/shell_cello/ballast.json": {
+      "bytes": 63307,
+      "sha256": "2c0724867168858a8ff0edb85634a06e2d99a149e55fd557f7f6db7f30961b83"
+    },
+    "concert/bowed/study/shell_cello/manifest.json": {
+      "bytes": 1865,
+      "sha256": "f3efd6c8c628fb73255fbcad5eb32d2db31e24dbbf4db9c193a5eabd0f5b5282"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_index_DP.stl": {
+      "bytes": 398784,
+      "sha256": "779b00bd25a3c74a2ceef03f0b6aaf487dd7781f7881b7e9ca25b95b20f431f5"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_index_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "72a1c2f6b85a473d56cf765c97456965dd80a61c30e86d4e45ecf6b7941ade15"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_middle_DP.stl": {
+      "bytes": 398784,
+      "sha256": "779b00bd25a3c74a2ceef03f0b6aaf487dd7781f7881b7e9ca25b95b20f431f5"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_middle_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "72a1c2f6b85a473d56cf765c97456965dd80a61c30e86d4e45ecf6b7941ade15"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_pinky_DP.stl": {
+      "bytes": 398784,
+      "sha256": "c9f4c295462a7c441163235a7c6d83d48e27d4aa40438ee1403907553824175a"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_pinky_DP_hull.stl": {
+      "bytes": 110284,
+      "sha256": "b2891494a0821c99cf37732fb4b067a1def8aa27b7e4f7ef96cb909af5510e13"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_ring_DP.stl": {
+      "bytes": 398784,
+      "sha256": "779b00bd25a3c74a2ceef03f0b6aaf487dd7781f7881b7e9ca25b95b20f431f5"
+    },
+    "concert/bowed/study/shell_cello/meshes/left_ring_DP_hull.stl": {
+      "bytes": 111384,
+      "sha256": "72a1c2f6b85a473d56cf765c97456965dd80a61c30e86d4e45ecf6b7941ade15"
+    },
+    "concert/bowed/study/shell_cello/robot_left.urdf": {
+      "bytes": 98314,
+      "sha256": "6bb5b156cb82b8f30c369cf955d70e388d3827ac9bbb800042b8b6ab4f09e619"
+    },
+    "concert/out/bass.json": {
+      "bytes": 557,
+      "sha256": "7f2677bbc7a3f851aa7d6247e15f39ec0968d77c4991b5b9dd7dee56b922da4f"
+    },
+    "concert/out/bass.npz": {
+      "bytes": 13907668,
+      "sha256": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663"
+    },
+    "concert/out/cello.json": {
+      "bytes": 558,
+      "sha256": "6c2d7836f2acdedc71bc07bc3013b704084498e1a45be039c1c2959f893de75d"
+    },
+    "concert/out/cello.npz": {
+      "bytes": 10814722,
+      "sha256": "333bf8e3453710ba6fc6e518e2a677aed987788a9890de57aaafa21e14425f99"
+    },
+    "concert/out/guitar.json": {
+      "bytes": 557,
+      "sha256": "82d83a5b4c44b4e8ec20db1ff0f53134bf0ea5810b136a91224754aa481b8571"
+    },
+    "concert/out/guitar.npz": {
+      "bytes": 9585197,
+      "sha256": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8"
+    },
+    "concert/out/harp.json": {
+      "bytes": 557,
+      "sha256": "3b1451d9bf25879be260ea4687e44d728f3456eb81c9e5efb89548ec755074da"
+    },
+    "concert/out/harp.npz": {
+      "bytes": 14118552,
+      "sha256": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9"
+    },
+    "concert/out/marimba.json": {
+      "bytes": 559,
+      "sha256": "7b3faead760f843391583a0c71866831a5ca706471b2dc6230bb3e9d5be37391"
+    },
+    "concert/out/marimba.npz": {
+      "bytes": 1873558,
+      "sha256": "775f19c62061256d802c0dba6df04e6b3489bf95d0a5540f014e73ea3865eee3"
+    },
+    "concert/out/piano.json": {
+      "bytes": 558,
+      "sha256": "27e57efb7264dc015b02b75f2fe989cfb045b58a929cb2ffe3d63db6d584f9c5"
+    },
+    "concert/out/piano.npz": {
+      "bytes": 9657205,
+      "sha256": "7fef180e65832c4c4cd40ce5c0bdc252f834db24c7fcc8bba14ca64d4893b0f7"
+    },
+    "concert/out/viola.json": {
+      "bytes": 558,
+      "sha256": "20b06ee78c94cfd64f9e788419ccf336e3a2edf60b5e459772d7ab1209b77970"
+    },
+    "concert/out/viola.npz": {
+      "bytes": 11842581,
+      "sha256": "4853a0051c60ab7af18a0239097b4eae17f708838710cd3587a92763c7662143"
+    },
+    "concert/out/violin.json": {
+      "bytes": 559,
+      "sha256": "6418fbded514bb60a5d1c9f6c874874dc2f7d6912e12d1eea852ed30821e1f85"
+    },
+    "concert/out/violin.npz": {
+      "bytes": 11878881,
+      "sha256": "089a9dfd595701b08008b695b5c616e03728cf1c423f854edc77ca03b52c09b3"
+    },
+    "concert/rigs/bass.json": {
+      "bytes": 3353,
+      "sha256": "03e3b7cc900cad5b4da16fa43128ebfdda7c01a856cae6aa490ef5ceff837655"
+    },
+    "concert/rigs/cello.json": {
+      "bytes": 3335,
+      "sha256": "fdccc393c002a2df3f313efe39d9b0278539a82b1f23f08da9f9aa22c8d9480c"
+    },
+    "concert/rigs/guitar.json": {
+      "bytes": 3369,
+      "sha256": "a95e85fec44f45e0963da7416a467bacf56f809f6c0163334751546e19a43845"
+    },
+    "concert/rigs/harp.json": {
+      "bytes": 3187,
+      "sha256": "20246fa68464f7ab4b75a22f3aeb1c0eb9b718e7a01320726259cc1dd6c1ce85"
+    },
+    "concert/rigs/marimba.json": {
+      "bytes": 2395,
+      "sha256": "43451622c9afe5ea415bcd87e82be2289f64588a7a9a4e0b177e86726209504e"
+    },
+    "concert/rigs/piano.json": {
+      "bytes": 3571,
+      "sha256": "8228d5c48c3fb6350d36cc97e0af91d0785cacd53980f5bf7ae9673ee50dc270"
+    },
+    "concert/rigs/viola.json": {
+      "bytes": 3307,
+      "sha256": "4fdbe6f76cbb11e828750d2a8e6a24e37e099079b7933e558bde18da3598797b"
+    },
+    "concert/rigs/violin.json": {
+      "bytes": 3335,
+      "sha256": "b1b55a35cf09f4905ff0c049bf5983f7618336f7cd7fa1a75efce12a99686f02"
+    },
+    "concert/scenes/bass.json": {
+      "bytes": 69440,
+      "sha256": "1b6cbd2971c2d9e27632136064c0f45dafb1b1cc0beff033b02437c001399c5b"
+    },
+    "concert/scenes/bass.usdc": {
+      "bytes": 6347200,
+      "sha256": "5baf0fa81a848424bf4876b3e034c29f090810cbafc1fcc2e6a9eec5633c202f"
+    },
+    "concert/scenes/cello.json": {
+      "bytes": 69870,
+      "sha256": "827d811aa6fc19b38386debc1d8b62bc6c0670492a54285abdb79efa0ef7d1ba"
+    },
+    "concert/scenes/cello.usdc": {
+      "bytes": 6380534,
+      "sha256": "4b7db77a35335d1f403363975b754dab375c039de832912e273fa1ba6baff7c4"
+    },
+    "concert/scenes/guitar.json": {
+      "bytes": 70218,
+      "sha256": "0ff47b231c8c637317e5e89105033eeca0efa3e45e5e70b7013528c4cace61a1"
+    },
+    "concert/scenes/guitar.usdc": {
+      "bytes": 6381915,
+      "sha256": "8c5e0b8cec2d31401f098801e8678d08860db41841e1e8dc7515ed42aa7136a4"
+    },
+    "concert/scenes/harp.json": {
+      "bytes": 69836,
+      "sha256": "7f9150053421841cc11a413ca320bd3f94b5a99fcbb5d00c60baff5a97fb753e"
+    },
+    "concert/scenes/harp.usdc": {
+      "bytes": 6380787,
+      "sha256": "792eb73f91a9021a4da4e170f7a971ba5a12c17209a70ca2eadc7307f5a62ac0"
+    },
+    "concert/scenes/marimba.json": {
+      "bytes": 18047,
+      "sha256": "6b03a428039c2d8aeed6a7b64b0cec7113a9af6703b41bd26ad7add298b29c39"
+    },
+    "concert/scenes/marimba.usdc": {
+      "bytes": 9490923,
+      "sha256": "18de2642baef27f1d9d7b343112fdf26ba04fff3c0a29b29e54098387b3f53e3"
+    },
+    "concert/scenes/piano.json": {
+      "bytes": 70155,
+      "sha256": "c1c6cdd609ec0c83b41e615e5642724c15ed1948b674ec1f510b808a7f04c444"
+    },
+    "concert/scenes/piano.usdc": {
+      "bytes": 6380714,
+      "sha256": "31eb75eee15fd080dd6d916aafd96493589ee8010deab2e628e6b44c681812f5"
+    },
+    "concert/scenes/viola.json": {
+      "bytes": 69544,
+      "sha256": "d106510ec50449cbfc2b7a1060bd10e28320a57a64b5a1823c57c04d1824c5d9"
+    },
+    "concert/scenes/viola.usdc": {
+      "bytes": 6398679,
+      "sha256": "d4844caf9c623606afef69b5e77e8dad82815b7103a4d358177379bdfcb3fdfa"
+    },
+    "concert/scenes/violin.json": {
+      "bytes": 70066,
+      "sha256": "8a32962b60e486d9cdc1b5e36c07a4b6f3a56300af6f3348cf75c44928019fdf"
+    },
+    "concert/scenes/violin.usdc": {
+      "bytes": 6380701,
+      "sha256": "89dad71095803ee2cc95f8f5bd7de212030dc0e46f4ddbc43b8eba0b9d462550"
+    },
+    "concert/targets/bass.npz": {
+      "bytes": 9631039,
+      "sha256": "9d65e3c89d1d75e0af257a88e9c750bc79edfb0ccfd6b565c598e8b138e1dcdd"
+    },
+    "concert/targets/cello.npz": {
+      "bytes": 5399428,
+      "sha256": "30b038958c8027f36a3d22ee1607bc484f680360888a9bc008fb8b9ef084245e"
+    },
+    "concert/targets/guitar.npz": {
+      "bytes": 6985428,
+      "sha256": "254d467cb172952c994650c02b6e9ce7d23bccc8e7ff735157e22912e1fe2a3b"
+    },
+    "concert/targets/harp.npz": {
+      "bytes": 9901705,
+      "sha256": "b54ab530efa18db6d05486aba63a2134fca8fe05e1aeadc7e6230951752155dd"
+    },
+    "concert/targets/marimba.npz": {
+      "bytes": 1389144,
+      "sha256": "44a7808d499c1f1644ca933b463019868bf9a0f3ffe16d2da2f8acbe43eb2bc5"
+    },
+    "concert/targets/piano.npz": {
+      "bytes": 4912381,
+      "sha256": "db5dcb1f16e7994fecfedddf5120cfd2b2d0c9e8c57d9aefb8ada9a74ddc8ec5"
+    },
+    "concert/targets/viola.npz": {
+      "bytes": 5542626,
+      "sha256": "6beff6f3577ded01462ad8b8498a493882c560e53ada4c0bdd68f77bb1179c64"
+    },
+    "concert/targets/violin.npz": {
+      "bytes": 5844304,
+      "sha256": "0df198ebeb3bab177a601a8f0639a4d6ceb8610c74527408aef34435c98960fa"
+    },
+    "robots/g1/LICENSE": {
+      "bytes": 1558,
+      "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    "robots/g1/meshes/head_link.stl": {
+      "bytes": 4301884,
+      "sha256": "0099cb4c336d80de3607a4dc5bef38c9736a0a747936bc13a79c242429b98f40"
+    },
+    "robots/g1/meshes/head_link_hull.stl": {
+      "bytes": 330284,
+      "sha256": "6a16def9710cfa299a3d86a109ecc643d1aa4123e4ce4a2a90d08018e1b6c87b"
+    },
+    "robots/g1/meshes/left_ankle_pitch_link.stl": {
+      "bytes": 32584,
+      "sha256": "bfcdadeaa22b23b2c08debd623735f5095d02e72ef0bda3c2571c32a40c0ff5c"
+    },
+    "robots/g1/meshes/left_ankle_pitch_link_hull.stl": {
+      "bytes": 7884,
+      "sha256": "add32139029d517aa172436c9c6e933839dbc3e6a08d4f5f451174a75d786395"
+    },
+    "robots/g1/meshes/left_ankle_roll_link.stl": {
+      "bytes": 653384,
+      "sha256": "700f32e3c3a3c8c9ae11382639e3fb3f4091c6f0b8d22728165e6b0148edcabe"
+    },
+    "robots/g1/meshes/left_ankle_roll_link_hull.stl": {
+      "bytes": 123384,
+      "sha256": "ca3248a588944ae9cfe171c6a4974f15bd17e9b3839070f17ef89ef9e428ab3a"
+    },
+    "robots/g1/meshes/left_base_link.stl": {
+      "bytes": 3224784,
+      "sha256": "78575fde69fab85de93394817d09b786fade4ae000cb02f727dd95301ea4b281"
+    },
+    "robots/g1/meshes/left_base_link_hull.stl": {
+      "bytes": 50284,
+      "sha256": "f164e458fb816a65f294c4ea56e92f2a651b6e8635c78f73694935d005e52b2f"
+    },
+    "robots/g1/meshes/left_elbow_link.stl": {
+      "bytes": 32534,
+      "sha256": "f2b7926382a2976d3d3f26370773cd8afe7d356f879a5ad464982496426b0751"
+    },
+    "robots/g1/meshes/left_elbow_link_hull.stl": {
+      "bytes": 18384,
+      "sha256": "05707195a8f0e749a6921bd306f614625ad93cd50bda6e0cf1aff486aff4ebd7"
+    },
+    "robots/g1/meshes/left_hip_pitch_link.stl": {
+      "bytes": 45484,
+      "sha256": "06bf7cadc606857f9162ac86d416dd9a6ed14e86c20f6bec02e69bfda3b64c82"
+    },
+    "robots/g1/meshes/left_hip_pitch_link_hull.stl": {
+      "bytes": 23784,
+      "sha256": "ca462727ec06a6349b83c4c53a7aae9b46ca0242f18aad9c1a8c9617b16392cd"
+    },
+    "robots/g1/meshes/left_hip_roll_link.stl": {
+      "bytes": 48034,
+      "sha256": "69622c0198207879f3236a17884f1281c2cb71f75085b219093bc6d17f44ac2a"
+    },
+    "robots/g1/meshes/left_hip_roll_link_hull.stl": {
+      "bytes": 21184,
+      "sha256": "39b3dc7b0305882d38584619c9045f6db60da7b9561b9f6b288cd1b2e40a55a7"
+    },
+    "robots/g1/meshes/left_hip_yaw_link.stl": {
+      "bytes": 74134,
+      "sha256": "fb2c5cbee3658ac43bde53c1bbac5bfa6b501bdd6883cb3d841793ddeaa8d793"
+    },
+    "robots/g1/meshes/left_hip_yaw_link_hull.stl": {
+      "bytes": 16584,
+      "sha256": "2fdbd264efe8ab5bcf9694056e1868eeb2f49f24d460e6d97264d5ecec3c6c2a"
+    },
+    "robots/g1/meshes/left_index_1.stl": {
+      "bytes": 769484,
+      "sha256": "b36bb40b72b96ccf59424073f927c24469adeb261f9f8535b93886b8f9092ca1"
+    },
+    "robots/g1/meshes/left_index_1_hull.stl": {
+      "bytes": 78284,
+      "sha256": "e9eee213f7b50790d0ac7acddf1295c0ddbf2a38a8e5a365fd2bd7de4eb3be48"
+    },
+    "robots/g1/meshes/left_index_2.stl": {
+      "bytes": 370084,
+      "sha256": "755fd6e3fc97f0e291b3de95b49aeb48d8afe1d677ab87a8f1e711a50e325b2e"
+    },
+    "robots/g1/meshes/left_index_2_hull.stl": {
+      "bytes": 88284,
+      "sha256": "67cddf5777f943cf8645835fe6fe508ca3b4fdd74a761ae4ad4d2949f1c76977"
+    },
+    "robots/g1/meshes/left_index_force_sensor_1.stl": {
+      "bytes": 360484,
+      "sha256": "df1c17b042000a7a65fabdbc247eecfb0483977b749e2728e38455f6bbd2cfe8"
+    },
+    "robots/g1/meshes/left_index_force_sensor_1_hull.stl": {
+      "bytes": 41284,
+      "sha256": "469c29637d7214fdbad1d742dbb8b537b4a55d2514a6c3079a1583e887a2711b"
+    },
+    "robots/g1/meshes/left_index_force_sensor_2.stl": {
+      "bytes": 371784,
+      "sha256": "682ee0eddc1c540487a1bc6bf78e2d295c3a7fa78e4248047a8f7ff9cf8499fc"
+    },
+    "robots/g1/meshes/left_index_force_sensor_2_hull.stl": {
+      "bytes": 47084,
+      "sha256": "eecdc2c49067e9e589cb186d7842b19cfa475f5b514e645bfb1eb792b89b4c44"
+    },
+    "robots/g1/meshes/left_index_force_sensor_3.stl": {
+      "bytes": 86684,
+      "sha256": "0bc816a5150f2137eeb4e1f974cee2445aa9c4a94606999b334ae22352c07af7"
+    },
+    "robots/g1/meshes/left_index_force_sensor_3_hull.stl": {
+      "bytes": 26584,
+      "sha256": "c45834a87be42a4b105a77466145eea4e89fd900a09559a3eef6099c23203a0f"
+    },
+    "robots/g1/meshes/left_knee_link.stl": {
+      "bytes": 213384,
+      "sha256": "95a2f2ebb42f700c017f52c3ba8ab1e86640ff89aeea33efccf450680f19a1af"
+    },
+    "robots/g1/meshes/left_knee_link_hull.stl": {
+      "bytes": 16184,
+      "sha256": "1aba97fa354ba45653fb977f1d46a52c8f894ca0f32267efc3e5daa7453768a3"
+    },
+    "robots/g1/meshes/left_little_1.stl": {
+      "bytes": 769484,
+      "sha256": "b19388aca4c1263e8699784917e5efaa390d740ab15a8abccc554c2b6e9ca5eb"
+    },
+    "robots/g1/meshes/left_little_1_hull.stl": {
+      "bytes": 77384,
+      "sha256": "8fa759840acce24067d00f6e95fc7023b4e1bc3c128843f629532279d16a3489"
+    },
+    "robots/g1/meshes/left_little_2.stl": {
+      "bytes": 381484,
+      "sha256": "72be9d8494afea60d6959932485e90819caa877a1d8e1c8777abbcf3a703278b"
+    },
+    "robots/g1/meshes/left_little_2_hull.stl": {
+      "bytes": 86584,
+      "sha256": "3d5eefafab4d730af634b63f2c4a48b30ee4b5e45a582aaa4b304bab473a6f5b"
+    },
+    "robots/g1/meshes/left_little_force_sensor_1.stl": {
+      "bytes": 360484,
+      "sha256": "fdc6e4c932a4843d19085949f77e66aa4044dc4fdbe7df75a78c94a5cfa6f2ac"
+    },
+    "robots/g1/meshes/left_little_force_sensor_1_hull.stl": {
+      "bytes": 40584,
+      "sha256": "824fd7ade8843b5f3bf7de36e301f57069b5d4b1c425003e5e3b62a6991caf5d"
+    },
+    "robots/g1/meshes/left_little_force_sensor_2.stl": {
+      "bytes": 397784,
+      "sha256": "34e414df85594c491ca447a4571da3d6a8c466776abb2ff35937d8259e8b092a"
+    },
+    "robots/g1/meshes/left_little_force_sensor_2_hull.stl": {
+      "bytes": 45184,
+      "sha256": "696b5946ee86fc783827ab9d4de5be2e29dbdd78ba830042e9a99d78b861c32c"
+    },
+    "robots/g1/meshes/left_little_force_sensor_3.stl": {
+      "bytes": 81784,
+      "sha256": "33b5e218830f5e6b4eebec0ac61f71a5eea5df148bfd82d939aefed1ae498562"
+    },
+    "robots/g1/meshes/left_little_force_sensor_3_hull.stl": {
+      "bytes": 24284,
+      "sha256": "62694cb505ddc1aa1ba1a38665e326344fa1f5f309a71e736eec1836815ea3d4"
+    },
+    "robots/g1/meshes/left_middle_1.stl": {
+      "bytes": 769484,
+      "sha256": "342bae58af37e28edcbdf9370a06febb756b7022fb3ea54151d3a846f005459c"
+    },
+    "robots/g1/meshes/left_middle_1_hull.stl": {
+      "bytes": 77484,
+      "sha256": "0d64b72855f42df09283945e506b681b6bc93d6bb2008bd2d5584c63bb7bb423"
+    },
+    "robots/g1/meshes/left_middle_2.stl": {
+      "bytes": 362384,
+      "sha256": "35264ba6fc1727b362bcf85744c158cff0c5bf55caaa1a70ddd78cf975afc523"
+    },
+    "robots/g1/meshes/left_middle_2_hull.stl": {
+      "bytes": 86384,
+      "sha256": "ea27b1a00639d98e42968e23ec28ed9fd5934ca58691e537ef72a8a882e825f8"
+    },
+    "robots/g1/meshes/left_middle_force_sensor_1.stl": {
+      "bytes": 360484,
+      "sha256": "9d1b55395c46bcca160bf851f21c88ef1fb256d2f777a532d5c54f3a00510b1c"
+    },
+    "robots/g1/meshes/left_middle_force_sensor_1_hull.stl": {
+      "bytes": 39584,
+      "sha256": "35a9719712d95acce22c3b2c81c271bb1cad1bbf64f14c77b7d0245d7ad35a68"
+    },
+    "robots/g1/meshes/left_middle_force_sensor_2.stl": {
+      "bytes": 326984,
+      "sha256": "74a1ec38983abc9d443b36bd236d4e1c978383c6b0d60a39f14c9e4ce5cee4bd"
+    },
+    "robots/g1/meshes/left_middle_force_sensor_2_hull.stl": {
+      "bytes": 38484,
+      "sha256": "29e330f82c0ddfcdab1277f700e72054e9b74f475f2c48d9d01120e79d0b9176"
+    },
+    "robots/g1/meshes/left_middle_force_sensor_3.stl": {
+      "bytes": 80584,
+      "sha256": "c9bde240599ef38780ccb98af1a73ab44b2802c93d28d3cf7f20a58eb8c2627d"
+    },
+    "robots/g1/meshes/left_middle_force_sensor_3_hull.stl": {
+      "bytes": 27384,
+      "sha256": "dde8cb46935c6d3975c87fe4dcc30d6ecc0cc4bec3fd56d1db7176014d573786"
+    },
+    "robots/g1/meshes/left_palm_force_sensor.stl": {
+      "bytes": 1614234,
+      "sha256": "3aef27a4bdfecda5f9f9d165579c315e6fb394cf0fb928af68bb75486fbebbca"
+    },
+    "robots/g1/meshes/left_palm_force_sensor_hull.stl": {
+      "bytes": 35684,
+      "sha256": "900e3db364a9e2d6cdbaeaf20b549878add13410d087c21e764c9160ae7b5b30"
+    },
+    "robots/g1/meshes/left_ring_1.stl": {
+      "bytes": 769484,
+      "sha256": "5dc82514812925ce9507ec5666eb04cdd3fdaa73796f075d2d111c84cd796950"
+    },
+    "robots/g1/meshes/left_ring_1_hull.stl": {
+      "bytes": 78084,
+      "sha256": "62e99ab6cf85299aed778483f5cb9f55dd9ab95f77b483ecd03689afdbeec23a"
+    },
+    "robots/g1/meshes/left_ring_2.stl": {
+      "bytes": 370084,
+      "sha256": "cd8c5148c4cd9779ee6b5a7a21442c40a0ffe53037d20a70931e185f325bf9b2"
+    },
+    "robots/g1/meshes/left_ring_2_hull.stl": {
+      "bytes": 88184,
+      "sha256": "c24a50440687bcf8e61c1c45b00a540e7b4f9d6b482baa5c9f5c9c914dc0d969"
+    },
+    "robots/g1/meshes/left_ring_force_sensor_1.stl": {
+      "bytes": 360484,
+      "sha256": "1bef72797f144ba5cad24f1497b05e340d87aafbf74866b29ccd8000656c157e"
+    },
+    "robots/g1/meshes/left_ring_force_sensor_1_hull.stl": {
+      "bytes": 40184,
+      "sha256": "ea7f341e71d00b622bb8a256ebcfa21e2d2f14bca309357f5460b2bcc87b17e3"
+    },
+    "robots/g1/meshes/left_ring_force_sensor_2.stl": {
+      "bytes": 371784,
+      "sha256": "8331980dd31c75e3c776a28a5ed69f8e32b06704bc03c63bdf3c4cdc9631972e"
+    },
+    "robots/g1/meshes/left_ring_force_sensor_2_hull.stl": {
+      "bytes": 46384,
+      "sha256": "144eed3751e62d9de270236bb11c20daee229349da3926c3174d04fc3757c3a5"
+    },
+    "robots/g1/meshes/left_ring_force_sensor_3.stl": {
+      "bytes": 86684,
+      "sha256": "c415551e98218cae7d5d9d29046a6c475a53eff29c8c791de983c679bfdb3328"
+    },
+    "robots/g1/meshes/left_ring_force_sensor_3_hull.stl": {
+      "bytes": 26484,
+      "sha256": "11c5b39c246a073943812bb9bb6f50354201341fde82a95b7ae9362481cb8fc8"
+    },
+    "robots/g1/meshes/left_shoulder_pitch_link.stl": {
+      "bytes": 44234,
+      "sha256": "64b5143bf65a120057b502a8e668d12b07e75b282d74c88ca35d8c02bbb2d15f"
+    },
+    "robots/g1/meshes/left_shoulder_pitch_link_hull.stl": {
+      "bytes": 29084,
+      "sha256": "bcd330d512255cdb7da3ca52d6e8a1b9831b778f2881bbf5b8853859d1e16f92"
+    },
+    "robots/g1/meshes/left_shoulder_roll_link.stl": {
+      "bytes": 642234,
+      "sha256": "24744bdd304a1c9f5d37ecba18f10c3e533d8389af7f80659f0ea94417c754da"
+    },
+    "robots/g1/meshes/left_shoulder_roll_link_hull.stl": {
+      "bytes": 94584,
+      "sha256": "96c84d0363fdebc6dc8ff105a622d935098c22d3587b343edd40a4f9c0c27f3a"
+    },
+    "robots/g1/meshes/left_shoulder_yaw_link.stl": {
+      "bytes": 334384,
+      "sha256": "efda739b1a59c554369b2f807d6289fceb227e37079e6454a4b46f3886c17b4a"
+    },
+    "robots/g1/meshes/left_shoulder_yaw_link_hull.stl": {
+      "bytes": 23184,
+      "sha256": "5f3b6f3e1b21657bb1a61c2d2c30b09288bc474dc4e3a86f576cb4088d32358c"
+    },
+    "robots/g1/meshes/left_thumb_1.stl": {
+      "bytes": 32184,
+      "sha256": "b2dc765b822250b7c5f77adea12b37220ecb914bba5ea7d4f4ddb41a37740e67"
+    },
+    "robots/g1/meshes/left_thumb_1_hull.stl": {
+      "bytes": 9084,
+      "sha256": "3276246d7774a51899806bb0773a9abf72f48122e42ad18e9f7e245a0c7ae271"
+    },
+    "robots/g1/meshes/left_thumb_2.stl": {
+      "bytes": 576384,
+      "sha256": "26ec56d3cf5cca8c2e8a7182d0b79c79dd476fdf3bc735c8bc62e42dd41e49ee"
+    },
+    "robots/g1/meshes/left_thumb_2_hull.stl": {
+      "bytes": 104384,
+      "sha256": "b9b49a8fee07d2b4d54cceb0a17cd970b66bf13926c4f8f6b7ffa3c6f2258e5b"
+    },
+    "robots/g1/meshes/left_thumb_3.stl": {
+      "bytes": 424484,
+      "sha256": "f436a8a8915de807bffa9966a18c8ab2703e081dbfdc47fd3a57ec35932adcdb"
+    },
+    "robots/g1/meshes/left_thumb_3_hull.stl": {
+      "bytes": 60284,
+      "sha256": "c5e17aa221c191b57579393773c57f22e5161ecaaa56bd40ecbaa6f31bd640e8"
+    },
+    "robots/g1/meshes/left_thumb_4.stl": {
+      "bytes": 547634,
+      "sha256": "2b38ea913f8932dc9e3f9eef787b007d6724d3d8b1cbd7b8254c74ce5ddb88f1"
+    },
+    "robots/g1/meshes/left_thumb_4_hull.stl": {
+      "bytes": 112284,
+      "sha256": "c7f873d1af6ac822ab39a057f1f217b7fe0f1606361607c98e1f464dba4fdb8b"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_1.stl": {
+      "bytes": 359684,
+      "sha256": "41b788924780056a9b1e68eebd17aade1d899c6456acf11284a07239d7ed121f"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_1_hull.stl": {
+      "bytes": 58184,
+      "sha256": "40280b6e61f19423744a8f6c9328593d4a95d200bd8096e6fcb0ee5ee6eadb17"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_2.stl": {
+      "bytes": 127484,
+      "sha256": "eea584e2cea12ccf1b990192a3cf178579c5add197c4853f489142b80f79e109"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_2_hull.stl": {
+      "bytes": 7584,
+      "sha256": "971401e98988349cacc5091fb212025307f8b234123545ac5228091fb67942e3"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_3.stl": {
+      "bytes": 294484,
+      "sha256": "2bfd3308d8c4d007337d6e3f77470e034b370c0c7493724c493d35769068f9d4"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_3_hull.stl": {
+      "bytes": 26484,
+      "sha256": "0bf2df470ddb51ffe0dca7712eec8c0371a4bdac6390c577a1f84c31c8b62880"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_4.stl": {
+      "bytes": 64584,
+      "sha256": "ca77397568583b2da80fe3b9ba036a88d2c650faab7ccce94f0d016174a31e64"
+    },
+    "robots/g1/meshes/left_thumb_force_sensor_4_hull.stl": {
+      "bytes": 17584,
+      "sha256": "b600fd30ae8ec85d4c63e01fb51762cce1482a6677144e24ef0cf0ad61cb1516"
+    },
+    "robots/g1/meshes/left_wrist_pitch_link.stl": {
+      "bytes": 32584,
+      "sha256": "44d40c8a6a4e05f44537e5f67e403ab15c87f5c75bbfda2067eeb7ddc794f43f"
+    },
+    "robots/g1/meshes/left_wrist_pitch_link_hull.stl": {
+      "bytes": 23684,
+      "sha256": "92501b3b122503318f19e82180cf7b72231f192c9180a28985c00cdbdb71ce08"
+    },
+    "robots/g1/meshes/left_wrist_roll_link.stl": {
+      "bytes": 89084,
+      "sha256": "848b5204f4ec3aa71a17144ab27780978ccad8f1ac60f313bb4616f111648adf"
+    },
+    "robots/g1/meshes/left_wrist_roll_link_hull.stl": {
+      "bytes": 38684,
+      "sha256": "84c42e566a3025c8a75b1fdfd81f9d5c6abce7253b690ae5a07eb53f641893bb"
+    },
+    "robots/g1/meshes/left_wrist_yaw_link.stl": {
+      "bytes": 79684,
+      "sha256": "112a9dd9f5b3bb4fa773254b8886026f0f6c54633bee03f7ea3c471cb6a14532"
+    },
+    "robots/g1/meshes/left_wrist_yaw_link_hull.stl": {
+      "bytes": 35584,
+      "sha256": "909bd259f75e51acdb6a14b09b7380dbcbb7e3b6f12833481b3e697f2dc10bf0"
+    },
+    "robots/g1/meshes/pelvis.stl": {
+      "bytes": 265184,
+      "sha256": "883485bea7f97a26610862010cd2c2ed3ce362689465c7c72b10cb1030dbf373"
+    },
+    "robots/g1/meshes/pelvis_contour_link.stl": {
+      "bytes": 451384,
+      "sha256": "b1013db0f85557bb8de8db2ec8583b2f202ea9a5d18d161bde8532f6d77a47dc"
+    },
+    "robots/g1/meshes/pelvis_contour_link_hull.stl": {
+      "bytes": 13484,
+      "sha256": "a6576285e37ac6d9ddac1a3887c5918302d26c2955835d5be93e351aeae9d11f"
+    },
+    "robots/g1/meshes/pelvis_hull.stl": {
+      "bytes": 50684,
+      "sha256": "12153e7ad1b568a1aeac422a89a494fc11922aa8906e17e9b081e926c5bd64d8"
+    },
+    "robots/g1/meshes/right_ankle_pitch_link.stl": {
+      "bytes": 32584,
+      "sha256": "59c47c26bc6a0f8bf1729b0ce164531fdb18afb0f6e32834c0ff61358c468033"
+    },
+    "robots/g1/meshes/right_ankle_pitch_link_hull.stl": {
+      "bytes": 7784,
+      "sha256": "118349dd4bffa5963b25ec28f56c0e951c5e2b3ae32d5c48098a3f5195aec1fc"
+    },
+    "robots/g1/meshes/right_ankle_roll_link.stl": {
+      "bytes": 653784,
+      "sha256": "359bbc8b01fce5f4fe6713c4b3f27e229ef235aea4b67d0ca88e928a5e9ab8b1"
+    },
+    "robots/g1/meshes/right_ankle_roll_link_hull.stl": {
+      "bytes": 124684,
+      "sha256": "ce781f7cb3ad383d48930553fa9efbd83fa4fb563298729c2982759a129eb861"
+    },
+    "robots/g1/meshes/right_base_link.stl": {
+      "bytes": 4517284,
+      "sha256": "785795f3746808528a05453f1744aded9fc5ba9359638c27fb9748bd4b9c098e"
+    },
+    "robots/g1/meshes/right_base_link_hull.stl": {
+      "bytes": 51284,
+      "sha256": "7326db189cddf53da463e070e0cdeb662a69434829fb43ddaad50f6d55ef5bd4"
+    },
+    "robots/g1/meshes/right_elbow_link.stl": {
+      "bytes": 32584,
+      "sha256": "7840f640032876d761ff93e102f717becf3820102a962e34ef4b98875961ad57"
+    },
+    "robots/g1/meshes/right_elbow_link_hull.stl": {
+      "bytes": 17184,
+      "sha256": "b339b5b4e2d9fdbce34e5342a4a582f08b89fcee938c0ac2dace709af1e988ee"
+    },
+    "robots/g1/meshes/right_hip_pitch_link.stl": {
+      "bytes": 45334,
+      "sha256": "074964e69adb2608c76d4c6189494a17d0f20939aca0cf03634e527fc5a02b0d"
+    },
+    "robots/g1/meshes/right_hip_pitch_link_hull.stl": {
+      "bytes": 23884,
+      "sha256": "bca21a2314ec1bedbf2ae91c6c4f3d1aa6a04acd8f347b9f63eb7af9a6e940b4"
+    },
+    "robots/g1/meshes/right_hip_roll_link.stl": {
+      "bytes": 48084,
+      "sha256": "50dcd2146d5d8e37d46df1275feae7a181a1c492abbf0ad842870fda81db55ac"
+    },
+    "robots/g1/meshes/right_hip_roll_link_hull.stl": {
+      "bytes": 21084,
+      "sha256": "3e760ce16901ca940166f375116a09382dee6fbd5ad5bfa0f65c062977ce3747"
+    },
+    "robots/g1/meshes/right_hip_yaw_link.stl": {
+      "bytes": 74134,
+      "sha256": "112772ca3022cb924e98b971893974f8ccdae14d72e6cd52eecbc3f5038313fa"
+    },
+    "robots/g1/meshes/right_hip_yaw_link_hull.stl": {
+      "bytes": 15784,
+      "sha256": "a823b6680eced23401081f4f6fb1434f3d2d45e293fed9fc5cc120946b2e76e1"
+    },
+    "robots/g1/meshes/right_index_1.stl": {
+      "bytes": 772784,
+      "sha256": "b4d4a17b1ff404d215da7a6dbef736d978cd5ef00b891622a05a1485a694e6b4"
+    },
+    "robots/g1/meshes/right_index_1_hull.stl": {
+      "bytes": 78984,
+      "sha256": "7e6c41441aacfddb5e83f59b1d0d896c1c1c1aa302eb51667da9da694637c25d"
+    },
+    "robots/g1/meshes/right_index_2.stl": {
+      "bytes": 372384,
+      "sha256": "71ce8c0ca6f69a00da4acad835587825a35da85b32b685a897f59c3f37c52a68"
+    },
+    "robots/g1/meshes/right_index_2_hull.stl": {
+      "bytes": 87284,
+      "sha256": "545140d05941ba096334f9caee044ca382b19d914132e7747e53ac5885b4b6e0"
+    },
+    "robots/g1/meshes/right_index_force_sensor_1.stl": {
+      "bytes": 359084,
+      "sha256": "b1c8e4d204a5e438660fedb2fe3b173729d117582f8bfe0b74abea07221726af"
+    },
+    "robots/g1/meshes/right_index_force_sensor_1_hull.stl": {
+      "bytes": 40584,
+      "sha256": "be438f5b2b76d12d78ac1060e8d652032c6b23260919541a7b0e9d1664a12fba"
+    },
+    "robots/g1/meshes/right_index_force_sensor_2.stl": {
+      "bytes": 371084,
+      "sha256": "ee736bca8094b21df435e4bdce0a965ca3d57d0ac059c15648ddd3d2abcc8c03"
+    },
+    "robots/g1/meshes/right_index_force_sensor_2_hull.stl": {
+      "bytes": 47884,
+      "sha256": "0f9008f7beefa1929d8599d1cb47ade6416851f2fe68ce040553fd62f03555f8"
+    },
+    "robots/g1/meshes/right_index_force_sensor_3.stl": {
+      "bytes": 87284,
+      "sha256": "872e15fc3eb01b60aad7d96d18d0fb4ed6b3369c8f903ecb920cd10523461ceb"
+    },
+    "robots/g1/meshes/right_index_force_sensor_3_hull.stl": {
+      "bytes": 26784,
+      "sha256": "e848c36f07d6a4dcb3a7541f38e81781679a8a1ca22734c3461d8770ab13e0df"
+    },
+    "robots/g1/meshes/right_knee_link.stl": {
+      "bytes": 212334,
+      "sha256": "f6500c0b7ad3ac17e7ccf9edeee2fc52ec917fbde2a6573f13ee76a61c33eac9"
+    },
+    "robots/g1/meshes/right_knee_link_hull.stl": {
+      "bytes": 15084,
+      "sha256": "c7fa04f6b7d100229074040ceca31d3182a8ce119e2dfaba4f5adb5002b05229"
+    },
+    "robots/g1/meshes/right_little_1.stl": {
+      "bytes": 772784,
+      "sha256": "96f4da98c5286ba5d191f1714cc427e1967329607ee2f1c4869de5e75a2a3936"
+    },
+    "robots/g1/meshes/right_little_1_hull.stl": {
+      "bytes": 78184,
+      "sha256": "ec56c04b1d371e47f5ba2d4ef48a3e4b01603b199cf1d0d82f2a8f1c08548824"
+    },
+    "robots/g1/meshes/right_little_2.stl": {
+      "bytes": 380384,
+      "sha256": "95d7a3e5ca5457c4cefbde8d2604239e7b1930042f89d67989ca09b721605ebc"
+    },
+    "robots/g1/meshes/right_little_2_hull.stl": {
+      "bytes": 85884,
+      "sha256": "77382927de6beb1273df9b435adc872a95591cafc53ce3f0e31b701c28e9e2e9"
+    },
+    "robots/g1/meshes/right_little_force_sensor_1.stl": {
+      "bytes": 359084,
+      "sha256": "f04611918f535da01f5b40293b9ba8d2c25d04e6b1ca2c32534b6bae80cf5e31"
+    },
+    "robots/g1/meshes/right_little_force_sensor_1_hull.stl": {
+      "bytes": 41684,
+      "sha256": "b060e53e388543c0d4779419aa580c4499337b5c6fbcf3059ef849ee6155aaba"
+    },
+    "robots/g1/meshes/right_little_force_sensor_2.stl": {
+      "bytes": 397084,
+      "sha256": "93c1138d6ed153363dfd4b7bb47691977c1dfe370ab824633f54b99dde6af25d"
+    },
+    "robots/g1/meshes/right_little_force_sensor_2_hull.stl": {
+      "bytes": 45784,
+      "sha256": "2ce3f817e492ebe942a548ea00c7b34e3db15f07febba841c6aa87903c5212b5"
+    },
+    "robots/g1/meshes/right_little_force_sensor_3.stl": {
+      "bytes": 81784,
+      "sha256": "1968f01272d99355a65c5789ba5fc60b3b7ec469dd675e7bcbf0f9781dab52a1"
+    },
+    "robots/g1/meshes/right_little_force_sensor_3_hull.stl": {
+      "bytes": 25084,
+      "sha256": "889ffcd884b04436d23a40d3e252dab59989a8a0572fed41b6cbf3a55cebd98c"
+    },
+    "robots/g1/meshes/right_middle_1.stl": {
+      "bytes": 772784,
+      "sha256": "10f0c0a9b65bc423264fc128f8e095025da51c9e468cb9856ea068ac3e0c66b8"
+    },
+    "robots/g1/meshes/right_middle_1_hull.stl": {
+      "bytes": 78184,
+      "sha256": "11179fdee8d600aa45fbb1ab4ee90d1618498d6133eb18499ab7124d84bc4ba6"
+    },
+    "robots/g1/meshes/right_middle_2.stl": {
+      "bytes": 363384,
+      "sha256": "5f8c603bf7899763481459e71e2ca608614771501f2f67c5615e6d10f2aae030"
+    },
+    "robots/g1/meshes/right_middle_2_hull.stl": {
+      "bytes": 86684,
+      "sha256": "9b91b9e758b40190ea955849b6dc5ca90552b336c90297cbf8238bbdd2816319"
+    },
+    "robots/g1/meshes/right_middle_force_sensor_1.stl": {
+      "bytes": 359084,
+      "sha256": "069b9ff5ae01f427ce483431329aa17057e5f0bdd45ea92ab9bbc13e65f72303"
+    },
+    "robots/g1/meshes/right_middle_force_sensor_1_hull.stl": {
+      "bytes": 41084,
+      "sha256": "261285eec383bfe959f5033e8cb85d8cacc45089012963ed19b12ad31d011868"
+    },
+    "robots/g1/meshes/right_middle_force_sensor_2.stl": {
+      "bytes": 326984,
+      "sha256": "99a2e20fa9ad7fbedc3d72b044f60501cde1d249067437ee3f0cd2550faa9dba"
+    },
+    "robots/g1/meshes/right_middle_force_sensor_2_hull.stl": {
+      "bytes": 38084,
+      "sha256": "7c2bd8982b46d6075a0a261486b8ad7bb5608fafefe3a17ca1499e0264757066"
+    },
+    "robots/g1/meshes/right_middle_force_sensor_3.stl": {
+      "bytes": 80384,
+      "sha256": "0e96284473e843cd0080593a5b92f306b0b1751c9cbb5af77e806d34f6821285"
+    },
+    "robots/g1/meshes/right_middle_force_sensor_3_hull.stl": {
+      "bytes": 28084,
+      "sha256": "579df0d2dc9735511bd76c587b639bcf0a9ea857a2b21004d9f2ccb69e092a06"
+    },
+    "robots/g1/meshes/right_palm_force_sensor.stl": {
+      "bytes": 1584484,
+      "sha256": "864cd46a50801b3ff8b0b7b665d8b32210e9d854993f73ad131cbeea1fa2043d"
+    },
+    "robots/g1/meshes/right_palm_force_sensor_hull.stl": {
+      "bytes": 37584,
+      "sha256": "d6e39c9af5bc1da60712c9c6278e81ed47164b352920292dc8ab1862da06be60"
+    },
+    "robots/g1/meshes/right_ring_1.stl": {
+      "bytes": 772784,
+      "sha256": "e9df523639f0ca9b08646830856a4b343f32b063d9defeb3859c8df99787b060"
+    },
+    "robots/g1/meshes/right_ring_1_hull.stl": {
+      "bytes": 76884,
+      "sha256": "3965f4b83833d1622fb768202a205f987bde173c924348365ed0ff128a41753f"
+    },
+    "robots/g1/meshes/right_ring_2.stl": {
+      "bytes": 372384,
+      "sha256": "d0af567e12a1333779e13d496e1d801c77edc3031ca191efc10ce2346d917307"
+    },
+    "robots/g1/meshes/right_ring_2_hull.stl": {
+      "bytes": 87084,
+      "sha256": "b2c9b980470edee9645a5ab7a4de5e615f36a311fd281e704e01e24a5a1e1194"
+    },
+    "robots/g1/meshes/right_ring_force_sensor_1.stl": {
+      "bytes": 359084,
+      "sha256": "610ffa8bb4ffd6468953ed57d06b86d0936154acbe9aaa97a99231ad3290b5ea"
+    },
+    "robots/g1/meshes/right_ring_force_sensor_1_hull.stl": {
+      "bytes": 40984,
+      "sha256": "d63b1fc365022aca6d18cd8b099d05b40e25630d7b4574e5cc42dec439ea6696"
+    },
+    "robots/g1/meshes/right_ring_force_sensor_2.stl": {
+      "bytes": 371084,
+      "sha256": "f30ac65552c31c44bcc988d8b14f0934e0f8d097ecfc6a5c23fb302ece95c67b"
+    },
+    "robots/g1/meshes/right_ring_force_sensor_2_hull.stl": {
+      "bytes": 47084,
+      "sha256": "437eb794d96f5ca530367c23e803f4cf238275b6e636a46d243130c35891ca16"
+    },
+    "robots/g1/meshes/right_ring_force_sensor_3.stl": {
+      "bytes": 87284,
+      "sha256": "a5ddcd2b76cc439df08666c01b2c626264c827c25ca2d43c5fe88165b3d6b34c"
+    },
+    "robots/g1/meshes/right_ring_force_sensor_3_hull.stl": {
+      "bytes": 26684,
+      "sha256": "acb6b099b578524b3791e57c15d8a6308ed329d46276b514b9b50ff9bb0b92b1"
+    },
+    "robots/g1/meshes/right_shoulder_pitch_link.stl": {
+      "bytes": 44184,
+      "sha256": "329e4e6839d2bf6d1023a189632987717dd48feca6898c00a25a098679c56953"
+    },
+    "robots/g1/meshes/right_shoulder_pitch_link_hull.stl": {
+      "bytes": 27984,
+      "sha256": "ee564fc525041516bcafaa785a76e438e5e8f6d00cbb7c157c4fa174bd53a689"
+    },
+    "robots/g1/meshes/right_shoulder_roll_link.stl": {
+      "bytes": 642634,
+      "sha256": "a5b1d9cb08d4860ecdea063e37494380499f6bf40cc983b967e21bb7efd92894"
+    },
+    "robots/g1/meshes/right_shoulder_roll_link_hull.stl": {
+      "bytes": 93484,
+      "sha256": "c2035c30a842ee5b7d1d23fc34034c683df1ab40b4bc43f60c52df7ce8aaed77"
+    },
+    "robots/g1/meshes/right_shoulder_yaw_link.stl": {
+      "bytes": 334484,
+      "sha256": "fc93ada4bbaaf8b50030643395a648867a63a7b5e4262fc4d872b864d1fe14d8"
+    },
+    "robots/g1/meshes/right_shoulder_yaw_link_hull.stl": {
+      "bytes": 22384,
+      "sha256": "7a2a5b848d76cff22149620928c19c44489778d85be045912825eb391440c977"
+    },
+    "robots/g1/meshes/right_thumb_1.stl": {
+      "bytes": 32184,
+      "sha256": "9a6f4e551697dbfc6ec0593e39a611283490eb0b5fc7f8ff8d641e04d9702344"
+    },
+    "robots/g1/meshes/right_thumb_1_hull.stl": {
+      "bytes": 9284,
+      "sha256": "49e0f2025fdbfb3a53a433133239967810bf74db46babb77633934092b298df7"
+    },
+    "robots/g1/meshes/right_thumb_2.stl": {
+      "bytes": 579884,
+      "sha256": "72c2c5103d1320cc172d1e05bd3300e1911363d871ace694f579cde95df6f5f7"
+    },
+    "robots/g1/meshes/right_thumb_2_hull.stl": {
+      "bytes": 105784,
+      "sha256": "dc81008fe6ccd8c7f3060f18a7f9243dd9deeed5d7295907a4e24bec3ca8ab7a"
+    },
+    "robots/g1/meshes/right_thumb_3.stl": {
+      "bytes": 424684,
+      "sha256": "e8dc8d7fc82cbd2e774470633b04da244bc84d343f94f09ca346be7b33aebc95"
+    },
+    "robots/g1/meshes/right_thumb_3_hull.stl": {
+      "bytes": 59184,
+      "sha256": "2e41695ba3edb40ffcd1b0a96c2ebdf13a9e89ff6b10841fadfe9ad090497ec2"
+    },
+    "robots/g1/meshes/right_thumb_4.stl": {
+      "bytes": 547434,
+      "sha256": "e783bcf020284beee7fcf77d6e3b26b8b1c1fa147a3c60e5b12aba19a6a7c6c5"
+    },
+    "robots/g1/meshes/right_thumb_4_hull.stl": {
+      "bytes": 112384,
+      "sha256": "ab3535714b60ba5a270db91b87d4d9f3c24f6e863c7daf7553943a10c3af1781"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_1.stl": {
+      "bytes": 359884,
+      "sha256": "ade58c3397b7c26081cf45282f22f2f8a6aa598f6416ce2ec28475d13626ed23"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_1_hull.stl": {
+      "bytes": 61084,
+      "sha256": "785a8f0258ebbc711337bfdbf4e341e7cdd4be9af05a4e1868926adf51d85cb0"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_2.stl": {
+      "bytes": 126684,
+      "sha256": "7373806f921e20b230b4682e14094e87c61a8983f11114940f6ffd75ac29cb00"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_2_hull.stl": {
+      "bytes": 7684,
+      "sha256": "243848237e82f59816457d831b2cf2da60975a5206d3123e4c3cdb53524cab15"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_3.stl": {
+      "bytes": 294384,
+      "sha256": "546e3207c3b44b8721c4759fdcab51b3d51f10d30a6af1c25af396a91c59b31a"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_3_hull.stl": {
+      "bytes": 25984,
+      "sha256": "14864384bbfca92cb6aeadf837847a9e0ea839b132ee6e6ca2978db08389350c"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_4.stl": {
+      "bytes": 64584,
+      "sha256": "ff55dcbff545baab74e27a62f9066637f9b6b896b586c0a22b6765c9b138d19c"
+    },
+    "robots/g1/meshes/right_thumb_force_sensor_4_hull.stl": {
+      "bytes": 17584,
+      "sha256": "a8c1be00deb783ca4fd07e485b22b7cb935b42679c187e3aea51af4cc8e7932b"
+    },
+    "robots/g1/meshes/right_wrist_pitch_link.stl": {
+      "bytes": 32584,
+      "sha256": "5511138abeaa3dd077aa584a56b62417c0f5f4620cf23fea6c2799670b842439"
+    },
+    "robots/g1/meshes/right_wrist_pitch_link_hull.stl": {
+      "bytes": 23184,
+      "sha256": "1c9078e116bf19d318ffce44b5f0c61c276730d94fd167326a71cb30f079be01"
+    },
+    "robots/g1/meshes/right_wrist_roll_link.stl": {
+      "bytes": 89034,
+      "sha256": "f7a67afcde2ad5d462077e9fc37d00425275c2b7c3da2fc3599525176de69b75"
+    },
+    "robots/g1/meshes/right_wrist_roll_link_hull.stl": {
+      "bytes": 41984,
+      "sha256": "3088ff28f64af04988fb306e6fb7d6604504c8714c10ba56e71e899da656efa0"
+    },
+    "robots/g1/meshes/right_wrist_yaw_link.stl": {
+      "bytes": 85434,
+      "sha256": "57c4c641c25ff7e5e886b14d3df522e036b0f68609fa93bb0d40ed23d35784dd"
+    },
+    "robots/g1/meshes/right_wrist_yaw_link_hull.stl": {
+      "bytes": 36184,
+      "sha256": "0dd8afb9faaa91b474410d491d71182d13524b5774248db8c52061af8adb00f9"
+    },
+    "robots/g1/meshes/torso_link.stl": {
+      "bytes": 2570234,
+      "sha256": "1bb752db5c40739aa6fbaf076f37acd05b8876d6343511d3179515f7ef613855"
+    },
+    "robots/g1/meshes/torso_link_hull.stl": {
+      "bytes": 129484,
+      "sha256": "c210259337f3e058702c1a33beea87a4db475718b3d0d49a5f8b5ff13ab4cfe2"
+    },
+    "robots/g1/meshes/waist_roll_link.stl": {
+      "bytes": 32584,
+      "sha256": "75591aea03483867afe6e67499a910276669a5fa69b40f05adef5d4081cc9bcc"
+    },
+    "robots/g1/meshes/waist_roll_link_hull.stl": {
+      "bytes": 19084,
+      "sha256": "6004bdec49f8f27cd309da1a626fb41434dff0c7f0060025d5ac39f509aacfa4"
+    },
+    "robots/g1/meshes/waist_yaw_link.stl": {
+      "bytes": 154834,
+      "sha256": "dad03b177fc8499a3bd2b902ac065e522c7881b53886e2308a6fecfb0ef8d10c"
+    },
+    "robots/g1/meshes/waist_yaw_link_hull.stl": {
+      "bytes": 6984,
+      "sha256": "9c8e5e549340e728b6bf34734d2b0471274f26b1c7b63ebc5715adff2a565aaf"
+    },
+    "robots/g1/robot.json": {
+      "bytes": 34107,
+      "sha256": "824c623dd4d12d329fcc8944b049ef779010716c95f81e15f758c71dc6841276"
+    },
+    "robots/g1/robot.urdf": {
+      "bytes": 101411,
+      "sha256": "39dd94caac58a727fb623a3b6ddbeebaa3cc37306618ea24ce5a25a3eea1c710"
+    },
+    "robots/h2_detailed/LICENSE": {
+      "bytes": 1558,
+      "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    "robots/h2_detailed/meshes/head_pitch_link.stl": {
+      "bytes": 168084,
+      "sha256": "ccf78feb36c2a2acfac6b780c65f972c19021c39453238dbc1cee8f877e5569f"
+    },
+    "robots/h2_detailed/meshes/head_pitch_link_hull.stl": {
+      "bytes": 27284,
+      "sha256": "742f23085045142c5e1d35eddaa1e2a88093c6dc16c9dc2ec1569c9679e9c881"
+    },
+    "robots/h2_detailed/meshes/head_yaw_link.stl": {
+      "bytes": 3882234,
+      "sha256": "429960c943bd9c6ad70415061481b8f09323eefb52651ccc99c15cdf5535625a"
+    },
+    "robots/h2_detailed/meshes/head_yaw_link_hull.stl": {
+      "bytes": 335884,
+      "sha256": "3b483d418724a76c7a978cf717ff1e01dbc9d3d4c03f54a126bb993a5e198b11"
+    },
+    "robots/h2_detailed/meshes/left_ankle_pitch_link.stl": {
+      "bytes": 325284,
+      "sha256": "26e0645f62904c8f501726d848da12a43ba117f2b504abb3e6fced4e40ef1843"
+    },
+    "robots/h2_detailed/meshes/left_ankle_pitch_link_hull.stl": {
+      "bytes": 17884,
+      "sha256": "1b260f11bfb25188bae90d5dce444b84f33296b8b85b69f7aa5aac3b14c9532a"
+    },
+    "robots/h2_detailed/meshes/left_ankle_roll_link.stl": {
+      "bytes": 12384,
+      "sha256": "2ba170f105e40abfe8f1693aec1dbe061e8bc6154a85bc68af9feb20572fb441"
+    },
+    "robots/h2_detailed/meshes/left_ankle_roll_link_hull.stl": {
+      "bytes": 10484,
+      "sha256": "2055a8e572c8db6ca5638bca03314e6daa1f1f398596cc12070ac5665398b34b"
+    },
+    "robots/h2_detailed/meshes/left_elbow_link.stl": {
+      "bytes": 189834,
+      "sha256": "daadaad0083f855f555b968195398eb1f987e964c6c3f6ac93e0556cbee264b4"
+    },
+    "robots/h2_detailed/meshes/left_elbow_link_hull.stl": {
+      "bytes": 27884,
+      "sha256": "ae3697ac1b04fae567cce4dcbfb82f697ee14adda44073d93a94d8c91e53a6c6"
+    },
+    "robots/h2_detailed/meshes/left_hand_C_MC.stl": {
+      "bytes": 689384,
+      "sha256": "0c9b80484f6c28bf9926c4aea2fdf1ca5136a6327af2189d266879c808e19d6b"
+    },
+    "robots/h2_detailed/meshes/left_hand_C_MC_hull.stl": {
+      "bytes": 99784,
+      "sha256": "f51e806c512e812b487d3fa81cf359791f5d2a9e40a66bc2ccf77299cfc7300d"
+    },
+    "robots/h2_detailed/meshes/left_hip_pitch_link.stl": {
+      "bytes": 93634,
+      "sha256": "ea7247cc4695711fb787c35e8c5b05b4e8d6c624ed3c032b1c4173b9673bcbf0"
+    },
+    "robots/h2_detailed/meshes/left_hip_pitch_link_hull.stl": {
+      "bytes": 5484,
+      "sha256": "a7af1c6f8139877e7fcc90e501a8d935acd1e8020002fb21d4c36e0790e3a267"
+    },
+    "robots/h2_detailed/meshes/left_hip_roll_link.stl": {
+      "bytes": 95084,
+      "sha256": "2c54278ff048b94d13499212b264734f09cf090fd33b2d20905bd554befd287c"
+    },
+    "robots/h2_detailed/meshes/left_hip_roll_link_hull.stl": {
+      "bytes": 39484,
+      "sha256": "6f9ef531875e65022316d29eee852d4e8c648a5d15a9ed55e1fa4056bd0497d0"
+    },
+    "robots/h2_detailed/meshes/left_hip_yaw_link.stl": {
+      "bytes": 112734,
+      "sha256": "680b7a9d6dd58604b2ad438dcc549da7fe00e1628312d28cb92586e4a0ce279e"
+    },
+    "robots/h2_detailed/meshes/left_hip_yaw_link_hull.stl": {
+      "bytes": 27384,
+      "sha256": "4893d956f901295c030179652f66fc8e17d1b78ce20248f1139cc29b74d9fba7"
+    },
+    "robots/h2_detailed/meshes/left_index_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/left_index_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/left_index_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "2c59fd6d933cd32ad3b10bc580aa67f8b6624b6b457dd3df9068cac235e4c76b"
+    },
+    "robots/h2_detailed/meshes/left_index_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "6b45340ebbaecff6008e53be474bf7df452281b4db07a202166aecd037f5c44f"
+    },
+    "robots/h2_detailed/meshes/left_index_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b4c9a20866afa046c0f70ab8b9c5938e96f0e00cd1990341bb92caea42ed2476"
+    },
+    "robots/h2_detailed/meshes/left_index_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "399c0fac0fb74e2f57530e85b6c9e4f01ea12bfb11a773a39c9d13f5879c4953"
+    },
+    "robots/h2_detailed/meshes/left_index_PP.stl": {
+      "bytes": 559934,
+      "sha256": "9dccd797b04f85720b1b8433b62eb52049bd4dffe5ecd5c6a1493b401cb6986f"
+    },
+    "robots/h2_detailed/meshes/left_index_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "5bc63e9d147bf49227ef356be936949147f5486ff588375b9bde2fcb6cb61c80"
+    },
+    "robots/h2_detailed/meshes/left_index_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/left_index_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/left_knee_link.stl": {
+      "bytes": 97534,
+      "sha256": "83c0937085ee12bf3ec613503a2a42bef3b1999136f2c0e1d2e949c7c44868b2"
+    },
+    "robots/h2_detailed/meshes/left_knee_link_hull.stl": {
+      "bytes": 11484,
+      "sha256": "d91dfdb60af325d3d3e14d4b43d683f20a3fe81f1a24a5374b99d75ba386fa1d"
+    },
+    "robots/h2_detailed/meshes/left_middle_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/left_middle_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/left_middle_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "2c59fd6d933cd32ad3b10bc580aa67f8b6624b6b457dd3df9068cac235e4c76b"
+    },
+    "robots/h2_detailed/meshes/left_middle_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "6b45340ebbaecff6008e53be474bf7df452281b4db07a202166aecd037f5c44f"
+    },
+    "robots/h2_detailed/meshes/left_middle_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b4c9a20866afa046c0f70ab8b9c5938e96f0e00cd1990341bb92caea42ed2476"
+    },
+    "robots/h2_detailed/meshes/left_middle_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "399c0fac0fb74e2f57530e85b6c9e4f01ea12bfb11a773a39c9d13f5879c4953"
+    },
+    "robots/h2_detailed/meshes/left_middle_PP.stl": {
+      "bytes": 559934,
+      "sha256": "9dccd797b04f85720b1b8433b62eb52049bd4dffe5ecd5c6a1493b401cb6986f"
+    },
+    "robots/h2_detailed/meshes/left_middle_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "5bc63e9d147bf49227ef356be936949147f5486ff588375b9bde2fcb6cb61c80"
+    },
+    "robots/h2_detailed/meshes/left_middle_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/left_middle_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/left_pinky_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/left_pinky_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/left_pinky_MC.stl": {
+      "bytes": 193684,
+      "sha256": "3ea6cd4fe280487aa931780f236e51cfeb94c433021456c6d023995753f47460"
+    },
+    "robots/h2_detailed/meshes/left_pinky_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "2c59fd6d933cd32ad3b10bc580aa67f8b6624b6b457dd3df9068cac235e4c76b"
+    },
+    "robots/h2_detailed/meshes/left_pinky_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "6b45340ebbaecff6008e53be474bf7df452281b4db07a202166aecd037f5c44f"
+    },
+    "robots/h2_detailed/meshes/left_pinky_MC_hull.stl": {
+      "bytes": 97784,
+      "sha256": "2a175a675f3df2def8659025fa41e20333ac68309b4526eca213878520e1aa6b"
+    },
+    "robots/h2_detailed/meshes/left_pinky_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b4c9a20866afa046c0f70ab8b9c5938e96f0e00cd1990341bb92caea42ed2476"
+    },
+    "robots/h2_detailed/meshes/left_pinky_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "399c0fac0fb74e2f57530e85b6c9e4f01ea12bfb11a773a39c9d13f5879c4953"
+    },
+    "robots/h2_detailed/meshes/left_pinky_PP.stl": {
+      "bytes": 559934,
+      "sha256": "9dccd797b04f85720b1b8433b62eb52049bd4dffe5ecd5c6a1493b401cb6986f"
+    },
+    "robots/h2_detailed/meshes/left_pinky_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "5bc63e9d147bf49227ef356be936949147f5486ff588375b9bde2fcb6cb61c80"
+    },
+    "robots/h2_detailed/meshes/left_pinky_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/left_pinky_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/left_ring_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/left_ring_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/left_ring_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "2c59fd6d933cd32ad3b10bc580aa67f8b6624b6b457dd3df9068cac235e4c76b"
+    },
+    "robots/h2_detailed/meshes/left_ring_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "6b45340ebbaecff6008e53be474bf7df452281b4db07a202166aecd037f5c44f"
+    },
+    "robots/h2_detailed/meshes/left_ring_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b4c9a20866afa046c0f70ab8b9c5938e96f0e00cd1990341bb92caea42ed2476"
+    },
+    "robots/h2_detailed/meshes/left_ring_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "399c0fac0fb74e2f57530e85b6c9e4f01ea12bfb11a773a39c9d13f5879c4953"
+    },
+    "robots/h2_detailed/meshes/left_ring_PP.stl": {
+      "bytes": 559934,
+      "sha256": "9dccd797b04f85720b1b8433b62eb52049bd4dffe5ecd5c6a1493b401cb6986f"
+    },
+    "robots/h2_detailed/meshes/left_ring_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "5bc63e9d147bf49227ef356be936949147f5486ff588375b9bde2fcb6cb61c80"
+    },
+    "robots/h2_detailed/meshes/left_ring_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/left_ring_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/left_shoulder_pitch_link.stl": {
+      "bytes": 95084,
+      "sha256": "1686f5623aabc0eddfdbb5a15c0e775b119e8fbe1c9c0742a423c50ded0f8778"
+    },
+    "robots/h2_detailed/meshes/left_shoulder_pitch_link_hull.stl": {
+      "bytes": 48384,
+      "sha256": "9a8c465aa44552071e99af746a0ea8ac172273949712a47434db87dfdb601264"
+    },
+    "robots/h2_detailed/meshes/left_shoulder_roll_link.stl": {
+      "bytes": 637284,
+      "sha256": "efdae4f04710db0519635aedcd6987c63b79af70e77520cc2a5f275c68383855"
+    },
+    "robots/h2_detailed/meshes/left_shoulder_roll_link_hull.stl": {
+      "bytes": 84584,
+      "sha256": "63ec2f22ae3e35e253a03b6fcee377bc0327ae9027ce33042c1491e6a937ca70"
+    },
+    "robots/h2_detailed/meshes/left_shoulder_yaw_link.stl": {
+      "bytes": 365884,
+      "sha256": "5370ad8166082d8debeb13219ab80ce1d5254b109b084ed8fa61a1b23d82cc4d"
+    },
+    "robots/h2_detailed/meshes/left_shoulder_yaw_link_hull.stl": {
+      "bytes": 20284,
+      "sha256": "141339130a65ce400ae7e08a1ee42017e4bc073b9822ecf08ffd8e855cb53556"
+    },
+    "robots/h2_detailed/meshes/left_thumb_CMC_VL.stl": {
+      "bytes": 317984,
+      "sha256": "66a6611105d01a55eb2ca5783b03fad9a038d93c0d61bb77de802023e0094e86"
+    },
+    "robots/h2_detailed/meshes/left_thumb_CMC_VL_hull.stl": {
+      "bytes": 86984,
+      "sha256": "c136a44b3300d7622d765cc68f0de9d9b4bcef88483c69342e4696763ac1dee8"
+    },
+    "robots/h2_detailed/meshes/left_thumb_DP.stl": {
+      "bytes": 336184,
+      "sha256": "69a6e7b7580e356aa53ca04ea99ac3381eddfff52f211872e7eea1db42820c53"
+    },
+    "robots/h2_detailed/meshes/left_thumb_DP_hull.stl": {
+      "bytes": 83184,
+      "sha256": "c406ae8e6539a3a850ebb84360e62afe608f0a5b88e3db2feca8e790e4740914"
+    },
+    "robots/h2_detailed/meshes/left_thumb_MC.stl": {
+      "bytes": 580084,
+      "sha256": "46326f4248cad96ee8112904b5f877ba2615dc355d881014af46db1c8544e10d"
+    },
+    "robots/h2_detailed/meshes/left_thumb_MCP_VL.stl": {
+      "bytes": 300784,
+      "sha256": "d5dadd694239a71c14cf651315bb07c18d44d47dee85a050590d8f79299b6577"
+    },
+    "robots/h2_detailed/meshes/left_thumb_MCP_VL_hull.stl": {
+      "bytes": 65484,
+      "sha256": "207b62b136660c16173222d628cc9511962797194bc8706d4a1fa0c03615bd0b"
+    },
+    "robots/h2_detailed/meshes/left_thumb_MC_hull.stl": {
+      "bytes": 171184,
+      "sha256": "8c357667abe7400d144712a0048a148401bda97b9ff2789bd97530007afb03d2"
+    },
+    "robots/h2_detailed/meshes/left_thumb_PP.stl": {
+      "bytes": 771784,
+      "sha256": "d58982dace01457ed2aee2567e67274764c94288b6b4d9d642913eb49cf79b4f"
+    },
+    "robots/h2_detailed/meshes/left_thumb_PP_hull.stl": {
+      "bytes": 84684,
+      "sha256": "f8efeea6b9a896ad8dd8dd88556c46597ef88df68fe27d2e32ad7b29a643a916"
+    },
+    "robots/h2_detailed/meshes/left_thumb_elastomer.stl": {
+      "bytes": 211384,
+      "sha256": "8d6604eb765a21a59f596c0b751969340046316e583d2c9764262ce2c1fc1aac"
+    },
+    "robots/h2_detailed/meshes/left_thumb_elastomer_hull.stl": {
+      "bytes": 210884,
+      "sha256": "ff47560752beba1f45f1f68e628d7bd97fcea5206500b91212a0cbad20ccc658"
+    },
+    "robots/h2_detailed/meshes/left_wrist_pitch_link.stl": {
+      "bytes": 35034,
+      "sha256": "e14be02d2cce67c5b366356e1e41314b2590aca993e01590f66c863363978fc8"
+    },
+    "robots/h2_detailed/meshes/left_wrist_pitch_link_hull.stl": {
+      "bytes": 15084,
+      "sha256": "3e7833dfc4ec20c6d8a66e2dc9e69d19e481ee7ba10908c0faa2ac25e5399402"
+    },
+    "robots/h2_detailed/meshes/left_wrist_roll_link.stl": {
+      "bytes": 398084,
+      "sha256": "314a86745493cded9a5625d8209249ea43bdb2e6de5f0b00b4ba54681ff4c5b8"
+    },
+    "robots/h2_detailed/meshes/left_wrist_roll_link_hull.stl": {
+      "bytes": 36884,
+      "sha256": "add17fea41a0a3262838c3d30eba65ba099ee93b34516d15d21e459966468103"
+    },
+    "robots/h2_detailed/meshes/left_wrist_yaw_link.stl": {
+      "bytes": 95084,
+      "sha256": "4d522c9543a4c6d574d1ffb973b1d3c42da708015d979e7a4d7cd7d9b900a617"
+    },
+    "robots/h2_detailed/meshes/left_wrist_yaw_link_hull.stl": {
+      "bytes": 83784,
+      "sha256": "eaaa6a4dccf5b8fb4dc702d5c4a3108512789ae57faca2524abf79ea9ea0e732"
+    },
+    "robots/h2_detailed/meshes/pelvis.stl": {
+      "bytes": 103034,
+      "sha256": "edcd76af4f0801c6a14c3c1ba7578b38b60db6670c4d5359672cb3c8f09c183c"
+    },
+    "robots/h2_detailed/meshes/pelvis_hull.stl": {
+      "bytes": 23484,
+      "sha256": "7ee60802512ea0ed52a686685b38d8a83fa8d36a88d2ed042ca8c973c2aa02da"
+    },
+    "robots/h2_detailed/meshes/right_ankle_pitch_link.stl": {
+      "bytes": 322234,
+      "sha256": "b83d2945e93f3a23981e930ea4a40f4486174ddecb7a5069d3583c4dc1b84509"
+    },
+    "robots/h2_detailed/meshes/right_ankle_pitch_link_hull.stl": {
+      "bytes": 16184,
+      "sha256": "258e492df430db45a5775d0b54c7467182b2f3d7ef37f091bfbb8906b6341fda"
+    },
+    "robots/h2_detailed/meshes/right_ankle_roll_link.stl": {
+      "bytes": 12384,
+      "sha256": "51e2c4dd7c8e410afd98f9c31d7b4a60f9df1e3bba40676bce6aa0b863159edd"
+    },
+    "robots/h2_detailed/meshes/right_ankle_roll_link_hull.stl": {
+      "bytes": 10384,
+      "sha256": "aff5eb5cf28baa9bc17d842b2f22cd33a639469ed5d40cb88f58ca5f8e061bfe"
+    },
+    "robots/h2_detailed/meshes/right_elbow_link.stl": {
+      "bytes": 189934,
+      "sha256": "6ee48a82ac48465337f22b5fdf76da14f984dccd331cf719d24f5b4f55db5f6d"
+    },
+    "robots/h2_detailed/meshes/right_elbow_link_hull.stl": {
+      "bytes": 27384,
+      "sha256": "7f6d2f682b16fa59746990aa1c8cb9d6363ca3f0c1789bb7cafabf321f3c76cd"
+    },
+    "robots/h2_detailed/meshes/right_hand_C_MC.stl": {
+      "bytes": 692184,
+      "sha256": "556236d088c3c87681181efc40e69a5fb5dec041c520c42cca4c6b432a6760c5"
+    },
+    "robots/h2_detailed/meshes/right_hand_C_MC_hull.stl": {
+      "bytes": 100584,
+      "sha256": "30954904178ab950b750ab0c794b538b1a3bdf5f28bee3f19d594fda2e1667ec"
+    },
+    "robots/h2_detailed/meshes/right_hip_pitch_link.stl": {
+      "bytes": 93184,
+      "sha256": "c59f0104a81363192a703dc12b79c5c809febcaae63e0da94e9bd2fe93add4e4"
+    },
+    "robots/h2_detailed/meshes/right_hip_pitch_link_hull.stl": {
+      "bytes": 5384,
+      "sha256": "38a321b8011b5b4e2ab992e664b307e245533c9ee1bbd51120d4def5195c5bfb"
+    },
+    "robots/h2_detailed/meshes/right_hip_roll_link.stl": {
+      "bytes": 95084,
+      "sha256": "fed8af415a4fda10b3505263107458b75be6ff3a977d9512b76d51601aeb1f67"
+    },
+    "robots/h2_detailed/meshes/right_hip_roll_link_hull.stl": {
+      "bytes": 39884,
+      "sha256": "f25c1b3dc5df34c9199e0c1c18ec785f725a0e949a4ebc317b2de38085121e86"
+    },
+    "robots/h2_detailed/meshes/right_hip_yaw_link.stl": {
+      "bytes": 114484,
+      "sha256": "259efd8147eca9a2f97daa24c5c57ce4d37effba73b8209be92fa6e71b91743b"
+    },
+    "robots/h2_detailed/meshes/right_hip_yaw_link_hull.stl": {
+      "bytes": 28184,
+      "sha256": "6b09e6639ffa4db0a166e7afb3720291d41142decf5ef8c4eaa4fecabb464bfa"
+    },
+    "robots/h2_detailed/meshes/right_index_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/right_index_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/right_index_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "417cc5f9515f32796eb3385f4695a7f7eced671ae7a82232d35de83c3b93c6f7"
+    },
+    "robots/h2_detailed/meshes/right_index_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "737298ab6486cdc1eec6d55f64022d01bec437cb9916f41992f9b3f434774417"
+    },
+    "robots/h2_detailed/meshes/right_index_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b3200ebb3fd7ecede2315778f13bea3aab5c60bb2a6c2a299a8edef14195e5e0"
+    },
+    "robots/h2_detailed/meshes/right_index_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "a53ca4b2f5c59e3ee6851b293a258b3d45ae2a54fd1250430d34aecdd7c23b57"
+    },
+    "robots/h2_detailed/meshes/right_index_PP.stl": {
+      "bytes": 560734,
+      "sha256": "47e73b6298c0a490a8252bc65592ea8696193933131033ceea5bff23536d7e5a"
+    },
+    "robots/h2_detailed/meshes/right_index_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "f6e6142d599f6b2a38f8cc3831e65164539f1612543e693e481cf27b827d6d49"
+    },
+    "robots/h2_detailed/meshes/right_index_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/right_index_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/right_knee_link.stl": {
+      "bytes": 97634,
+      "sha256": "f4c742cf138b1429be0e5d4fe3e8a6800fbd9cff671cc16188da7994694eb086"
+    },
+    "robots/h2_detailed/meshes/right_knee_link_hull.stl": {
+      "bytes": 11484,
+      "sha256": "cf916da925000810ab59ee1cb06e76fcaa918f65560e483d5258a92f0bd6ce57"
+    },
+    "robots/h2_detailed/meshes/right_middle_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/right_middle_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/right_middle_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "417cc5f9515f32796eb3385f4695a7f7eced671ae7a82232d35de83c3b93c6f7"
+    },
+    "robots/h2_detailed/meshes/right_middle_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "737298ab6486cdc1eec6d55f64022d01bec437cb9916f41992f9b3f434774417"
+    },
+    "robots/h2_detailed/meshes/right_middle_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b3200ebb3fd7ecede2315778f13bea3aab5c60bb2a6c2a299a8edef14195e5e0"
+    },
+    "robots/h2_detailed/meshes/right_middle_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "a53ca4b2f5c59e3ee6851b293a258b3d45ae2a54fd1250430d34aecdd7c23b57"
+    },
+    "robots/h2_detailed/meshes/right_middle_PP.stl": {
+      "bytes": 560734,
+      "sha256": "47e73b6298c0a490a8252bc65592ea8696193933131033ceea5bff23536d7e5a"
+    },
+    "robots/h2_detailed/meshes/right_middle_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "f6e6142d599f6b2a38f8cc3831e65164539f1612543e693e481cf27b827d6d49"
+    },
+    "robots/h2_detailed/meshes/right_middle_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/right_middle_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/right_pinky_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/right_pinky_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/right_pinky_MC.stl": {
+      "bytes": 218284,
+      "sha256": "ef0804125b0e0892d81c361f17541fb00499fb8bf90d81b647289bb5b3c3e895"
+    },
+    "robots/h2_detailed/meshes/right_pinky_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "417cc5f9515f32796eb3385f4695a7f7eced671ae7a82232d35de83c3b93c6f7"
+    },
+    "robots/h2_detailed/meshes/right_pinky_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "737298ab6486cdc1eec6d55f64022d01bec437cb9916f41992f9b3f434774417"
+    },
+    "robots/h2_detailed/meshes/right_pinky_MC_hull.stl": {
+      "bytes": 100684,
+      "sha256": "93a62839f42574543abfe3daea9a13685246484fda9f5066f197cb05bc7c2d0d"
+    },
+    "robots/h2_detailed/meshes/right_pinky_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b3200ebb3fd7ecede2315778f13bea3aab5c60bb2a6c2a299a8edef14195e5e0"
+    },
+    "robots/h2_detailed/meshes/right_pinky_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "a53ca4b2f5c59e3ee6851b293a258b3d45ae2a54fd1250430d34aecdd7c23b57"
+    },
+    "robots/h2_detailed/meshes/right_pinky_PP.stl": {
+      "bytes": 560734,
+      "sha256": "47e73b6298c0a490a8252bc65592ea8696193933131033ceea5bff23536d7e5a"
+    },
+    "robots/h2_detailed/meshes/right_pinky_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "f6e6142d599f6b2a38f8cc3831e65164539f1612543e693e481cf27b827d6d49"
+    },
+    "robots/h2_detailed/meshes/right_pinky_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/right_pinky_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/right_ring_DP.stl": {
+      "bytes": 398784,
+      "sha256": "1b41df77bd96d55683ca56a8fa38e781d002be6ea4a8f5cc81e7242d47e77ed7"
+    },
+    "robots/h2_detailed/meshes/right_ring_DP_hull.stl": {
+      "bytes": 110484,
+      "sha256": "e75c9833ebf0f7701b4076ea3505be6156b628e37b194ba39f2c163c2cc3475d"
+    },
+    "robots/h2_detailed/meshes/right_ring_MCP_VL.stl": {
+      "bytes": 322584,
+      "sha256": "417cc5f9515f32796eb3385f4695a7f7eced671ae7a82232d35de83c3b93c6f7"
+    },
+    "robots/h2_detailed/meshes/right_ring_MCP_VL_hull.stl": {
+      "bytes": 74984,
+      "sha256": "737298ab6486cdc1eec6d55f64022d01bec437cb9916f41992f9b3f434774417"
+    },
+    "robots/h2_detailed/meshes/right_ring_MP.stl": {
+      "bytes": 369384,
+      "sha256": "b3200ebb3fd7ecede2315778f13bea3aab5c60bb2a6c2a299a8edef14195e5e0"
+    },
+    "robots/h2_detailed/meshes/right_ring_MP_hull.stl": {
+      "bytes": 37184,
+      "sha256": "a53ca4b2f5c59e3ee6851b293a258b3d45ae2a54fd1250430d34aecdd7c23b57"
+    },
+    "robots/h2_detailed/meshes/right_ring_PP.stl": {
+      "bytes": 560734,
+      "sha256": "47e73b6298c0a490a8252bc65592ea8696193933131033ceea5bff23536d7e5a"
+    },
+    "robots/h2_detailed/meshes/right_ring_PP_hull.stl": {
+      "bytes": 79284,
+      "sha256": "f6e6142d599f6b2a38f8cc3831e65164539f1612543e693e481cf27b827d6d49"
+    },
+    "robots/h2_detailed/meshes/right_ring_elastomer.stl": {
+      "bytes": 149884,
+      "sha256": "4d7e5c9cac28e6f5ab19462df1d4efe897a0c49273d068640a1bbb33d93d983e"
+    },
+    "robots/h2_detailed/meshes/right_ring_elastomer_hull.stl": {
+      "bytes": 129384,
+      "sha256": "2ff36df7f682f22fd5a3bb6f53c73aea32e92d956984dff5a124d87e6d6c4de9"
+    },
+    "robots/h2_detailed/meshes/right_shoulder_pitch_link.stl": {
+      "bytes": 95084,
+      "sha256": "69d4d543b167523fb8195b684c70bebba2410331287e41651a24d55bd989e41d"
+    },
+    "robots/h2_detailed/meshes/right_shoulder_pitch_link_hull.stl": {
+      "bytes": 49184,
+      "sha256": "9b91f081df0cc356067fecc98551e2bded76e0c5d3046e78812e07b451fdfa56"
+    },
+    "robots/h2_detailed/meshes/right_shoulder_roll_link.stl": {
+      "bytes": 637234,
+      "sha256": "9c7ef407c2bdb5f3f91dbb00576f95fdc8f7bab8072452358c9458f13a16ad27"
+    },
+    "robots/h2_detailed/meshes/right_shoulder_roll_link_hull.stl": {
+      "bytes": 82084,
+      "sha256": "3ae048e770120bb45c6f1e346fa818817a02af68b22175aba9c07602dbabd12d"
+    },
+    "robots/h2_detailed/meshes/right_shoulder_yaw_link.stl": {
+      "bytes": 365984,
+      "sha256": "af3a64155eae115d38c785636877de114e37da723bcb2de1570d27fed1039080"
+    },
+    "robots/h2_detailed/meshes/right_shoulder_yaw_link_hull.stl": {
+      "bytes": 21784,
+      "sha256": "ad6285721f7fad56dc9113fa6f2bb8612c429ff3b1c4d152bcd137b43559266a"
+    },
+    "robots/h2_detailed/meshes/right_thumb_CMC_VL.stl": {
+      "bytes": 317984,
+      "sha256": "a458c92cfe2c8f0ff2690ec509cf91bcbf56db2e54d778caf4d6c525f84a318f"
+    },
+    "robots/h2_detailed/meshes/right_thumb_CMC_VL_hull.stl": {
+      "bytes": 86984,
+      "sha256": "5d603424a8171cb9ea0c4697a86faa8f5e6409c9d91876f99cc95f43eb165ca2"
+    },
+    "robots/h2_detailed/meshes/right_thumb_DP.stl": {
+      "bytes": 336184,
+      "sha256": "69a6e7b7580e356aa53ca04ea99ac3381eddfff52f211872e7eea1db42820c53"
+    },
+    "robots/h2_detailed/meshes/right_thumb_DP_hull.stl": {
+      "bytes": 83184,
+      "sha256": "c406ae8e6539a3a850ebb84360e62afe608f0a5b88e3db2feca8e790e4740914"
+    },
+    "robots/h2_detailed/meshes/right_thumb_MC.stl": {
+      "bytes": 625334,
+      "sha256": "c00520440e130cd599a0201ec344777abbba55ba4edf58ebcf08036af049fcfe"
+    },
+    "robots/h2_detailed/meshes/right_thumb_MCP_VL.stl": {
+      "bytes": 300784,
+      "sha256": "d809fbe31d4039cc9b344b5a1909147def715e86b03aa234cd426dd0a7972c56"
+    },
+    "robots/h2_detailed/meshes/right_thumb_MCP_VL_hull.stl": {
+      "bytes": 65484,
+      "sha256": "01fb5d77a338bdf7a81ef96b33f0b54bf480491599ffad58906b32f9d31f1c9c"
+    },
+    "robots/h2_detailed/meshes/right_thumb_MC_hull.stl": {
+      "bytes": 178384,
+      "sha256": "3db6b5a93a47efbf958ac740af62da7660cea8cdcfc30088bb93dd7a0eef9483"
+    },
+    "robots/h2_detailed/meshes/right_thumb_PP.stl": {
+      "bytes": 719784,
+      "sha256": "16617095f25a51e9fcb9e0dd1e7439248cb1d3f25b4070cd95f6032f7b986c1d"
+    },
+    "robots/h2_detailed/meshes/right_thumb_PP_hull.stl": {
+      "bytes": 85784,
+      "sha256": "7d6294f559299e511132ef01df66b6d872b09b4b034afae702b2ba24528b4204"
+    },
+    "robots/h2_detailed/meshes/right_thumb_elastomer.stl": {
+      "bytes": 211384,
+      "sha256": "8d6604eb765a21a59f596c0b751969340046316e583d2c9764262ce2c1fc1aac"
+    },
+    "robots/h2_detailed/meshes/right_thumb_elastomer_hull.stl": {
+      "bytes": 210884,
+      "sha256": "ff47560752beba1f45f1f68e628d7bd97fcea5206500b91212a0cbad20ccc658"
+    },
+    "robots/h2_detailed/meshes/right_wrist_pitch_link.stl": {
+      "bytes": 35084,
+      "sha256": "5f3a426f9a345946011d35bf1778e0dc146d5a224d2ea0a336dabbdaa769a3a0"
+    },
+    "robots/h2_detailed/meshes/right_wrist_pitch_link_hull.stl": {
+      "bytes": 15084,
+      "sha256": "9871de243bb470617fc964e86643301401643c5325ebc582506f6b1550970092"
+    },
+    "robots/h2_detailed/meshes/right_wrist_roll_link.stl": {
+      "bytes": 398084,
+      "sha256": "84ed05ad5e2719976b2ba0a321c9e57c59f8dcf299e55fa8303c662af3eba4ac"
+    },
+    "robots/h2_detailed/meshes/right_wrist_roll_link_hull.stl": {
+      "bytes": 35784,
+      "sha256": "4aedb84c419327ff2cfb336df542cc041411c0f7224f1d64a745beb70c2d7082"
+    },
+    "robots/h2_detailed/meshes/right_wrist_yaw_link.stl": {
+      "bytes": 95084,
+      "sha256": "e3d1461a359cb03620d2be23517fb0cae734e24cea076d640d54b1c24c7ebb07"
+    },
+    "robots/h2_detailed/meshes/right_wrist_yaw_link_hull.stl": {
+      "bytes": 83384,
+      "sha256": "688b86006321c9467e52d3e1304bc5f32835c1a6d4990acd1ff4301bd20765bb"
+    },
+    "robots/h2_detailed/meshes/torso_link.stl": {
+      "bytes": 311334,
+      "sha256": "33f154727f5804b0e40eba9b61d056a9da3d5881a9696c031a5fe71da120a4a0"
+    },
+    "robots/h2_detailed/meshes/torso_link_hull.stl": {
+      "bytes": 36184,
+      "sha256": "b46f7455b36cb979704dfb06c89da154dd299e7a9a18f85c716a1c2dde4b8c5f"
+    },
+    "robots/h2_detailed/meshes/waist_roll_link.stl": {
+      "bytes": 13084,
+      "sha256": "cf2a8869a24e3639e873ee962d1b0053658060f154e486567c33f291beb8672b"
+    },
+    "robots/h2_detailed/meshes/waist_roll_link_hull.stl": {
+      "bytes": 11984,
+      "sha256": "38201a9036004028704f86e8af52dbecf661252988aebd39e37f0deaa1e2d643"
+    },
+    "robots/h2_detailed/meshes/waist_yaw_link.stl": {
+      "bytes": 20684,
+      "sha256": "be6f722bd34d149c14d045dc666337ac26c125c769f3f103d28f1a13086c2684"
+    },
+    "robots/h2_detailed/meshes/waist_yaw_link_hull.stl": {
+      "bytes": 9984,
+      "sha256": "3f8bfa685bb34fff91ede63aaf96f48112a5c45e22247eb8f30d84b5f5f413a1"
+    },
+    "robots/h2_detailed/robot.json": {
+      "bytes": 82021,
+      "sha256": "4ded11a5775147247e73b92c25c38af7bc0d54e36a7d4cc8c8f849f10be5afc2"
+    },
+    "robots/h2_detailed/robot.urdf": {
+      "bytes": 92983,
+      "sha256": "c0d87b65c86cc9e7575a9f110244059d80927c32fd692b00a3f0bcc013d288ee"
+    }
+  }
+}

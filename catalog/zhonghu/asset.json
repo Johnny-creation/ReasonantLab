@@ -1,0 +1,41 @@
+{
+  "id": "zhonghu",
+  "name_zh": "中胡",
+  "family": "拉弦",
+  "path": "instruments/zhonghu/zhonghu.usdz",
+  "bytes": 3228188,
+  "sha256": "819262780162b96232a70a30909bcf46a088301c98f2fd4db9a8e1876acffbd4",
+  "input": "tool",
+  "engine": "strings7",
+  "mechanism_zh": "八方琴筒 · 低音弦组与张膜",
+  "controls": [
+    "bow_speed_m_s",
+    "bow_bias_N",
+    "bow_bridge_m",
+    "finger_from_nut_m",
+    "finger_load_N",
+    "pluck_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 76,
+  "collision_prims": 72,
+  "rigid_body_prims": 3,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "较高分音偏差仍大，膜面各向异性和琴码质量需独立测量。留出 6 对的 48 带距离中位数 0.497 → 0.469。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "松香表层和基底热交换、载荷相关热分配、黏滑与弦扭转耦合",
+    "reference": "CTIS · 【中胡】空弦音 力度弱 第一遍.wav · 弱 · 200.35 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "e914856008ae1bba0873ed118a965d080e02704658560f32d56063a409639885",
+    "candidate_selected": true,
+    "js48_selected": 0.38300461154313864,
+    "js48_interactive": 0.4546453279005112
+  }
+}

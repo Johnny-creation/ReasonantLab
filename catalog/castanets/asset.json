@@ -1,0 +1,39 @@
+{
+  "id": "castanets",
+  "name_zh": "响板",
+  "family": "鼓与打击",
+  "path": "instruments/castanets/castanets.usdz",
+  "bytes": 3091882,
+  "sha256": "7ea70fe162ad8d8a221f7c2cbfb2634509a5eafb6f5c162a5e34e55728b453da",
+  "input": "tool",
+  "engine": "wood",
+  "mechanism_zh": "指力 · 一对木壳 · 收窄的气隙",
+  "controls": [
+    "travel_mm",
+    "along",
+    "across",
+    "hardness",
+    "grip"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 7,
+  "collision_prims": 450,
+  "rigid_body_prims": 1,
+  "texture_files": 4,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "实物开角与握持阻尼未量测",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "手指夹持回弹、木壳间气口变化",
+    "reference": "Philharmonia Orchestra · Sound samples · castanets__025_mezzo-forte_struck-singly.mp3 · mezzo-forte",
+    "reference_url": "https://raw.githubusercontent.com/skratchdot/philharmonia-samples/717b7de2bcae05e44aa8a3dde143c8d093b8f6c8/audio/percussion/castanets/castanets__025_mezzo-forte_struck-singly.mp3",
+    "reference_sha256": "e9952c8da7d22d0e84d2326fe2a2bae40e44be41e34e70ae5ddaece516b6a4a4",
+    "candidate_selected": false,
+    "js48_selected": 0.846295107699427,
+    "js48_interactive": 0.8520259723465565
+  }
+}

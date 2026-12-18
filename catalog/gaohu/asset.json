@@ -1,0 +1,41 @@
+{
+  "id": "gaohu",
+  "name_zh": "高胡",
+  "family": "拉弦",
+  "path": "instruments/gaohu/gaohu.usdz",
+  "bytes": 3240509,
+  "sha256": "d68a0bf7e6b9a1e59dec91ef57ac4eff1b71ce00b574956fbafa7b0508774162",
+  "input": "tool",
+  "engine": "strings7",
+  "mechanism_zh": "圆形琴筒 · 双弦与张膜",
+  "controls": [
+    "bow_speed_m_s",
+    "bow_bias_N",
+    "bow_bridge_m",
+    "finger_from_nut_m",
+    "finger_load_N",
+    "pluck_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 50,
+  "collision_prims": 46,
+  "rigid_body_prims": 3,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "参考琴六角筒，模型圆筒。实录相对标准定弦有偏移，不能等同于同琴测量。留出 10 对的 48 带距离中位数 0.332 → 0.398。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "松香表层和基底热交换、载荷相关热分配、黏滑与弦扭转耦合",
+    "reference": "CTIS · 【六角高胡】空弦音 自然衰减 力度中强 第一遍.wav · 中强 · 396.82 Hz",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "79b04547b0d6c05ff26496f56200cd1dcf3e04ad87d1f97adc4e091a5858cf64",
+    "candidate_selected": true,
+    "js48_selected": 0.35545591357504175,
+    "js48_interactive": 0.494468734343893
+  }
+}

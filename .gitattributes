@@ -1,0 +1,10 @@
+* text=auto
+*.npz binary
+*.usdc binary
+*.wav binary
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.urdf text eol=lf
+*.json text eol=lf
+*.py text eol=lf

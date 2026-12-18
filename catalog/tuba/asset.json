@@ -1,0 +1,40 @@
+{
+  "id": "tuba",
+  "name_zh": "大号",
+  "family": "铜管",
+  "path": "instruments/tuba/tuba.usdz",
+  "bytes": 22956623,
+  "sha256": "306c1603ae80df332ba8997417f27bae105cd8a49f0e114b89df47d58d252a32",
+  "input": "air",
+  "engine": "lowbrass",
+  "mechanism_zh": "大号 · 三组活塞 · 回弯扩张管",
+  "controls": [
+    "pressure_pa",
+    "lip_tension_ratio",
+    "rest_gap_mm",
+    "piston_1_mm",
+    "piston_2_mm",
+    "piston_3_mm"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 115,
+  "collision_prims": 109,
+  "rigid_body_prims": 3,
+  "texture_files": 4,
+  "driver": "Voice",
+  "group": "Air",
+  "input_shape": "N x channels, supply",
+  "limitation_zh": "压力扫查有新增拒判。原始声压非零，不能直接当作无声。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "有限阻容供气与负载流量反馈，双唇耦合、低频阻抗与管壁热黏损耗",
+    "reference": "IRCAM · TinySOL 6.0 · BTb-ord-F#2-ff-N-N.wav · ff · 92.46 Hz · 同音近邻，未实测等压",
+    "reference_url": "https://zenodo.org/records/3685367",
+    "reference_sha256": "92491770e76b193bfb9783bbfb62791b21ad04de7b40e96677949cb10aa1edba",
+    "candidate_selected": false,
+    "js48_selected": 0.48085299443825785,
+    "js48_interactive": 0.47631889590486737
+  }
+}

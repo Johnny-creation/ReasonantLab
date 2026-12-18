@@ -1,0 +1,42 @@
+{
+  "id": "snare",
+  "name_zh": "小军鼓",
+  "family": "鼓与打击",
+  "path": "instruments/snare/snare.usdz",
+  "bytes": 3562920,
+  "sha256": "81b69279c9eefbc7d1041459a94d5a06c06b830cc53ab3c986652143f66eea10",
+  "input": "tool",
+  "engine": "drums",
+  "mechanism_zh": "鼓棒 · 双膜 · 腔压 · 响弦",
+  "controls": [
+    "left_dx_m",
+    "left_dy_m",
+    "left_drop_m",
+    "right_dx_m",
+    "right_dy_m",
+    "right_drop_m",
+    "lever",
+    "mute"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 75,
+  "collision_prims": 67,
+  "rigid_body_prims": 1,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "主窗改善但附加录音中位距离上升超过 0.005",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "双槌三轴反馈与底膜响弦接触",
+    "reference": "Versilian Studios · VCSL · Snare2_HitSN_v3_rr1_Mid.wav · v3",
+    "reference_url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v3_rr1_Mid.wav",
+    "reference_sha256": "bfa4e34b1d613c97ca3f9f4bb71984295f085873b036c621ee122431ed5d5ff5",
+    "candidate_selected": false,
+    "js48_selected": 0.5799129383131783,
+    "js48_interactive": 0.5605084494153142
+  }
+}

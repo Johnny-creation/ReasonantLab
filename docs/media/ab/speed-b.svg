@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70" role="img">
+<title>Striker speed · B · 0.90 m/s</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 0H360V58Q360 70 348 70H12Q0 70 0 58Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+
+<g transform="translate(0 31)">
+<circle cx="37" r="17.5" fill="#f5ddbb"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5ddbb" font-size="16" text-anchor="middle" font-weight="600">B</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.00V-0.00M91.6 -17.73V19.64M94.2 -19.53V21.00M96.8 -16.30V15.28M99.4 -16.45V16.54M102.0 -12.54V15.89M104.6 -13.63V13.12M107.2 -13.28V11.11M109.8 -10.21V14.89M112.4 -12.37V11.88M115.0 -11.70V10.38M117.6 -11.22V11.83M120.2 -10.32V12.50M122.8 -10.68V9.16M125.4 -11.43V11.11M128.0 -9.89V9.81M130.6 -9.27V8.95M133.2 -9.91V8.78M135.8 -9.55V8.77M138.4 -8.48V7.80M141.0 -8.54V8.21M143.6 -8.27V8.01M146.2 -8.22V7.15M148.8 -7.10V7.54M151.4 -7.09V7.66M154.0 -7.31V5.68M156.6 -6.54V6.32M159.2 -5.51V6.94M161.8 -6.51V5.93M164.4 -6.23V4.85M167.0 -4.83V6.03M169.6 -4.86V5.97M172.2 -5.21V4.23M174.8 -5.18V4.88M177.4 -4.13V5.22M180.0 -4.31V4.26M182.6 -4.50V3.88M185.2 -3.63V4.40M187.8 -3.47V4.12M190.4 -4.05V2.98M193.0 -3.52V3.63M195.6 -3.07V3.46M198.2 -3.12V3.05M200.8 -3.17V2.61M203.4 -2.46V3.05M206.0 -2.29V2.59M208.6 -2.46V2.05M211.2 -2.43V2.15M213.8 -2.09V2.22M216.4 -2.04V2.16M219.0 -2.05V1.89M221.6 -2.08V1.94M224.2 -1.68V1.77M226.8 -1.85V1.90M229.4 -1.82V1.47M232.0 -1.79V1.67M234.6 -1.48V1.62M237.2 -1.83V1.83M239.8 -1.70V1.39M242.4 -1.63V1.60" stroke="#f5ddbb" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">0.90 m/s</text>
+</g></g>
+</svg>

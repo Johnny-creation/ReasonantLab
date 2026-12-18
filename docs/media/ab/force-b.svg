@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70" role="img">
+<title>Pluck force · B · 1.10 N</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 0H360V58Q360 70 348 70H12Q0 70 0 58Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+
+<g transform="translate(0 31)">
+<circle cx="37" r="17.5" fill="#f5ddbb"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5ddbb" font-size="16" text-anchor="middle" font-weight="600">B</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.03V0.02M91.6 -0.02V0.02M94.2 -19.46V21.00M96.8 -16.20V19.83M99.4 -10.46V15.72M102.0 -8.92V14.39M104.6 -8.64V13.12M107.2 -8.01V12.45M109.8 -7.71V11.83M112.4 -7.73V11.22M115.0 -7.67V10.65M117.6 -7.50V10.08M120.2 -7.45V9.45M122.8 -7.46V8.96M125.4 -7.46V8.37M128.0 -7.34V7.93M130.6 -7.23V7.38M133.2 -6.99V6.83M135.8 -6.77V6.39M138.4 -6.54V5.94M141.0 -6.23V5.53M143.6 -5.95V5.10M146.2 -5.70V4.63M148.8 -5.45V4.41M151.4 -5.16V4.15M154.0 -4.85V3.87M156.6 -4.63V3.50M159.2 -4.42V3.36M161.8 -4.16V3.24M164.4 -3.90V3.07M167.0 -3.78V2.89M169.6 -3.65V2.74M172.2 -3.50V2.63M174.8 -3.34V2.52M177.4 -3.18V2.41M180.0 -3.08V2.32M182.6 -2.98V2.24M185.2 -2.86V2.25M187.8 -2.73V2.24M190.4 -2.60V2.20M193.0 -2.48V2.15M195.6 -2.35V2.10M198.2 -2.22V2.04M200.8 -2.11V1.99M203.4 -2.01V1.93M206.0 -1.89V1.87M208.6 -1.77V1.81M211.2 -1.67V1.74M213.8 -1.57V1.66M216.4 -1.47V1.58M219.0 -1.37V1.50M221.6 -1.28V1.43M224.2 -1.21V1.37M226.8 -1.15V1.29M229.4 -1.08V1.22M232.0 -1.03V1.16M234.6 -1.00V1.11M237.2 -0.97V1.05M239.8 -0.94V1.01M242.4 -0.90V0.98" stroke="#f5ddbb" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">1.10 N</text>
+</g></g>
+</svg>

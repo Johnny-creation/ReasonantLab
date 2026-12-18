@@ -1,0 +1,37 @@
+{
+  "id": "bass_drum",
+  "name_zh": "低音大鼓",
+  "family": "鼓与打击",
+  "path": "instruments/bass_drum/bass_drum.usdz",
+  "bytes": 5804447,
+  "sha256": "50084b86f44087c1233bbb1d59d050dcfabd968938405d4e7788a8c3a7a74dbb",
+  "input": "tool",
+  "engine": "skinset",
+  "mechanism_zh": "踏板 · 摆槌 · 双膜鼓腔",
+  "controls": [
+    "beater_height_fraction",
+    "pedal_arc_m",
+    "back_press_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 97,
+  "collision_prims": 110,
+  "rigid_body_prims": 4,
+  "texture_files": 12,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "实录为鼓槌，踏板击打与该激励不同",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "踏板转动惯量与摆槌反力、双膜弹性重算",
+    "reference": "Philharmonia · bass-drum__025_mezzo-forte_bass-drum-mallet.mp3 · mf",
+    "reference_url": "https://github.com/skratchdot/philharmonia-samples/blob/717b7de2bcae05e44aa8a3dde143c8d093b8f6c8/audio/percussion/bass%20drum/bass-drum__025_mezzo-forte_bass-drum-mallet.mp3",
+    "reference_sha256": "7482af296c7cae90845252d2951d03d58c00a6231ae88dc6c81fab5af0c13d8b",
+    "candidate_selected": false,
+    "js48_selected": 0.5185370234556428,
+    "js48_interactive": 0.5371053054919451
+  }
+}

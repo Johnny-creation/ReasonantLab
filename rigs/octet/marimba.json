@@ -1,0 +1,100 @@
+{
+  "seat": "marimba",
+  "robot": "g1",
+  "robot_file": "../../robots/g1/robot.urdf",
+  "root": "pelvis",
+  "root_world": [
+    [
+      -0.24192197126161633,
+      0.9702957074113507,
+      0.0,
+      1.3701924069644786
+    ],
+    [
+      -0.9702957074113507,
+      -0.24192197126161633,
+      0.0,
+      2.4115257513802173
+    ],
+    [
+      0.0,
+      0.0,
+      0.9999999795509669,
+      1.125774212169413
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "instrument_world": [
+    [
+      -0.9702957256759518,
+      -0.2419218980063268,
+      0.0,
+      1.289513075311946
+    ],
+    [
+      0.2419218980063268,
+      -0.9702957256759518,
+      0.0,
+      1.8936610533710732
+    ],
+    [
+      0.0,
+      0.0,
+      0.9999999795509669,
+      0.3199999928474426
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "base": "fixed",
+  "fps": 48,
+  "frames": 9312,
+  "neutral_rad": {
+    "waist_pitch_joint": 0.235,
+    "waist_yaw_joint": -0.037,
+    "waist_roll_joint": -0.06,
+    "left_hip_pitch_joint": -0.085,
+    "left_knee_joint": 0.17,
+    "left_ankle_pitch_joint": -0.085,
+    "left_hip_yaw_joint": 0,
+    "left_index_1_joint": 1.435,
+    "left_middle_1_joint": 1.431,
+    "left_ring_1_joint": 1.435,
+    "left_little_1_joint": 1.432,
+    "left_thumb_1_joint": 0.135,
+    "left_thumb_2_joint": 0.27,
+    "right_hip_pitch_joint": -0.085,
+    "right_knee_joint": 0.17,
+    "right_ankle_pitch_joint": -0.085,
+    "right_hip_yaw_joint": 0,
+    "right_index_1_joint": 1.435,
+    "right_middle_1_joint": 1.431,
+    "right_ring_1_joint": 1.435,
+    "right_little_1_joint": 1.432,
+    "right_thumb_1_joint": 0.135,
+    "right_thumb_2_joint": 0.27,
+    "left_shoulder_pitch_joint": 0.1670101180077065,
+    "left_shoulder_roll_joint": 0.7717186959318288,
+    "left_shoulder_yaw_joint": 0.09696338461894996,
+    "left_elbow_joint": -0.7170456662214745,
+    "left_wrist_roll_joint": 1.6791271608716851,
+    "left_wrist_pitch_joint": 0.9541243315674705,
+    "left_wrist_yaw_joint": -0.5446036413649396,
+    "right_shoulder_pitch_joint": -1.5125353192500768,
+    "right_shoulder_roll_joint": -0.547126354365891,
+    "right_shoulder_yaw_joint": 1.101726094188652,
+    "right_elbow_joint": 1.1394617870908572,
+    "right_wrist_roll_joint": -0.34292099120071556,
+    "right_wrist_pitch_joint": 0.9820874426239689,
+    "right_wrist_yaw_joint": -0.11477175425301708
+  }
+}

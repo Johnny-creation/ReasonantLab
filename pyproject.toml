@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resonantlab"
+version = "0.2.0a1"
+description = "Virtual plucking, impact and structural sound with OpenUSD instrument geometries"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.12,<2", "mujoco>=3.3,<3.6"]
+readme = "README.md"
+
+[project.optional-dependencies]
+assets = ["usd-core>=24.11", "Pillow>=10", "manifold3d>=4,<5"]
+test = ["pytest>=8","usd-core>=24.11"]
+research = ["pypdf>=5"]
+
+[project.scripts]
+resonantlab-library = "resonantlab.library:main"
+
+resonantlab = "resonantlab.play:main"
+resonantlab-workbench = "resonantlab.workbench:main"
+resonantlab-six = "resonantlab.studio:serve"
+
+[tool.setuptools]
+packages = ["resonantlab","resonantlab.arm_grand","resonantlab.arm_bells"]
+[tool.setuptools.package-data]
+resonantlab = ["*.css","*.c","*.h","*.json","*.html","*.npz","*.js","THREE-LICENSE.txt"]
+
+"resonantlab.arm_grand" = ["*.c","*.json","*.npz"]
+"resonantlab.arm_bells" = ["*.c","*.usdc","*.npz"]

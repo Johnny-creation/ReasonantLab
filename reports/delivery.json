@@ -1,0 +1,102 @@
+{
+  "movie_sha256": "760e4e34630905fd09c0a917d75768b634fe8c05f6f27e2b8e52b5259192a964",
+  "wav_sha256": "e40c21ddf010203b9e2c55a23152e86f84c6379650a2f265cd8290c53a1ffdb0",
+  "parts": [
+    {
+      "first": 0,
+      "frames": 1648,
+      "step": 1,
+      "render": true,
+      "max_time_error_frames": 0,
+      "changed_frames_on_representative_link": {
+        "left_index_DP": 701,
+        "left_elbow_link": 697
+      }
+    },
+    {
+      "first": 1648,
+      "frames": 1600,
+      "step": 1,
+      "render": true,
+      "max_time_error_frames": 0,
+      "changed_frames_on_representative_link": {
+        "left_index_DP": 389,
+        "left_elbow_link": 387
+      }
+    },
+    {
+      "first": 3248,
+      "frames": 1600,
+      "step": 1,
+      "render": true,
+      "max_time_error_frames": 0,
+      "changed_frames_on_representative_link": {
+        "left_index_DP": 1057,
+        "left_elbow_link": 1056
+      }
+    },
+    {
+      "first": 4848,
+      "frames": 1600,
+      "step": 1,
+      "render": true,
+      "max_time_error_frames": 0,
+      "changed_frames_on_representative_link": {
+        "left_index_DP": 410,
+        "left_elbow_link": 408
+      }
+    },
+    {
+      "first": 6448,
+      "frames": 1600,
+      "step": 1,
+      "render": true,
+      "max_time_error_frames": 0,
+      "changed_frames_on_representative_link": {
+        "left_index_DP": 1039,
+        "left_elbow_link": 1032
+      }
+    },
+    {
+      "first": 8048,
+      "frames": 1264,
+      "step": 1,
+      "render": true,
+      "max_time_error_frames": 0,
+      "changed_frames_on_representative_link": {
+        "left_index_DP": 796,
+        "left_elbow_link": 790
+      }
+    }
+  ],
+  "frames": 9312,
+  "duration_s": 194,
+  "fps": 48,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "min_luma_std": 27.44968117362083,
+  "equal_adjacent_downsampled_frames": 0,
+  "wav_vs_aac_correlation": [
+    0.9999937196744677,
+    0.9999922328162844
+  ],
+  "sampled_s": [
+    5,
+    40,
+    86,
+    121,
+    175,
+    189
+  ],
+  "lag_samples": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "decoded_audio_peak": 0.8990702629089355
+}

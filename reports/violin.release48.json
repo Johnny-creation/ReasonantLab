@@ -1,0 +1,60 @@
+{
+  "seat": "violin",
+  "layer": "fb8dc91f2a598252328e4bfab34b1143286396761810dd865299a0670dbf3486",
+  "urdf": "51912bd4180386bd2eecc13e7b4cb5e178d7f7b35918d842114630ca2f13a117",
+  "readback": "089a9dfd595701b08008b695b5c616e03728cf1c423f854edc77ca03b52c09b3",
+  "audio": "bb7ffb5a440b7d0b175f77d7e3303e32d3de12b4576c3074410ba1f6e77b35c8",
+  "wire": "85a62c09174f1328be1b1780a45ed79e01c5b20d8cea76bb096b022f7cce5258",
+  "max_wire_error_m": 9.934107481068821e-09,
+  "body_mesh_count": 11,
+  "links": {
+    "left_index_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.3003064158745303e-07,
+      "tube_broadphase": 823,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    },
+    "left_middle_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.2773049051784113e-07,
+      "tube_broadphase": 355,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    },
+    "left_ring_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.0850832965481061e-07,
+      "tube_broadphase": 1277,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    },
+    "left_pinky_DP": {
+      "frames": 9312,
+      "rigid_translation_error_m": 0.0,
+      "rigid_rotation_max_element_error": 1.206139984555321e-07,
+      "tube_broadphase": 338,
+      "crossings": {
+        "body": [],
+        "hull": [],
+        "wire": [],
+        "wire_hull": []
+      }
+    }
+  }
+}

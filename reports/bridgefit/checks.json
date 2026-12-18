@@ -1,0 +1,131 @@
+{
+  "usable_records": 63,
+  "classical_2018": [
+    5,
+    6,
+    8,
+    9,
+    10,
+    27,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "classical_2019": [
+    46,
+    48,
+    49,
+    50,
+    63
+  ],
+  "primary_60_to_1000_Hz": {
+    "drive": {
+      "baseline_mae_dB": 9.80303073868186,
+      "pooled_mae_dB": 5.378796754932106,
+      "improved_records": 5,
+      "gain_by_guitar_dB": [
+        4.817958513548887,
+        3.911952335515519,
+        4.223238337554133,
+        4.27392905305675,
+        4.89409167907348
+      ]
+    },
+    "center": {
+      "baseline_mae_dB": 10.268626001819202,
+      "pooled_mae_dB": 5.532178507025309,
+      "improved_records": 5,
+      "gain_by_guitar_dB": [
+        4.1539064157379855,
+        4.286922291868431,
+        5.412905514843569,
+        4.636845218518479,
+        5.191658033000993
+      ]
+    },
+    "cross": {
+      "baseline_mae_dB": 10.554053860622584,
+      "pooled_mae_dB": 8.517419300618975,
+      "improved_records": 5,
+      "gain_by_guitar_dB": [
+        1.8978218101946993,
+        1.674701911625755,
+        0.8437381756350781,
+        2.43390455557485,
+        3.3330063469876645
+      ]
+    }
+  },
+  "same_instrument_g20_g40_drive_difference": {
+    "mae_dB": 2.3134444742823668,
+    "rms_dB": 2.9195445702038896,
+    "mean_phase_deg": 10.826946090512411,
+    "complex_relative_l2": 0.6110904400554849
+  },
+  "maximum_shell_omega_dt": 1.2772707394742646,
+  "pooled_shell": {
+    "guitar": "pooled",
+    "lowest_mode_Hz": 98.35934344743006,
+    "maximum_omega_dt": 1.1033992587997978,
+    "bound_count": 8,
+    "bound_fields": "top_mass top_longitudinal top_drag back_bending back_drag air_bulk plug_mass lining"
+  },
+  "native_probe": {
+    "max_abs_difference_m_per_Ns": 2.3396841321951966e-15,
+    "max_energy_rise_J": 0.0,
+    "fraction_of_energy_remaining_1s": 2.6405956216618325e-55
+  },
+  "forward_play": {
+    "cases": {
+      "baseline": {
+        "duration_s": 1.2,
+        "warm_elapsed_s": 0.31003320892341435,
+        "block_max_abs": 0.0,
+        "rest_peak": 0.0,
+        "output_peak": 0.5856898427009583,
+        "body_peak_J": 6.503700692859915e-05
+      },
+      "pooled": {
+        "duration_s": 1.2,
+        "warm_elapsed_s": 0.310075500048697,
+        "block_max_abs": 0.0,
+        "rest_peak": 0.0,
+        "output_peak": 0.4743996560573578,
+        "body_peak_J": 2.8175612247222674e-05
+      },
+      "g34": {
+        "duration_s": 1.2,
+        "warm_elapsed_s": 0.3097110418602824,
+        "block_max_abs": 0.0,
+        "rest_peak": 0.0,
+        "output_peak": 0.5315738916397095,
+        "body_peak_J": 2.525877370854531e-05
+      },
+      "g46": {
+        "duration_s": 1.2,
+        "warm_elapsed_s": 0.31219816696830094,
+        "block_max_abs": 0.0,
+        "rest_peak": 0.0,
+        "output_peak": 0.5071604251861572,
+        "body_peak_J": 2.862827439585728e-05
+      }
+    },
+    "relative_change_for_same_control": {
+      "audio": 0.8948777914047241,
+      "vibration": 0.6773058891491803,
+      "reaction": 0.10302291641776269,
+      "body_J": 0.7525902723962715
+    }
+  },
+  "sha256": {
+    "bridgefit.c": "17ecbaf2c1d3fd4a79b8225ab8289fb9623fae47614bc52b607661d630c79d3e",
+    "bridgefit.py": "1701e1c8c8d44a05ee3cc0b300d21ef641373d19592d32cd2ac448f28808a463",
+    "bridgefit.json": "c8c62bffd95ee22fd32aff653bcf7b338b5f78065fc65330ece6b744849f7c2c",
+    "spatial_body.h": "2a96cb59a1199483d121358f0f9c91af205b06d792b295332c40a1da3fc3b3f8",
+    "continuum.c": "905a696a962ee1ee73646b07c391c6911de3cbb5357945ed26488081a20c3bea",
+    "mobility.npz": "7d007d8654d4ea1e047d524ed43ded2a4d62bd191a20b6efb747aeb4a3e29280"
+  }
+}

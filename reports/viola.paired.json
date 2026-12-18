@@ -1,0 +1,44 @@
+{
+  "before": {
+    "median_idle_mm": 36.25820015208211,
+    "n_idle": 414,
+    "readback": "4853a0051c60ab7af18a0239097b4eae17f708838710cd3587a92763c7662143",
+    "full": {
+      "total": 186,
+      "audible": 186,
+      "bow": 186,
+      "stop": 172,
+      "both": 172,
+      "pitch_confident": 183,
+      "pitch50": 140,
+      "pitch25": 136,
+      "peak50": 75,
+      "pitch_med_c": 9.421470720313309,
+      "pitch90_c": 1892.8520325378263
+    },
+    "local_total": 6,
+    "local_pitch50": 5,
+    "local_both": 5
+  },
+  "candidate": {
+    "median_idle_mm": 11.650554728398903,
+    "n_idle": 414,
+    "readback": "790e917b3779405666ea61993408b23b1581aa877da6f8219e9d24c269795b6a",
+    "full": {
+      "total": 186,
+      "audible": 186,
+      "bow": 186,
+      "stop": 172,
+      "both": 172,
+      "pitch_confident": 183,
+      "pitch50": 137,
+      "pitch25": 134,
+      "peak50": 81,
+      "pitch_med_c": 9.279929855425753,
+      "pitch90_c": 1897.5499903540635
+    },
+    "local_total": 6,
+    "local_pitch50": 6,
+    "local_both": 5
+  }
+}

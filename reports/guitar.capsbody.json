@@ -1,0 +1,24 @@
+{
+  "source_hash": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8",
+  "urdf": "bd84bf0fe7af6246f9883abba97739d17463efc38702b6dacd1770ea9d39b772",
+  "frames": 9312,
+  "triangles": 169072,
+  "hits": {
+    "left_index_DP": [],
+    "left_index_DP_hull": [],
+    "left_middle_DP": [],
+    "left_middle_DP_hull": [],
+    "left_ring_DP": [],
+    "left_ring_DP_hull": [],
+    "left_pinky_DP": [],
+    "left_pinky_DP_hull": [],
+    "right_index_DP": [],
+    "right_index_DP_hull": [],
+    "right_middle_DP": [],
+    "right_middle_DP_hull": [],
+    "right_ring_DP": [],
+    "right_ring_DP_hull": [],
+    "right_pinky_DP": [],
+    "right_pinky_DP_hull": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "muyu",
+  "name_zh": "木鱼",
+  "family": "鼓与打击",
+  "path": "instruments/muyu/muyu.usdz",
+  "bytes": 665706,
+  "sha256": "026ad55955a95f1c7bd0e5d57f48a1b4d62f0d7686498153bf52a28cda8a61b3",
+  "input": "tool",
+  "engine": "wood",
+  "mechanism_zh": "木槌 · 双唇 · 中空鱼腹",
+  "controls": [
+    "travel_mm",
+    "along",
+    "across",
+    "hardness",
+    "opening"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 83,
+  "collision_prims": 313,
+  "rigid_body_prims": 0,
+  "texture_files": 2,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "开缝曲线与壁厚未量测",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "横向击点、木唇受力与开缝气流",
+    "reference": "CTIS · 【木鱼】筒音 自然衰减 力度中强 第一遍.wav · 中强",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "a13b78b4d22f5ce2fa18fe9f67fb3687ff03884d41412fe8d235090be31efbaa",
+    "candidate_selected": false,
+    "js48_selected": 0.36568786733946734,
+    "js48_interactive": 0.36952225476764416
+  }
+}

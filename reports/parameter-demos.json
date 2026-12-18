@@ -1,0 +1,325 @@
+{
+  "rate": 48000,
+  "duration_s": 2.0,
+  "format": "mono PCM32, fixed unity gain",
+  "measurement": "resonantlab/meter.py, measure() on each exported WAV",
+  "positions": {
+    "guitar": "Fraction of string length from saddle to nut",
+    "triangle": "Fraction of arc length from the first free end"
+  },
+  "loss": "Multiplier on modal decay rates after contact",
+  "pairs": [
+    {
+      "id": "force",
+      "zh": "拨弦力度",
+      "en": "Pluck force",
+      "solver": "resonantlab.guitar",
+      "parameter": "force",
+      "fixed": {
+        "position": 0.22,
+        "tension": 82.0
+      },
+      "a": {
+        "label": "0.30 N",
+        "value": 0.3,
+        "wav": "docs/media/ab/force-a.wav",
+        "sha256": "75877a28d2f854037577ad3a321bb04a721cc842a52e059c28e9266d6bd20067",
+        "metrics": {
+          "peak": 0.049183893971696445,
+          "tracked_hz": 291.4635374346136,
+          "strongest_hz": 583.4089569043866,
+          "rms_dbfs": -37.09733439965299,
+          "late_dbfs": -54.79908968557652,
+          "centroid_hz": 684.5520652871572,
+          "decay_db": 17.701755285923525,
+          "h2_h1_db": 6.542245284996767
+        }
+      },
+      "b": {
+        "label": "1.10 N",
+        "value": 1.1,
+        "wav": "docs/media/ab/force-b.wav",
+        "sha256": "fcb67ffd1070eff19c1673a68ee434ad2f109ac05f1b361a0bb03560979dce50",
+        "metrics": {
+          "peak": 0.18034094487332783,
+          "tracked_hz": 291.46353743443444,
+          "strongest_hz": 583.4089569042637,
+          "rms_dbfs": -25.81190579119193,
+          "late_dbfs": -43.51366106970316,
+          "centroid_hz": 684.550061567912,
+          "decay_db": 17.701755278511232,
+          "h2_h1_db": 6.542245283719542
+        }
+      },
+      "delta_b_minus_a": {
+        "peak": 0.13115705090163138,
+        "tracked_hz": -1.7917045624926686e-10,
+        "strongest_hz": -1.2289547157706693e-10,
+        "rms_dbfs": 11.285428608461064,
+        "late_dbfs": 11.285428615873357,
+        "centroid_hz": -0.002003719245180946,
+        "decay_db": -7.412293001607395e-09,
+        "h2_h1_db": -1.277224548346112e-09
+      }
+    },
+    {
+      "id": "pluck",
+      "zh": "拨弦位置",
+      "en": "Pluck point",
+      "solver": "resonantlab.guitar",
+      "parameter": "position",
+      "fixed": {
+        "force": 0.75,
+        "tension": 82.0
+      },
+      "a": {
+        "label": "12%",
+        "value": 0.12,
+        "wav": "docs/media/ab/pluck-a.wav",
+        "sha256": "b06fb29f2d2be9481341aa7695b13bba306b00e0475823f00a7b35dda7346926",
+        "metrics": {
+          "peak": 0.09566339435785236,
+          "tracked_hz": 291.4635374289121,
+          "strongest_hz": 583.4089569038455,
+          "rms_dbfs": -32.34507526270592,
+          "late_dbfs": -49.92161931066167,
+          "centroid_hz": 819.440969984852,
+          "decay_db": 17.57654404795575,
+          "h2_h1_db": 8.148718736286186
+        }
+      },
+      "b": {
+        "label": "50%",
+        "value": 0.5,
+        "wav": "docs/media/ab/pluck-b.wav",
+        "sha256": "51432822c3e51ae2ef4f3b7cae85a04e537f9147f160adf1cab006c183a3a05c",
+        "metrics": {
+          "peak": 0.1280451492071362,
+          "tracked_hz": 291.4635374461138,
+          "strongest_hz": 291.4635374461138,
+          "rms_dbfs": -29.93090940010478,
+          "late_dbfs": -54.87084608346743,
+          "centroid_hz": 581.3599077407058,
+          "decay_db": 24.939936683362646,
+          "h2_h1_db": -59.97266533435589
+        }
+      },
+      "delta_b_minus_a": {
+        "peak": 0.032381754849283836,
+        "tracked_hz": 1.7201671198563417e-08,
+        "strongest_hz": -291.9454194577317,
+        "rms_dbfs": 2.4141658626011377,
+        "late_dbfs": -4.949226772805758,
+        "centroid_hz": -238.0810622441462,
+        "decay_db": 7.363392635406896,
+        "h2_h1_db": -68.12138407064208
+      }
+    },
+    {
+      "id": "tension",
+      "zh": "琴弦张力",
+      "en": "String tension",
+      "solver": "resonantlab.guitar",
+      "parameter": "tension",
+      "fixed": {
+        "force": 0.75,
+        "position": 0.22
+      },
+      "a": {
+        "label": "82 N",
+        "value": 82.0,
+        "wav": "docs/media/ab/tension-a.wav",
+        "sha256": "ed0477a9a811a073d3eb76e6c8e78f9a9cc92f43d5313675556175ef083ce474",
+        "metrics": {
+          "peak": 0.1229597353949024,
+          "tracked_hz": 291.46353743438505,
+          "strongest_hz": 583.4089569042901,
+          "rms_dbfs": -29.138534226473087,
+          "late_dbfs": -46.84028950161502,
+          "centroid_hz": 684.550422037625,
+          "decay_db": 17.70175527514193,
+          "h2_h1_db": 6.542245284064011
+        }
+      },
+      "b": {
+        "label": "118 N",
+        "value": 118.0,
+        "wav": "docs/media/ab/tension-b.wav",
+        "sha256": "188e2462145f0d2eca07b743a99776d7a8e0df14b9a3926e6e4a323f6b9123b6",
+        "metrics": {
+          "peak": 0.09682922628560534,
+          "tracked_hz": 350.0586621193458,
+          "strongest_hz": 350.0586621193458,
+          "rms_dbfs": -34.07630224689715,
+          "late_dbfs": -51.968129272299386,
+          "centroid_hz": 830.7779850802623,
+          "decay_db": 17.891827025402236,
+          "h2_h1_db": -9.498228357792232
+        }
+      },
+      "delta_b_minus_a": {
+        "peak": -0.026130509109297068,
+        "tracked_hz": 58.59512468496075,
+        "strongest_hz": -233.3502947849443,
+        "rms_dbfs": -4.937768020424063,
+        "late_dbfs": -5.127839770684368,
+        "centroid_hz": 146.22756304263726,
+        "decay_db": 0.1900717502603051,
+        "h2_h1_db": -16.040473641856245
+      }
+    },
+    {
+      "id": "speed",
+      "zh": "击槌速度",
+      "en": "Striker speed",
+      "solver": "resonantlab.triangle",
+      "parameter": "speed",
+      "fixed": {
+        "position": 0.17,
+        "loss": 1.0,
+        "length": 0.18
+      },
+      "a": {
+        "label": "0.45 m/s",
+        "value": 0.45,
+        "wav": "docs/media/ab/speed-a.wav",
+        "sha256": "d16e95081f7102397ca60f15d4c9dd801e0b2255acd301a2a8b03790095093ce",
+        "metrics": {
+          "peak": 0.14800209512375392,
+          "tracked_hz": 921.7947176315681,
+          "strongest_hz": 2156.644470569109,
+          "rms_dbfs": -29.503889784870495,
+          "late_dbfs": -45.19240690106814,
+          "centroid_hz": 2749.430954903675,
+          "decay_db": 15.688517116197644
+        }
+      },
+      "b": {
+        "label": "0.90 m/s",
+        "value": 0.9,
+        "wav": "docs/media/ab/speed-b.wav",
+        "sha256": "f31679db3ce6c39168f39b5f92135841afd3312ee2c28617940fa748f3bc84ad",
+        "metrics": {
+          "peak": 0.31000629268121266,
+          "tracked_hz": 921.7947176315699,
+          "strongest_hz": 2156.644471431459,
+          "rms_dbfs": -23.673212182746628,
+          "late_dbfs": -39.44136041966053,
+          "centroid_hz": 2849.631523331219,
+          "decay_db": 15.768148236913905
+        }
+      },
+      "delta_b_minus_a": {
+        "peak": 0.16200419755745873,
+        "tracked_hz": 1.8189894035458565e-12,
+        "strongest_hz": 8.623496796644758e-07,
+        "rms_dbfs": 5.830677602123867,
+        "late_dbfs": 5.751046481407606,
+        "centroid_hz": 100.20056842754411,
+        "decay_db": 0.079631120716261
+      }
+    },
+    {
+      "id": "strike",
+      "zh": "敲击位置",
+      "en": "Strike point",
+      "solver": "resonantlab.triangle",
+      "parameter": "position",
+      "fixed": {
+        "speed": 0.8,
+        "loss": 1.0,
+        "length": 0.18
+      },
+      "a": {
+        "label": "10%",
+        "value": 0.1,
+        "wav": "docs/media/ab/strike-a.wav",
+        "sha256": "85f3e5d20f0284e2f60ea772586e4339ad473ef1d1b430c04f91edbc25997d75",
+        "metrics": {
+          "peak": 0.268528838766985,
+          "tracked_hz": 921.7947176174079,
+          "strongest_hz": 2156.6440219566157,
+          "rms_dbfs": -26.870032135664026,
+          "late_dbfs": -48.789972507065144,
+          "centroid_hz": 4148.670082786175,
+          "decay_db": 21.91994037140112
+        }
+      },
+      "b": {
+        "label": "50%",
+        "value": 0.5,
+        "wav": "docs/media/ab/strike-b.wav",
+        "sha256": "21945075c6b50178940e5d95321c7910840bc1c8452cca439410d2b65ff0231f",
+        "metrics": {
+          "peak": 0.2564721448609941,
+          "tracked_hz": 921.7947176301749,
+          "strongest_hz": 1156.1771269450871,
+          "rms_dbfs": -22.001207273776625,
+          "late_dbfs": -35.1722748905776,
+          "centroid_hz": 1850.5059480802863,
+          "decay_db": 13.171067616800972
+        }
+      },
+      "delta_b_minus_a": {
+        "peak": -0.0120566939059909,
+        "tracked_hz": 1.276703187613748e-08,
+        "strongest_hz": -1000.4668950115285,
+        "rms_dbfs": 4.868824861887401,
+        "late_dbfs": 13.617697616487547,
+        "centroid_hz": -2298.1641347058885,
+        "decay_db": -8.748872754600146
+      }
+    },
+    {
+      "id": "damping",
+      "zh": "振动阻尼",
+      "en": "Damping",
+      "solver": "resonantlab.triangle",
+      "parameter": "loss",
+      "fixed": {
+        "speed": 0.8,
+        "position": 0.17,
+        "length": 0.18
+      },
+      "a": {
+        "label": "0.75×",
+        "value": 0.75,
+        "wav": "docs/media/ab/damping-a.wav",
+        "sha256": "6ddd0c5db920a3fb3f6164f3fa53da25a43022e3ed2b5cfe703d425add785ee0",
+        "metrics": {
+          "peak": 0.2804258290121452,
+          "tracked_hz": 921.7947232905132,
+          "strongest_hz": 2156.645527126505,
+          "rms_dbfs": -23.95790316190904,
+          "late_dbfs": -36.40941027596143,
+          "centroid_hz": 3116.9164965531704,
+          "decay_db": 12.451507114052387
+        }
+      },
+      "b": {
+        "label": "3.00×",
+        "value": 3.0,
+        "wav": "docs/media/ab/damping-b.wav",
+        "sha256": "e11fc8f00c32513bd64963a134321a8a634f4d3aedb477c15d44e81b74a2d254",
+        "metrics": {
+          "peak": 0.25198000122419556,
+          "tracked_hz": 921.7946152022749,
+          "strongest_hz": 921.7946152022749,
+          "rms_dbfs": -28.943935308734588,
+          "late_dbfs": -69.88010237740065,
+          "centroid_hz": 2064.6716424398023,
+          "decay_db": 40.93616706866606
+        }
+      },
+      "delta_b_minus_a": {
+        "peak": -0.02844582778794963,
+        "tracked_hz": -0.0001080882382211712,
+        "strongest_hz": -1234.8509119242299,
+        "rms_dbfs": -4.986032146825547,
+        "late_dbfs": -33.47069210143922,
+        "centroid_hz": -1052.244854113368,
+        "decay_db": 28.484659954613672
+      }
+    }
+  ]
+}

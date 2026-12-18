@@ -1,0 +1,115 @@
+#usda 1.0
+(
+    defaultPrim = "Guitar"
+    framesPerSecond = 30
+    metersPerUnit = 1
+    timeCodesPerSecond = 48000
+    upAxis = "Z"
+)
+
+def Xform "Guitar" (
+    prepend references = @guitar.usdc@
+)
+{
+    custom double acoustic:airVolumeM3 = 0.014119062
+    custom double acoustic:plateLoss = 0.023
+    custom double acoustic:plateMassKgM2 = 2.1
+    custom int acoustic:plateOrder = 10
+    custom int acoustic:probeRateHz = 4800
+    custom string acoustic:profileSHA256 = "2a2d875e58c592c4eaead631d6240c9dd4d06008e865c937ae750fa99a7f0c28"
+    custom double[] acoustic:radiationDB = [3.87469416381147, 0.3761007558960374, -1.7542021198742348, -1.511677309407763, -3.976979177997789, 1.4814024660190312, 2.4495448866986376, 0.24643596037419946, -3.532947780496703, -0.4294606258021201, 1.8068101433118566, 4.705443952607194]
+    custom int acoustic:sampleRateHz = 48000
+    custom token acoustic:solver = "resonantlab.six.Duplex"
+    custom bool acoustic:spatialRadiation = 1
+    custom double acoustic:stiffnessMultiplier = 0.62
+    custom int acoustic:stringModes = 42
+    custom token[] acoustic:stringOrder = ["E2", "A2", "D3", "G3", "B3", "E4"]
+
+    over "Strings"
+    {
+        over "E2"
+        {
+            custom bool acoustic:active = 1
+            custom double acoustic:bevelSamples = 2
+            custom double acoustic:calibrationPosition = 0.061
+            custom double acoustic:connection = 1
+            custom double acoustic:flexuralRigidityNm2 = 0.0005432088648773171
+            custom double acoustic:lineDensityKgM = 0.00973
+            custom double acoustic:lossPerS = 0.10008595862571554
+            custom double acoustic:mutingPerS = 0
+            custom double acoustic:tensionN = 107.62529519560903
+            custom double acoustic:trebleLossPerS = 0.16
+        }
+
+        over "A2"
+        {
+            custom bool acoustic:active = 1
+            custom double acoustic:bevelSamples = 2
+            custom double acoustic:calibrationPosition = 0.186
+            custom double acoustic:connection = 1
+            custom double acoustic:flexuralRigidityNm2 = 0.00040257791797270777
+            custom double acoustic:lineDensityKgM = 0.00654
+            custom double acoustic:lossPerS = 0.16402630952899264
+            custom double acoustic:mutingPerS = 0
+            custom double acoustic:tensionN = 133.2904434620631
+            custom double acoustic:trebleLossPerS = 0.16
+        }
+
+        over "D3"
+        {
+            custom bool acoustic:active = 1
+            custom double acoustic:bevelSamples = 2
+            custom double acoustic:calibrationPosition = 0.177
+            custom double acoustic:connection = 1
+            custom double acoustic:flexuralRigidityNm2 = 0.0002667497546745184
+            custom double acoustic:lineDensityKgM = 0.0037
+            custom double acoustic:lossPerS = 0.06
+            custom double acoustic:mutingPerS = 0
+            custom double acoustic:tensionN = 134.7030488369205
+            custom double acoustic:trebleLossPerS = 0.16
+        }
+
+        over "G3"
+        {
+            custom bool acoustic:active = 1
+            custom double acoustic:bevelSamples = 2
+            custom double acoustic:calibrationPosition = 0.061
+            custom double acoustic:connection = 1
+            custom double acoustic:flexuralRigidityNm2 = 0.00015592412176751433
+            custom double acoustic:lineDensityKgM = 0.00208
+            custom double acoustic:lossPerS = 0.3643051313104252
+            custom double acoustic:mutingPerS = 0
+            custom double acoustic:tensionN = 134.98339038977971
+            custom double acoustic:trebleLossPerS = 0.16
+        }
+
+        over "B3"
+        {
+            custom bool acoustic:active = 1
+            custom double acoustic:bevelSamples = 2
+            custom double acoustic:calibrationPosition = 0.053000000000000005
+            custom double acoustic:connection = 1
+            custom double acoustic:flexuralRigidityNm2 = 0.0002667497546745184
+            custom double acoustic:lineDensityKgM = 0.0010162758495449872
+            custom double acoustic:lossPerS = 0.26855344375920287
+            custom double acoustic:mutingPerS = 0
+            custom double acoustic:tensionN = 103.13433724705027
+            custom double acoustic:trebleLossPerS = 0.16
+        }
+
+        over "E4"
+        {
+            custom bool acoustic:active = 1
+            custom double acoustic:bevelSamples = 2
+            custom double acoustic:calibrationPosition = 0.069
+            custom double acoustic:connection = 1
+            custom double acoustic:flexuralRigidityNm2 = 0.00008495701634447724
+            custom double acoustic:lineDensityKgM = 0.0005735340635778738
+            custom double acoustic:lossPerS = 1.6309082532115522
+            custom double acoustic:mutingPerS = 0
+            custom double acoustic:tensionN = 104.81759456354467
+            custom double acoustic:trebleLossPerS = 0.16
+        }
+    }
+}
+

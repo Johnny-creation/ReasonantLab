@@ -1,0 +1,6 @@
+{
+  "pairs": 295212,
+  "frames": 9312,
+  "possible": {},
+  "scope": "Axis aligned bounds on links, seats, tools, key and static instrument meshes in each of 28 different seat pairs. Excludes moving string geometry and head cosmetics. AABB overlap is only a candidate."
+}

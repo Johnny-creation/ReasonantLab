@@ -1,0 +1,39 @@
+{
+  "id": "canon.reach.full",
+  "scope": "Isolated fixed-pelvis articulated robots without instruments. Track both wrists throughout Canon. Observation at 48 Hz, self-contact events logged during physics substeps.",
+  "seats": {
+    "guitar": "吉他",
+    "bass": "电贝斯",
+    "piano": "钢琴",
+    "marimba": "马林巴",
+    "violin": "小提琴",
+    "viola": "中提琴",
+    "cello": "大提琴",
+    "harp": "竖琴"
+  },
+  "frames": 9312,
+  "fps": 48,
+  "run_glob": "results/run_*",
+  "observation": {
+    "pose": "world xyz in metres followed by xyzw quaternion",
+    "wrist": "wrist_yaw_link",
+    "reference": "targets/{seat}.npz",
+    "reference_array": "unbiased",
+    "command": "targets/{seat}.npz",
+    "frame_zero": "Final readback after hold. Contact extrema for this frame include the entire hold.",
+    "contact": "Minimum reported signed separation of unfiltered collision proxies in metres. Negative means overlap. Missing is not zero."
+  },
+  "tolerance": {
+    "axis_deg": 0.01,
+    "anchor_mm": 0.1,
+    "observed_angle_deg": 0.01,
+    "observed_velocity_rad_s": 0.01,
+    "command_angle_rad": 1e-07,
+    "command_velocity_rad_s": 1e-07
+  },
+  "evaluation": {
+    "joint_samples": "All driven DOFs only, revolute angle from parent-relative rotation. Speed from successive absolute angles over 1/48 s. Strict and tolerance-based counts are both saved.",
+    "wrist_metrics": "Translation distance and SO(3) geodesic angle vs observed targets and vs commanded forward kinematics, per wrist, frame-aligned without time shifts.",
+    "verdict": "This task reports measurements. No wrist acceptance threshold, contact-force accuracy, dynamic balance or musical success is assumed."
+  }
+}

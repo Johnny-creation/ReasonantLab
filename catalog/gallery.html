@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReasonantLab · 乐器图鉴</title>
+<style>
+body{background:#191817;display:grid;place-items:center;min-height:100svh;margin:0}
+main{width:min(1040px,96vw);font:16px/1.5 system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<!-- showcase -->
+<style>
+.rl-gallery,.rl-gallery *{box-sizing:border-box}
+.rl-gallery{display:grid;grid-template-columns:56% minmax(0,1fr);background:#211f1e;color:#fff4e3;border-radius:10px;overflow:hidden;position:relative;margin:16px 0;font:15px/1.45 system-ui,sans-serif;touch-action:pan-y pinch-zoom}
+.rl-gallery :is(a,button,select):focus-visible,.rl-gallery:focus-visible{outline:2px solid #ffbb73;outline-offset:-3px}
+.rl-gallery .rl-image{position:relative;display:grid;place-items:center;background:#303030;cursor:zoom-in;min-height:230px;user-select:none}
+.rl-gallery .rl-image img{position:absolute;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.rl-panel{display:flex;flex-direction:column;justify-content:space-between;padding:22px 24px;gap:15px}
+.rl-gallery :is(button,select){font:inherit;color:inherit;background:none;cursor:pointer;border:0}
+.rl-picker{position:relative;width:fit-content;color:#f3c28b;font-size:14px;padding:5px 0}
+.rl-picker:focus-within{outline:2px solid #f3c28b}
+.rl-picker span:after{content:'  ▾'}
+.rl-gallery select{position:absolute;inset:0;opacity:0;width:100%;height:100%}
+.rl-gallery option{background:#211f1e}
+.rl-gallery strong{display:block;font-size:clamp(22px,3.1vw,31px);line-height:1.25;letter-spacing:-.02em}
+.rl-gallery small{display:block;color:#c6bdb3;margin-top:5px;font-size:14px}
+.rl-gallery a.rl-spec{color:#f7cc9e;text-decoration:none;display:inline-block;margin-top:10px;font-size:14px}
+.rl-gallery .rl-spec:hover{text-decoration:underline}
+.rl-gallery .rl-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.rl-tabs button{font-size:13px;padding:5px 9px;border-radius:5px;background:#36312e;color:#dfd8d1}
+.rl-tabs [aria-pressed=true],.rl-tabs button:hover{background:#f6cf9f;color:#27201a}
+.rl-nav{display:flex;align-items:center;gap:7px;border-top:1px solid #48413d;padding-top:14px;font-variant-numeric:tabular-nums}
+.rl-nav span{margin-right:auto;color:#d7ccc1;font-size:13px;white-space:nowrap}
+.rl-nav button{display:grid;place-items:center;width:36px;height:36px;border:1px solid #64584e;border-radius:50%;font:21px/1 Arial,sans-serif}
+.rl-nav button:hover{border-color:#f7cc9e;color:#f7cc9e}
+.rl-nav button[data-play]{font-size:13px}
+@media(max-width:660px){
+ .rl-gallery{grid-template-columns:100%}
+ .rl-gallery .rl-image{aspect-ratio:1.65;min-height:0}
+ .rl-panel{padding:12px 16px;gap:10px}
+ .rl-gallery small{font-size:13px}
+ .rl-gallery .rl-spec{float:right}
+ .rl-nav{padding-top:9px}
+}
+</style>
+<section class="rl-gallery" tabindex="0" data-assets="./" data-pages="./" data-ext="md">
+  <a class="rl-image" target="_blank" rel="noopener" draggable="false"><img draggable="false" alt=""></a>
+  <div class="rl-panel">
+    <label class="rl-picker"><span></span><select></select></label>
+    <div class="rl-entry"><strong></strong><small></small><a class="rl-spec"></a></div>
+    <div class="rl-tabs"></div>
+    <div class="rl-nav">
+      <span></span>
+      <button data-prev>←</button>
+      <button data-play></button>
+      <button data-next>→</button>
+    </div>
+  </div>
+</section>
+<script src="gallery-data.js"></script>
+<script>
+(() => {
+  const box = document.querySelector('.rl-gallery');
+  const el = q => box.querySelector(q);
+  const data = window.instrumentGallery;
+  const lang = Number(box.lang === 'en' || new URLSearchParams(location.search).get('lang') === 'en');
+  const t = (zh, en) => lang ? en : zh;
+  const pick = el('select'), play = el('[data-play]'), image = el('img');
+  let index = 0, timer, visible = false, start;
+  let auto = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function label(node, text) {
+    node.setAttribute('aria-label', text);
+    node.title = text;
+  }
+  box.setAttribute('aria-label', t('乐器图鉴','Instrument gallery'));
+  el('.rl-picker span').textContent = t('切换乐器','Choose instrument');
+  label(pick, t('选择乐器','Select instrument'));
+  label(el('[data-prev]'), t('上一件','Previous instrument'));
+  label(el('[data-next]'), t('下一件','Next instrument'));
+  let group;
+  data.forEach((entry, i) => {
+    if (group?.label !== entry.family[lang]) {
+      group = document.createElement('optgroup');
+      group.label = entry.family[lang];
+      pick.append(group);
+    }
+    group.append(new Option(entry.name[lang], i));
+  });
+  function run(on) {
+    clearInterval(timer);
+    auto = on;
+    play.textContent = on ? 'Ⅱ' : '▶';
+    label(play, on ? t('暂停轮播','Pause slideshow') : t('自动轮播','Play slideshow'));
+    el('.rl-entry').setAttribute('aria-live', on ? 'off':'polite');
+    if (on && visible && !document.hidden) timer = setInterval(() => show(index+1), 5500);
+  }
+  function photo(n) {
+    const item = data[index];
+    const url = box.dataset.assets + item.id + '/' + item.images[n];
+    image.src = url;
+    el('.rl-image').href = url;
+    image.alt = item.name[lang] + ' · ' + el('.rl-tabs').children[n].textContent;
+    [...el('.rl-tabs').children].forEach((b, i) => b.setAttribute('aria-pressed', String(n===i)));
+  }
+  function show(i) {
+    index = (i+data.length)%data.length;
+    const item = data[index];
+    pick.value = index;
+    el('strong').textContent = item.name[lang];
+    el('small').textContent = item.family[lang];
+    el('.rl-spec').href = box.dataset.pages + item.id + '/README.' + box.dataset.ext;
+    el('.rl-spec').textContent = t('单件规格','Instrument specs') + ' ↗';
+    el('.rl-nav span').textContent = String(index+1).padStart(2,'0') + ' / ' + data.length;
+    el('.rl-tabs').replaceChildren();
+    item.images.forEach((_, n) => {
+      const b = document.createElement('button');
+      b.textContent = [t('正面','Front'),t('侧面','Side')][n] || t('特写','Detail ') + (n-1);
+      b.onclick = () => {run(false); photo(n)};
+      el('.rl-tabs').append(b);
+    });
+    photo(0);
+  }
+  function move(i) {run(false); show(i)}
+  pick.onpointerdown = () => run(false);
+  pick.onchange = () => move(+pick.value);
+  el('[data-prev]').onclick = () => move(index-1);
+  el('[data-next]').onclick = () => move(index+1);
+  play.onclick = () => run(!auto);
+  box.onkeydown = e => {
+    if (e.target === pick || !['ArrowLeft','ArrowRight'].includes(e.key)) return;
+    e.preventDefault();
+    move(index + (e.key === 'ArrowLeft' ? -1 : 1));
+  };
+  const area = el('.rl-image');
+  let dragged = false;
+  area.onpointerdown = e => {
+    dragged = false;
+    start = e.clientX;
+    area.setPointerCapture(e.pointerId);
+  };
+  area.onpointerup = e => {
+    if (start == null) return;
+    const distance = e.clientX - start;
+    if (Math.abs(distance)>38) {dragged = true; move(index + (distance<0 ? 1 : -1))}
+    start = null;
+  };
+  area.onpointercancel = () => {start = null};
+  area.onclick = e => {if (dragged) e.preventDefault(); dragged=false; run(false)};
+  new IntersectionObserver(entries => {
+    visible = entries[0].intersectionRatio >= .45;
+    run(auto);
+  }, {threshold:[0,.45]}).observe(box);
+  document.addEventListener('visibilitychange', () => run(auto));
+  show(0);
+  run(auto);
+})();
+</script>
+<!-- /showcase -->
+</main>
+</body>
+</html>

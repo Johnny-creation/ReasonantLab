@@ -1,0 +1,41 @@
+{
+  "id": "djembe",
+  "name_zh": "非洲手鼓",
+  "family": "鼓与打击",
+  "path": "instruments/djembe/djembe.usdz",
+  "bytes": 5083265,
+  "sha256": "57459980a849efa0ee8f3c6156c6a3163859da61dfb18edfb1b1411cde429621",
+  "input": "tool",
+  "engine": "skinset",
+  "mechanism_zh": "山羊皮 · 杯形木腔 · 指掌",
+  "controls": [
+    "left_radial_fraction",
+    "left_azimuth_rad",
+    "left_drop_m",
+    "right_radial_fraction",
+    "right_azimuth_rad",
+    "right_drop_m",
+    "palm_m"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 210,
+  "collision_prims": 230,
+  "rigid_body_prims": 2,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "底口与鼓面拾音未分离，附加异型录音略退步",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "掌击阻抗、鼓皮干弹性与杯形腔耦合",
+    "reference": "Philharmonia Orchestra · Sound samples · djembe__05_forte_undamped.mp3 · forte",
+    "reference_url": "https://raw.githubusercontent.com/skratchdot/philharmonia-samples/717b7de2bcae05e44aa8a3dde143c8d093b8f6c8/audio/percussion/djembe/djembe__05_forte_undamped.mp3",
+    "reference_sha256": "dabb0d70d1cd4d3290cab67a02e7b67b9b2047c79c85484667d8702443f853eb",
+    "candidate_selected": true,
+    "js48_selected": 0.7465224028191416,
+    "js48_interactive": 0.7465224028191416
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "filename": "octet-sound.zip",
+  "sha256": "479dda5b9d7bc9eeea1557011151e8e6a70005b567e829c8a82cd60744680e2e",
+  "members": {
+    "NOTICE.md": {
+      "bytes": 4540,
+      "sha256": "64700f2e230e9d71e32e3fef69c8316fc8b1e57eafff2a859d4a6eaf534bd80c"
+    },
+    "sound/bass.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "253b78e5f53b999bd470bfad029d552ac21e59434e389b8689ed7b628f5cc3a8"
+    },
+    "sound/cello.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "3db8a58f829e77fbfa606e8756ac6003ef87ba607193d9e41bc24bbaeae1693b"
+    },
+    "sound/guitar.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "51126e72321d70c75a9eb99d7625a6d21fff4c2cb5e074e3ec57060063cb6ae9"
+    },
+    "sound/harp.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "813dab65c079b56cbcb6b5d77c45db05a742fe2d72b0d290c99fa7fcb97af774"
+    },
+    "sound/marimba.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "79bb7373b8e917e10f3f22a613b7d552d6b5ba0a29fb5d5484bab80a5b17d46d"
+    },
+    "sound/mix.json": {
+      "bytes": 4878,
+      "sha256": "5aff5be97c5beb1654bf6502a460a56a864337bf43df8f033c1553be0c02a59d"
+    },
+    "sound/piano.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "b5938cc77fdd7a7f288e70d5243e179a5453e94ca2ef7cb803ebd9b0dc7be493"
+    },
+    "sound/viola.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "80f5a35560a6d65e31543a163b38f8b7c62ca89986da0e952cfd5bc2d05642c8"
+    },
+    "sound/violin.audio.npy": {
+      "bytes": 37248128,
+      "sha256": "bb7ffb5a440b7d0b175f77d7e3303e32d3de12b4576c3074410ba1f6e77b35c8"
+    }
+  }
+}

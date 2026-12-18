@@ -1,0 +1,18 @@
+{
+  "id": "solo.classical_guitar",
+  "instrument": "classical_guitar",
+  "conditions": ["virtual_contacts", "previous_robot", "final_robot"],
+  "capo_fret": 3,
+  "duration_s": 236,
+  "rates_hz": {"joints": 240, "contact": 2400, "string_probe": 6000, "audio": 48000, "video": 48},
+  "pitch_tolerance_cents": 10,
+  "window_ms": 146,
+  "stride_ms": 73,
+  "first_window_ms": 34,
+  "minimum_support_pct": 99,
+  "minimum_peak_N": 0.03,
+  "transfer_threshold_N": 0.25,
+  "minimum_gap_ms": 10,
+  "early_release_ms": 100,
+  "expected_counts": {"attacks": 946, "fretted": 497, "windows": 6369, "voice_pairs": 107}
+}

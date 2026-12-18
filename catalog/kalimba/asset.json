@@ -1,0 +1,38 @@
+{
+  "id": "kalimba",
+  "name_zh": "卡林巴琴",
+  "family": "条板与钟",
+  "path": "instruments/kalimba/kalimba.usdz",
+  "bytes": 5254367,
+  "sha256": "e35c41e0dc8c2f1fb64f6f9ba8bfe77ff0afe13b8242ca340a813c61da8fa5ee",
+  "input": "tool",
+  "engine": "chimes",
+  "mechanism_zh": "指端压弯 · 双支点簧舌 · 箱板与音孔",
+  "controls": [
+    "rack_m",
+    "span_fraction",
+    "grip_travel_m",
+    "felt_fraction"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 25,
+  "collision_prims": 34,
+  "rigid_body_prims": 0,
+  "texture_files": 10,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "实录为同名 A4 的有损预览，未核同琴",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "拇指等效惯量、簧舌回弹与共享琴盒",
+    "reference": "https://freesound.org/people/kostasvomvolos/sounds/6992/ · KLMB a4.wav · 未标注",
+    "reference_url": "https://cdn.freesound.org/previews/6/6992_5697-lq.ogg",
+    "reference_sha256": "6673c15a252106bd3a46fa32ff6e766047d0efe6e923a1310f297ac3c14e62cd",
+    "candidate_selected": false,
+    "js48_selected": 0.060500086668185085,
+    "js48_interactive": 0.06042404034481509
+  }
+}

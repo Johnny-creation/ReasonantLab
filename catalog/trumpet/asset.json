@@ -1,0 +1,40 @@
+{
+  "id": "trumpet",
+  "name_zh": "小号",
+  "family": "铜管",
+  "path": "instruments/trumpet/trumpet.usdz",
+  "bytes": 6270438,
+  "sha256": "2e5b30b66512f557a2667903cd7c3b00248b34eb37e36e018e5c133809612f4a",
+  "input": "air",
+  "engine": "brass",
+  "mechanism_zh": "双唇 · 号嘴 · 三组活塞支管",
+  "controls": [
+    "pressure_pa",
+    "lip_tension_ratio",
+    "rest_gap_mm",
+    "piston_1",
+    "piston_2",
+    "piston_3"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 64,
+  "collision_prims": 38,
+  "rigid_body_prims": 3,
+  "texture_files": 2,
+  "driver": "Voice",
+  "group": "Air",
+  "input_shape": "N x channels, supply",
+  "limitation_zh": "10档压力中高次谐波能量未持续上升。降三半音对比为C调小号，规格不同。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "有限阻容供气与负载流量反馈，双唇扫掠流、号嘴反馈和管壁热黏损耗",
+    "reference": "Iowa · Trumpet.novib.mf.E3B3.aiff · mf · 228.94 Hz · 同音近邻，未实测等压",
+    "reference_url": "https://theremin.music.uiowa.edu/sound%20files/MIS/Brass/Bbtrumpet/Trumpet.novib.mf.E3B3.aiff",
+    "reference_sha256": "8b77d2616641caf380429f6de6fa3697d1be28411d886fb752a04953d2354c6f",
+    "candidate_selected": false,
+    "js48_selected": 0.4312295364387827,
+    "js48_interactive": 0.40802407891134534
+  }
+}

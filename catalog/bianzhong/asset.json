@@ -1,0 +1,38 @@
+{
+  "id": "bianzhong",
+  "name_zh": "编钟",
+  "family": "条板与钟",
+  "path": "instruments/bianzhong/bianzhong.usdz",
+  "bytes": 2902489,
+  "sha256": "90ee62af4e2847ea9b5058066afb4822b6292494106f2213586617de2b738381",
+  "input": "tool",
+  "engine": "chimes",
+  "mechanism_zh": "青铜合瓦形钟 · 成对振型 · 槌头回弹",
+  "controls": [
+    "rack_m",
+    "span_fraction",
+    "grip_travel_m",
+    "felt_fraction"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 242,
+  "collision_prims": 1030,
+  "rigid_body_prims": 0,
+  "texture_files": 4,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "实录为连续音阶，钟号、敲击面未配准",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "同一钟体的双槌柔顺加载及模态共振",
+    "reference": "CTIS · 【编钟】音阶 按顺序 速度慢 力度中强 第一遍.wav · 中强",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "18b2baa38a75854c45be5de98ac2577e853c7233b5df65b7e7947b93d37974a3",
+    "candidate_selected": false,
+    "js48_selected": 0.9614586531060538,
+    "js48_interactive": 0.9592619941679932
+  }
+}

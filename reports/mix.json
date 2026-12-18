@@ -1,0 +1,133 @@
+{
+  "stems": {
+    "violin": {
+      "seat": "violin",
+      "readback_sha256": "089a9dfd595701b08008b695b5c616e03728cf1c423f854edc77ca03b52c09b3",
+      "audio_sha256": "bb7ffb5a440b7d0b175f77d7e3303e32d3de12b4576c3074410ba1f6e77b35c8",
+      "animation_sha256": "b93fcc3cd84f7b17e71f37dd2af63db24041022ed8d6413155b87affaf7d5600",
+      "matches": true,
+      "first_nonzero_s": 34.27797916666667,
+      "rms": 0.05843116697067566,
+      "peak": 0.5637995004653931,
+      "pan": -0.3615999984741211,
+      "relative_gain": [
+        5.434412639353679,
+        3.721125181182834
+      ]
+    },
+    "viola": {
+      "seat": "viola",
+      "readback_sha256": "4853a0051c60ab7af18a0239097b4eae17f708838710cd3587a92763c7662143",
+      "audio_sha256": "80f5a35560a6d65e31543a163b38f8b7c62ca89986da0e952cfd5bc2d05642c8",
+      "animation_sha256": "600b7ea7823ca541788c48083c7f2f120d86e675e29e93e60b19a54b636a2068",
+      "matches": true,
+      "first_nonzero_s": 40.97360416666667,
+      "rms": 0.03555008103594853,
+      "peak": 0.49564993381500244,
+      "pan": -0.5568000030517578,
+      "relative_gain": [
+        7.603054963281328,
+        4.0566878612784
+      ]
+    },
+    "cello": {
+      "seat": "cello",
+      "readback_sha256": "333bf8e3453710ba6fc6e518e2a677aed987788a9890de57aaafa21e14425f99",
+      "audio_sha256": "3db8a58f829e77fbfa606e8756ac6003ef87ba607193d9e41bc24bbaeae1693b",
+      "animation_sha256": "a46b1fbdc7700995a4ee9e3062c09c20c4cb68f3c0cb166902b8175fddab06f6",
+      "matches": true,
+      "first_nonzero_s": 40.93429166666667,
+      "rms": 0.0496780972705263,
+      "peak": 0.36746329069137573,
+      "pan": 0.3568000030517578,
+      "relative_gain": [
+        3.320560828626985,
+        4.822767676592973
+      ]
+    },
+    "guitar": {
+      "seat": "guitar",
+      "readback_sha256": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8",
+      "audio_sha256": "51126e72321d70c75a9eb99d7625a6d21fff4c2cb5e074e3ec57060063cb6ae9",
+      "animation_sha256": "8d7614a6f90b32f812621360af17379bcac13d2ac41a115374b9f74f6d61f322",
+      "matches": true,
+      "first_nonzero_s": 20.96922916666667,
+      "rms": 0.02358867626983051,
+      "peak": 0.37712371349334717,
+      "pan": 0.12159999847412109,
+      "relative_gain": [
+        9.412803428161835,
+        10.63633054184283
+      ]
+    },
+    "bass": {
+      "seat": "bass",
+      "readback_sha256": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663",
+      "audio_sha256": "253b78e5f53b999bd470bfad029d552ac21e59434e389b8689ed7b628f5cc3a8",
+      "animation_sha256": "114f0361f7806ed8cbde97df33dedd2e7a3950240d61e280d8bf26d332a21833",
+      "matches": true,
+      "first_nonzero_s": 0.9218541666666666,
+      "rms": 0.03931897918865189,
+      "peak": 0.28460612893104553,
+      "pan": -0.1503999996185303,
+      "relative_gain": [
+        6.748724058128769,
+        5.7996860729940485
+      ]
+    },
+    "harp": {
+      "seat": "harp",
+      "readback_sha256": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9",
+      "audio_sha256": "813dab65c079b56cbcb6b5d77c45db05a742fe2d72b0d290c99fa7fcb97af774",
+      "animation_sha256": "112d9adea3bbe2f34630e382dcaccdb75efd1353c1b4e1454131ed3d4af83463",
+      "matches": true,
+      "first_nonzero_s": 14.30925,
+      "rms": 0.042059830178223,
+      "peak": 0.635378360748291,
+      "pan": 0.5734390157821615,
+      "relative_gain": [
+        2.4803910690179034,
+        4.763811313900175
+      ]
+    },
+    "marimba": {
+      "seat": "marimba",
+      "readback_sha256": "775f19c62061256d802c0dba6df04e6b3489bf95d0a5540f014e73ea3865eee3",
+      "audio_sha256": "79bb7373b8e917e10f3f22a613b7d552d6b5ba0a29fb5d5484bab80a5b17d46d",
+      "animation_sha256": "8b483c412589b847cdf8cd063782c6bf7966221384489af24dd02c32d374384c",
+      "matches": true,
+      "first_nonzero_s": 7.650979166666667,
+      "rms": 0.0065371853512727,
+      "peak": 0.11780151724815369,
+      "pan": 0.2192307851143166,
+      "relative_gain": [
+        12.90117374417932,
+        16.12170030111224
+      ]
+    },
+    "piano": {
+      "seat": "piano",
+      "readback_sha256": "7fef180e65832c4c4cd40ce5c0bdc252f834db24c7fcc8bba14ca64d4893b0f7",
+      "audio_sha256": "b5938cc77fdd7a7f288e70d5243e179a5453e94ca2ef7cb803ebd9b0dc7be493",
+      "animation_sha256": "68195884434057a0888eef42336435705bf08fb126c6f76d3f0629a48c9c1697",
+      "matches": true,
+      "first_nonzero_s": 14.3311875,
+      "rms": 0.3168293264989134,
+      "peak": 5.11786413192749,
+      "pan": -0.502712223769876,
+      "relative_gain": [
+        1.0207357173852252,
+        0.5871908698925026
+      ]
+    }
+  },
+  "samples": 9312000,
+  "seconds": 194.0,
+  "rate": 48000,
+  "channels": 2,
+  "global_gain": 0.13693121589001406,
+  "peak": 0.9,
+  "rms": 0.08522209780304317,
+  "sha256": "e40c21ddf010203b9e2c55a23152e86f84c6379650a2f265cd8290c53a1ffdb0",
+  "preview": false
+}

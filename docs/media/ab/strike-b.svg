@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70" role="img">
+<title>Strike point · B · 50%</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 0H360V58Q360 70 348 70H12Q0 70 0 58Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+
+<g transform="translate(0 31)">
+<circle cx="37" r="17.5" fill="#f5ddbb"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5ddbb" font-size="16" text-anchor="middle" font-weight="600">B</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.00V-0.00M91.6 -18.67V20.06M94.2 -19.57V18.57M96.8 -16.37V18.04M99.4 -17.78V16.55M102.0 -15.63V16.11M104.6 -16.08V15.20M107.2 -15.08V15.01M109.8 -15.25V14.55M112.4 -14.42V14.55M115.0 -14.51V14.21M117.6 -13.68V14.20M120.2 -13.41V13.61M122.8 -12.65V13.65M125.4 -12.79V13.02M128.0 -12.00V12.44M130.6 -12.41V12.33M133.2 -11.67V11.70M135.8 -11.94V11.55M138.4 -11.14V10.82M141.0 -11.34V10.65M143.6 -10.58V10.18M146.2 -10.58V10.03M148.8 -9.88V9.67M151.4 -9.85V9.58M154.0 -9.10V9.26M156.6 -9.07V9.05M159.2 -8.35V8.73M161.8 -8.26V8.22M164.4 -7.51V8.16M167.0 -7.47V7.66M169.6 -7.08V7.58M172.2 -7.06V7.09M174.8 -6.63V6.72M177.4 -6.60V6.51M180.0 -6.21V6.13M182.6 -6.12V5.92M185.2 -5.76V5.55M187.8 -5.63V5.34M190.4 -5.30V4.99M193.0 -4.90V4.90M195.6 -4.83V4.64M198.2 -4.42V4.59M200.8 -4.40V4.33M203.4 -4.00V4.28M206.0 -3.89V3.99M208.6 -3.66V3.94M211.2 -3.66V3.65M213.8 -3.46V3.60M216.4 -3.46V3.28M219.0 -3.26V3.28M221.6 -3.17V3.06M224.2 -3.04V3.07M226.8 -2.93V2.94M229.4 -2.81V2.93M232.0 -2.74V2.80M234.6 -2.69V2.77M237.2 -2.61V2.64M239.8 -2.60V2.60M242.4 -2.51V2.48" stroke="#f5ddbb" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">50%</text>
+</g></g>
+</svg>

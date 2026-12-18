@@ -1,0 +1,502 @@
+{
+  "revision": 4,
+  "mechanisms": [
+    {
+      "family": "strings",
+      "mechanism": "分别标定钢弦、尼龙弦与短弦长。算双向横振、[品丝碰撞](https://www.dafx.de/paper-archive/details/VW3ckMHQUdwpOen-KsadwA)和琴桥到琴体的传能。",
+      "test": "改变拨弦点和压弦深度，测脱弦力、泛音和打品。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "分别建[琵琶琴码](https://www.jac.ac.cn/cn/article/pdf/preview/10.15949/j.cnki.0371-0025.1995.01.008.pdf)与高品、中阮圆形音箱、曼陀林成对复弦。保留各弦余振。",
+      "test": "推弦测音高变化，轮指测连击，复弦测拍频。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "钢弦运动改变[拾音器磁通](https://scholarship.rollins.edu/stud_fac/14/)，经线圈和负载电路输出电压。贝斯另测长弦与粗弦损耗。",
+      "test": "保持拨弦动作，切换拾音位置，比较频谱凹口。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "[古琴](https://pubmed.ncbi.nlm.nih.gov/17225431/)建无品按滑与摩擦，[古筝](https://bioresources.cnr.ncsu.edu/resources/acoustics-of-the-guzheng-chinese-plucked-zither/)建活动琴码两侧张力，[竖琴](https://pubmed.ncbi.nlm.nih.gov/23556609/)多弦共用音板。",
+      "test": "测走手音、按颤音程，以及未拨弦的感应振动。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "由弓速、弓力和接触点求黏滑。分别建琴桥、音柱、面背板、持琴或尾柱支承。",
+      "test": "扫描弓力与弓速，用[桥力记录](https://zenodo.org/records/10946413)区分稳定起音、打滑与破音。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "弓毛在两弦之间换向接触。前三者建[膜与琴筒](https://doi.org/10.1121/2.0000947)耦合，板胡改用木质振板。",
+      "test": "换弦测起音时间，改变膜张力或板厚测共振峰。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "分别建击弦机、脱进与回槌。由毡槌压缩激励[弦组和音板](https://juliettechabassier.perso.math.cnrs.fr/public/focus/2023/piano/)，踏板联动制音器。",
+      "test": "慢按允许失击。快复奏测槌速，半踏测衰减。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "大键琴由顶杆带动[拨子](https://pubmed.ncbi.nlm.nih.gov/28372146/)脱弦。击弦古钢琴由[金属触头](https://pubmed.ncbi.nlm.nih.gov/34717478/)击弦并持续限定弦长。",
+      "test": "测拨子脱弦时刻及按键后继续加压引起的音高变化。"
+    },
+    {
+      "family": "strings",
+      "mechanism": "两支弹性琴竹分别撞击[跨码弦列](https://bioresources.cnr.ncsu.edu/resources/the-yangqin-acoustical-study-of-a-chinese-dulcimer/)，同音弦组通过琴码与音板交换能量。",
+      "test": "交换琴竹软硬面，测反弹、起音频谱和同音拍频。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "沿[开口钢杆](https://www.mdpi.com/2076-3417/12/12/6275)求弯曲与扭转，加入吊线、击棒回弹和手指接触，再求空气辐射。",
+      "test": "换边敲击、触碰制音，测分音强度与衰减时间。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "管钟建悬挂管壁。编钟按非圆截面与壁厚求[成对振型](https://pubmed.ncbi.nlm.nih.gov/14514215/)，由击点决定各自强弱。",
+      "test": "测管钟分音。敲同一枚双音钟的正鼓与侧鼓，比较主峰。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "木条建顺纹和横纹刚度，金属条建截面与支点。按实物配[共鸣管](https://pubmed.ncbi.nlm.nih.gov/34241141/)，颤音琴另建制音条与旋转叶片。",
+      "test": "换槌头、封管，测分音与延音。改变叶片转速测调制。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "用带中间支点的[弹性簧舌](https://pubmed.ncbi.nlm.nih.gov/22280717/)连接共鸣箱，指端压弯后脱离。",
+      "test": "改变外露长度，测反力和前三阶分音。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "木鱼建开缝空腔，响板建双壳碰撞，卡洪鼓建[前板与内部响弦](https://www.frontiersin.org/journals/ict/articles/10.3389/fict.2018.00016/full)。",
+      "test": "改变击点或闭合速度，测共鸣、连击与响弦起振。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "用[非线性薄壳](https://era.ed.ac.uk/items/61cd77c2-95c0-45fd-a8ea-0ca9b8e52d4c)描述大振幅下的能量转移。区分悬挂、双片碰撞及踏板夹持。",
+      "test": "轻重敲比较音高漂移与频带展宽，踩合测止音时间。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "[定音鼓](https://docs.lib.purdue.edu/dissertations/AAI8825522/)联算张紧鼓膜、锅体空气和踏板。手鼓加入杯形腔与手掌接触。",
+      "test": "测踏板行程与音程，比较中心和边缘击打。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "两张鼓膜经腔内空气传能。分别加入[响弦碰撞](https://pubmed.ncbi.nlm.nih.gov/22280714/)、鼓槌或踏槌、鼓圈和鼓身支承。",
+      "test": "切换响弦，轻压背膜，测起振门槛和两面能量传递。"
+    },
+    {
+      "family": "percussion",
+      "mechanism": "铃鼓耦合鼓膜与金属片碰撞。沙锤由[颗粒碰撞](https://www.ioa.org.uk/system/files/proceedings/jean-loup_florens_claude_cadoz_and_annie_luciani_a_maraca_modelisation_and_simulation_through_the_cordis-anima.pdf)激励外壳，保留颗粒运动。",
+      "test": "同幅往返后急停，测碰撞密度和停手后的尾声。"
+    },
+    {
+      "family": "air",
+      "mechanism": "[吹口射流](https://pubmed.ncbi.nlm.nih.gov/24993223/)与管内声压相互作用。横吹、端吹分别建吹口，排箫按单管独立定长。",
+      "test": "改变吹压、角度或管长，测起振与超吹门槛。"
+    },
+    {
+      "family": "air",
+      "mechanism": "在带音孔的管体上增加[膜孔和后出音孔](https://pubmed.ncbi.nlm.nih.gov/40391884/)。由内外压差驱动笛膜并反馈给管内空气。",
+      "test": "同一指法与吹压下，比较贴膜、改变膜张力和刚性封孔。"
+    },
+    {
+      "family": "air",
+      "mechanism": "固定风道把气流送至刃口。竖笛建指孔，管风琴先建[唇管](https://pmc.ncbi.nlm.nih.gov/articles/PMC10974865/)、风箱与按键气阀。",
+      "test": "测半孔和过吹，比较单管与多管同时起音时的风压。"
+    },
+    {
+      "family": "air",
+      "mechanism": "以[腔内空气](https://pub.dega-akustik.de/ISMA2019/data/articles/000010.pdf)的可压缩性和开孔空气惯性为主，保留吹口反馈和漏气。",
+      "test": "改变开孔组合，比较起振压力和共振频率。"
+    },
+    {
+      "family": "air",
+      "mechanism": "由口压和唇力改变单簧片开口，气流反馈至[近圆柱或圆锥管](https://phys.unsw.edu.au/music/woodwind.html)，计入键孔泄漏。",
+      "test": "改变唇力与换音区按键状态，测起振、闭簧和超吹音程。"
+    },
+    {
+      "family": "air",
+      "mechanism": "双簧片受压开合。按实物建管径、弯管与喇叭口，区分[唢呐的锥管与管子的直管](https://www.bccma.net/instruments/suona/)。",
+      "test": "相同簧片条件下改变管形，测阻抗峰与吹压响应。"
+    },
+    {
+      "family": "air",
+      "mechanism": "[双唇振动](https://phys.unsw.edu.au/jw/brassacoustics.html)驱动号嘴内气流，管内压力反馈至双唇。活塞或转阀切换支管，长号滑管连续变长。",
+      "test": "固定阀位改变唇张力，测跳音。连续拉管测滑音曲线。"
+    },
+    {
+      "family": "air",
+      "mechanism": "[自由簧与音管](https://doi.org/10.15949/j.cnki.0371-0025.2016.05.011)双向耦合。笙的多管共用气室，葫芦丝分别建主管、指孔和副管。",
+      "test": "开闭音孔与副管，测簧管同步和多管压降。"
+    },
+    {
+      "family": "air",
+      "mechanism": "分开建[自由簧](https://acoustics.org/pressroom/httpdocs/160th/cottingham.html)和供气路径。口琴分吹吸气道，手风琴建风箱与气阀，口风琴建按键阀。",
+      "test": "扫过正负压差或改变气阀开度，测起振、停振和漏气。"
+    }
+  ],
+  "types": {
+    "steel_guitar": {
+      "name": "钢弦木吉他",
+      "group": 0,
+      "batch": 1
+    },
+    "triangle": {
+      "name": "三角铁",
+      "group": 9,
+      "batch": 1
+    },
+    "cello": {
+      "name": "大提琴",
+      "group": 4,
+      "batch": 1
+    },
+    "violin": {
+      "name": "小提琴",
+      "group": 4,
+      "batch": 1
+    },
+    "grand_piano": {
+      "name": "三角钢琴",
+      "group": 6,
+      "batch": 1
+    },
+    "flute": {
+      "name": "长笛",
+      "group": 18,
+      "batch": 1
+    },
+    "dizi": {
+      "name": "竹笛",
+      "group": 19,
+      "batch": 1
+    },
+    "classical_guitar": {
+      "name": "古典吉他",
+      "group": 0,
+      "batch": 2
+    },
+    "electric_guitar": {
+      "name": "电吉他",
+      "group": 2,
+      "batch": 2
+    },
+    "pipa": {
+      "name": "琵琶",
+      "group": 1,
+      "batch": 2
+    },
+    "guzheng": {
+      "name": "古筝",
+      "group": 3,
+      "batch": 2
+    },
+    "erhu": {
+      "name": "二胡",
+      "group": 5,
+      "batch": 2
+    },
+    "yangqin": {
+      "name": "扬琴",
+      "group": 8,
+      "batch": 2
+    },
+    "marimba": {
+      "name": "马林巴琴",
+      "group": 11,
+      "batch": 2
+    },
+    "gong": {
+      "name": "大锣",
+      "group": 14,
+      "batch": 2
+    },
+    "snare": {
+      "name": "小军鼓",
+      "group": 16,
+      "batch": 2
+    },
+    "timpani": {
+      "name": "定音鼓",
+      "group": 15,
+      "batch": 2
+    },
+    "maracas": {
+      "name": "沙锤",
+      "group": 17,
+      "batch": 2
+    },
+    "ocarina": {
+      "name": "陶笛",
+      "group": 21,
+      "batch": 2
+    },
+    "clarinet": {
+      "name": "单簧管",
+      "group": 22,
+      "batch": 2
+    },
+    "oboe": {
+      "name": "双簧管",
+      "group": 23,
+      "batch": 2
+    },
+    "trumpet": {
+      "name": "小号",
+      "group": 24,
+      "batch": 2
+    },
+    "trombone": {
+      "name": "长号",
+      "group": 24,
+      "batch": 2
+    },
+    "sheng": {
+      "name": "笙",
+      "group": 25,
+      "batch": 2
+    },
+    "ukulele": {
+      "name": "尤克里里",
+      "group": 0,
+      "batch": 3
+    },
+    "zhongruan": {
+      "name": "中阮",
+      "group": 1,
+      "batch": 3
+    },
+    "mandolin": {
+      "name": "曼陀林",
+      "group": 1,
+      "batch": 3
+    },
+    "electric_bass": {
+      "name": "电贝斯",
+      "group": 2,
+      "batch": 3
+    },
+    "guqin": {
+      "name": "古琴",
+      "group": 3,
+      "batch": 3
+    },
+    "harp": {
+      "name": "竖琴",
+      "group": 3,
+      "batch": 3
+    },
+    "viola": {
+      "name": "中提琴",
+      "group": 4,
+      "batch": 3
+    },
+    "double_bass": {
+      "name": "低音提琴",
+      "group": 4,
+      "batch": 3
+    },
+    "zhonghu": {
+      "name": "中胡",
+      "group": 5,
+      "batch": 3
+    },
+    "gaohu": {
+      "name": "高胡",
+      "group": 5,
+      "batch": 3
+    },
+    "banhu": {
+      "name": "板胡",
+      "group": 5,
+      "batch": 3
+    },
+    "upright_piano": {
+      "name": "立式钢琴",
+      "group": 6,
+      "batch": 3
+    },
+    "harpsichord": {
+      "name": "大键琴",
+      "group": 7,
+      "batch": 3
+    },
+    "clavichord": {
+      "name": "击弦古钢琴",
+      "group": 7,
+      "batch": 3
+    },
+    "tubular_bell": {
+      "name": "管钟",
+      "group": 10,
+      "batch": 3
+    },
+    "bianzhong": {
+      "name": "编钟",
+      "group": 10,
+      "batch": 3
+    },
+    "xylophone": {
+      "name": "木琴",
+      "group": 11,
+      "batch": 3
+    },
+    "glockenspiel": {
+      "name": "钟琴",
+      "group": 11,
+      "batch": 3
+    },
+    "vibraphone": {
+      "name": "颤音琴",
+      "group": 11,
+      "batch": 3
+    },
+    "kalimba": {
+      "name": "卡林巴琴",
+      "group": 12,
+      "batch": 3
+    },
+    "muyu": {
+      "name": "木鱼",
+      "group": 13,
+      "batch": 3
+    },
+    "castanets": {
+      "name": "响板",
+      "group": 13,
+      "batch": 3
+    },
+    "cajon": {
+      "name": "卡洪鼓",
+      "group": 13,
+      "batch": 3
+    },
+    "small_gong": {
+      "name": "小锣",
+      "group": 14,
+      "batch": 3
+    },
+    "suspended_cymbal": {
+      "name": "吊镲",
+      "group": 14,
+      "batch": 3
+    },
+    "clash_cymbals": {
+      "name": "对镲",
+      "group": 14,
+      "batch": 3
+    },
+    "hi_hat": {
+      "name": "踩镲",
+      "group": 14,
+      "batch": 3
+    },
+    "djembe": {
+      "name": "非洲手鼓",
+      "group": 15,
+      "batch": 3
+    },
+    "bass_drum": {
+      "name": "低音大鼓",
+      "group": 16,
+      "batch": 3
+    },
+    "tom_tom": {
+      "name": "通鼓",
+      "group": 16,
+      "batch": 3
+    },
+    "tanggu": {
+      "name": "堂鼓",
+      "group": 16,
+      "batch": 3
+    },
+    "tambourine": {
+      "name": "铃鼓",
+      "group": 17,
+      "batch": 3
+    },
+    "piccolo": {
+      "name": "短笛",
+      "group": 18,
+      "batch": 3
+    },
+    "xiao": {
+      "name": "洞箫",
+      "group": 18,
+      "batch": 3
+    },
+    "panpipes": {
+      "name": "排箫",
+      "group": 18,
+      "batch": 3
+    },
+    "recorder": {
+      "name": "竖笛",
+      "group": 20,
+      "batch": 3
+    },
+    "pipe_organ": {
+      "name": "管风琴",
+      "group": 20,
+      "batch": 3
+    },
+    "saxophone": {
+      "name": "萨克斯管",
+      "group": 22,
+      "batch": 3
+    },
+    "cor_anglais": {
+      "name": "英国管",
+      "group": 23,
+      "batch": 3
+    },
+    "bassoon": {
+      "name": "巴松管",
+      "group": 23,
+      "batch": 3
+    },
+    "suona": {
+      "name": "唢呐",
+      "group": 23,
+      "batch": 3
+    },
+    "guanzi": {
+      "name": "管子",
+      "group": 23,
+      "batch": 3
+    },
+    "horn": {
+      "name": "圆号",
+      "group": 24,
+      "batch": 3
+    },
+    "tuba": {
+      "name": "大号",
+      "group": 24,
+      "batch": 3
+    },
+    "hulusi": {
+      "name": "葫芦丝",
+      "group": 25,
+      "batch": 3
+    },
+    "harmonica": {
+      "name": "口琴",
+      "group": 26,
+      "batch": 3
+    },
+    "accordion": {
+      "name": "手风琴",
+      "group": 26,
+      "batch": 3
+    },
+    "melodica": {
+      "name": "口风琴",
+      "group": 26,
+      "batch": 3
+    }
+  }
+}

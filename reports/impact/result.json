@@ -1,0 +1,59 @@
+{
+  "id": "impact.triangle",
+  "controls": {
+    "strike": {
+      "speed": 0.9,
+      "position": 0.17,
+      "length": 0.18
+    },
+    "soft": {
+      "speed": 0.45,
+      "position": 0.17,
+      "length": 0.18
+    },
+    "miss": {
+      "speed": 0.9,
+      "position": 0.17,
+      "length": 0.18,
+      "miss": true
+    }
+  },
+  "traces": {
+    "strike": {
+      "peak_force_N": 505.70886175763826,
+      "energy_ratio": 1.0000041654179979
+    },
+    "soft": {
+      "peak_force_N": 253.01775144987235,
+      "energy_ratio": 1.000004412361532
+    },
+    "miss": {
+      "peak_force_N": 0.0
+    }
+  },
+  "passed": true,
+  "measurements": {
+    "strike": {
+      "peak": 0.31000629268121266,
+      "tracked_hz": 921.7947176315699,
+      "strongest_hz": 2156.644471431459,
+      "rms_dbfs": -23.673212182746628,
+      "late_dbfs": -39.44136041966053,
+      "centroid_hz": 2849.631523331219,
+      "decay_db": 15.768148236913905
+    },
+    "soft": {
+      "peak": 0.14800209512375392,
+      "tracked_hz": 921.7947176315681,
+      "strongest_hz": 2156.644470569109,
+      "rms_dbfs": -29.503889784870495,
+      "late_dbfs": -45.19240690106814,
+      "centroid_hz": 2749.430954903675,
+      "decay_db": 15.688517116197644
+    },
+    "miss": {
+      "peak": 0.0,
+      "silence": true
+    }
+  }
+}

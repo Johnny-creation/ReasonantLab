@@ -1,0 +1,43 @@
+{
+  "id": "guqin",
+  "name_zh": "古琴",
+  "family": "拨弦与击弦",
+  "path": "instruments/guqin/guqin.usdz",
+  "bytes": 5019489,
+  "sha256": "c066adacf21d5b1dd7fa73a92bd197d6bc50f0c2f287ebb49014366027115d09",
+  "input": "tool",
+  "engine": "strings7",
+  "mechanism_zh": "拨指 · 七弦 · 走手与漆面 · 岳山和槽腹",
+  "controls": [
+    "pick_x_m",
+    "pick_y_m",
+    "pick_z_m",
+    "pick_radius_m",
+    "left_x_m",
+    "left_y_m",
+    "press_N",
+    "side_N",
+    "mute_N"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 96,
+  "collision_prims": 82,
+  "rigid_body_prims": 0,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Strings",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "龙池与凤沼仍按等效孔颈分流，分腔与纳音结构需同琴测量。没有独立实录文件。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "拨头非线性接触候选未采纳，保留线性接触。新增可选柔顺夹持器",
+    "reference": "Xavier Serra · Guqin-3 · qin.mp3 · 未知 · 97.56 Hz",
+    "reference_url": "https://freesound.org/people/xserra/sounds/161906/",
+    "reference_sha256": "6fc95e40b66ec4a30ce14e012f3f57968311eff98c4524caaaa426a44483e201",
+    "candidate_selected": false,
+    "js48_selected": 0.5207814314842881,
+    "js48_interactive": 0.5277147132407585
+  }
+}

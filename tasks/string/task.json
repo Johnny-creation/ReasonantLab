@@ -1,0 +1,10 @@
+{
+  "id": "string.tension",
+  "action": "Apply a force to a string and vary its tension.",
+  "conditions": {
+    "pluck": {"tension":82.0, "force":0.75, "position":0.22},
+    "retune": {"tension":118.0, "force":0.75, "position":0.22},
+    "release": {"tension":82.0, "force":0.0, "position":0.22}
+  },
+  "relative_ratio_tolerance": 0.005
+}

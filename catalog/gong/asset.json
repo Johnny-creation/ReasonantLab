@@ -1,0 +1,42 @@
+{
+  "id": "gong",
+  "name_zh": "大锣",
+  "family": "鼓与打击",
+  "path": "instruments/gong/gong.usdz",
+  "bytes": 2942951,
+  "sha256": "e2ad82a3b8f2e1791f709f12077dbcfb6ccb0daa42fb5c3cdc1caea3a2dc480c",
+  "input": "tool",
+  "engine": "drums",
+  "mechanism_zh": "锣槌 · 平面锣心 · 锥形锣肩",
+  "controls": [
+    "left_dx_m",
+    "left_dy_m",
+    "left_drop_m",
+    "right_dx_m",
+    "right_dy_m",
+    "right_drop_m",
+    "lever",
+    "mute"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 18,
+  "collision_prims": 13,
+  "rigid_body_prims": 0,
+  "texture_files": 8,
+  "driver": "Voice",
+  "group": "Impact",
+  "input_shape": "N x 2 x 3, local metres",
+  "limitation_zh": "锣径和转肩轮廓不详，主峰偏高",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "三轴握持、锣面非线性弯拉接触",
+    "reference": "CTIS · 【低音大锣】筒音 自然衰减 力度中强  第一遍.wav · 中强",
+    "reference_url": "https://huggingface.co/datasets/ccmusic-database/CTIS",
+    "reference_sha256": "0f585f3171e761b54afb5dadf32b5a5c3ebefe5e04fe7276fe58adce7d99e76e",
+    "candidate_selected": false,
+    "js48_selected": 0.7530150919629611,
+    "js48_interactive": 0.7579183778974361
+  }
+}

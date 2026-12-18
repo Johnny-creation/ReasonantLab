@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" width="360" height="112" role="img">
+<title>Damping · A · 0.75×</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 112V12Q0 0 12 0H348Q360 0 360 12V112Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20" y="37" class="heading" fill="#fff6e8" font-size="22" font-weight="600">Damping</text>
+<g transform="translate(0 80)">
+<circle cx="37" r="17.5" fill="#f5bf80"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5bf80" font-size="16" text-anchor="middle" font-weight="600">A</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.00V-0.00M91.6 -17.32V19.60M94.2 -19.78V21.00M96.8 -16.61V15.78M99.4 -17.25V17.33M102.0 -13.31V16.87M104.6 -14.59V14.27M107.2 -14.42V12.22M109.8 -10.91V15.74M112.4 -13.82V12.91M115.0 -12.96V11.48M117.6 -12.56V13.14M120.2 -11.55V14.09M122.8 -12.01V10.51M125.4 -12.94V12.94M128.0 -11.58V11.35M130.6 -10.89V10.11M133.2 -11.78V10.32M135.8 -11.16V10.62M138.4 -10.27V9.38M141.0 -10.31V9.84M143.6 -9.97V9.71M146.2 -10.02V8.91M148.8 -8.93V9.44M151.4 -8.72V9.64M154.0 -9.30V7.15M156.6 -8.29V8.05M159.2 -7.13V9.08M161.8 -8.61V7.73M164.4 -8.25V6.21M167.0 -6.44V7.97M169.6 -6.60V8.06M172.2 -7.11V5.58M174.8 -7.18V6.72M177.4 -5.84V7.26M180.0 -6.05V5.89M182.6 -6.29V5.49M185.2 -5.01V6.21M187.8 -5.05V5.78M190.4 -5.89V4.22M193.0 -5.10V5.34M195.6 -4.36V5.00M198.2 -4.71V4.30M200.8 -4.80V3.95M203.4 -3.78V4.63M206.0 -3.60V3.90M208.6 -3.76V3.21M211.2 -3.73V3.38M213.8 -3.29V3.40M216.4 -3.19V3.34M219.0 -3.28V2.98M221.6 -3.27V3.08M224.2 -2.77V2.72M226.8 -3.05V3.05M229.4 -2.87V2.46M232.0 -2.93V2.67M234.6 -2.42V2.61M237.2 -2.98V3.06M239.8 -2.83V2.43M242.4 -2.83V2.68" stroke="#f5bf80" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">0.75×</text>
+</g></g>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "title": "Archive for the acoustical documentation of classical Spanish guitars, flamenco guitars and romantic guitars from private and public collections – bridge mobility",
+  "creator": "Robert Mores",
+  "year": 2021,
+  "archive": "https://zenodo.org/records/4604577",
+  "doi": "https://doi.org/10.5281/zenodo.4604577",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Selected hammer and accelerometer channels, calibrated SI units, applied cosine roll-off and spectral derivative, subsampled complex mobility at 2 Hz spacing. Used above measurements for mechanical parameter fitting.",
+  "files_sha256": {
+    "qualified_selected_impulses.mat": "8a016fab0b3f086a49b2e740c2588fc61938fd09251aab5314413ea4bab72fb6",
+    "Method.pdf": "47736613324a5b1e04a08cd7da7eb825d2b98df4d22d136297f8c53841b060e0",
+    "List_of_guitars_description.pdf": "9954c24609d00038f7b7a565cab2362cbe71f4625b6a01fed55beedca8a5be12",
+    "List_of_guitars_physical_measures.pdf": "396e6752be5dc52d1711a77e48db3a65371bc0ddc9182e1caed10d0c164e8968",
+    "batch_extract_bridge_mobility_archive.m": "6c5af72419eafa0f925a3a35fcb07b63ef7ac2109dc9cf3d62a5fde3a6ecd991",
+    "create_fig_archive.m": "d1da8f44736bb322e62a57f93eb82c4642f6a687816d4830f84ca797cd3a9673"
+  },
+  "raw_shape": [
+    65,
+    144000,
+    6
+  ],
+  "missing": [
+    7,
+    30
+  ],
+  "development": [
+    5,
+    6,
+    8,
+    9,
+    10,
+    27,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "held_out": [
+    46,
+    48,
+    49,
+    50,
+    63
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" width="360" height="112" role="img">
+<title>Pluck point · A · 12%</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 112V12Q0 0 12 0H348Q360 0 360 12V112Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20" y="37" class="heading" fill="#fff6e8" font-size="22" font-weight="600">Pluck point</text>
+<g transform="translate(0 80)">
+<circle cx="37" r="17.5" fill="#f5bf80"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5bf80" font-size="16" text-anchor="middle" font-weight="600">A</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.03V0.02M91.6 -0.02V0.02M94.2 -15.69V15.11M96.8 -12.17V15.31M99.4 -7.23V12.83M102.0 -5.77V11.39M104.6 -5.25V10.00M107.2 -5.26V9.24M109.8 -5.21V8.60M112.4 -5.04V7.97M115.0 -4.72V7.38M117.6 -4.37V6.77M120.2 -3.97V6.24M122.8 -3.94V5.69M125.4 -4.05V5.26M128.0 -4.13V4.76M130.6 -4.20V4.34M133.2 -4.21V3.95M135.8 -4.22V3.53M138.4 -4.22V3.21M141.0 -4.20V2.98M143.6 -4.07V2.83M146.2 -4.01V2.64M148.8 -3.98V2.63M151.4 -3.87V2.57M154.0 -3.70V2.47M156.6 -3.57V2.34M159.2 -3.48V2.17M161.8 -3.38V2.07M164.4 -3.25V1.99M167.0 -3.08V1.95M169.6 -2.89V1.88M172.2 -2.72V1.79M174.8 -2.61V1.71M177.4 -2.47V1.63M180.0 -2.35V1.54M182.6 -2.21V1.46M185.2 -2.07V1.42M187.8 -1.91V1.37M190.4 -1.76V1.32M193.0 -1.63V1.27M195.6 -1.49V1.23M198.2 -1.36V1.19M200.8 -1.26V1.17M203.4 -1.17V1.17M206.0 -1.06V1.18M208.6 -0.96V1.18M211.2 -0.89V1.17M213.8 -0.87V1.15M216.4 -0.85V1.12M219.0 -0.82V1.09M221.6 -0.79V1.07M224.2 -0.76V1.04M226.8 -0.74V1.00M229.4 -0.73V0.96M232.0 -0.70V0.93M234.6 -0.67V0.89M237.2 -0.64V0.86M239.8 -0.62V0.82M242.4 -0.59V0.79" stroke="#f5bf80" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">12%</text>
+</g></g>
+</svg>

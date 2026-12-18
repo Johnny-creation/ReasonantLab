@@ -1,0 +1,290 @@
+{
+  "violin": {
+    "runs": {
+      "reference": {
+        "total": 291,
+        "audible": 291,
+        "bow": 291,
+        "stop": 291,
+        "both": 291,
+        "pitch_confident": 279,
+        "pitch50": 252,
+        "pitch25": 237,
+        "peak50": 184,
+        "pitch_med_c": 8.708400140584603,
+        "pitch90_c": 1171.299361997998,
+        "relative_stiffness": 1.0,
+        "elastic_pad": null,
+        "rms": 0.06269633769989014,
+        "peak": 0.6256917715072632,
+        "audio_sha": "c18380d95d53f86b91f1569a50645715ef5e7caf25f39f0a8ce8dc84e55ceef6"
+      },
+      "medium": {
+        "total": 291,
+        "audible": 291,
+        "bow": 291,
+        "stop": 291,
+        "both": 291,
+        "pitch_confident": 288,
+        "pitch50": 262,
+        "pitch25": 236,
+        "peak50": 171,
+        "pitch_med_c": 13.070056054104278,
+        "pitch90_c": 46.27201282918302,
+        "relative_stiffness": 0.7,
+        "elastic_pad": null,
+        "rms": 0.05836516246199608,
+        "peak": 0.5354136824607849,
+        "audio_sha": "38625f03757403412625d796ed0bdd24bff0f5ca952345cccdbafa9c05b96701"
+      },
+      "stiff": {
+        "total": 291,
+        "audible": 291,
+        "bow": 291,
+        "stop": 291,
+        "both": 291,
+        "pitch_confident": 288,
+        "pitch50": 261,
+        "pitch25": 233,
+        "peak50": 169,
+        "pitch_med_c": 14.23896265366745,
+        "pitch90_c": 1157.4869493799558,
+        "relative_stiffness": 0.85,
+        "elastic_pad": null,
+        "rms": 0.06075673550367355,
+        "peak": 0.5991234183311462,
+        "audio_sha": "156abae19cc65a8cfc170a4f84df78ca04595005e2bf6b2c46e546e139370eaa"
+      },
+      "selected": {
+        "total": 291,
+        "audible": 291,
+        "bow": 291,
+        "stop": 291,
+        "both": 291,
+        "pitch_confident": 288,
+        "pitch50": 263,
+        "pitch25": 239,
+        "peak50": 180,
+        "pitch_med_c": 12.464473099434418,
+        "pitch90_c": 44.27823990588999,
+        "relative_stiffness": 0.7,
+        "elastic_pad": [
+          60000.0,
+          2.0
+        ],
+        "rms": 0.05946546420454979,
+        "peak": 0.5621164441108704,
+        "audio_sha": "2f7231ceef628cbe7cbf546f5ecc5c2772fd28c8a7deb3ac63d65f0532d00c93"
+      }
+    },
+    "paired": {
+      "gained": 27,
+      "lost": 16,
+      "bow_stop_and_pitch": 263
+    },
+    "rigid_shell_frames": 4,
+    "unchanged_bow": true,
+    "withdrawn_peak": 0.0,
+    "withdrawn_samples": 9312000,
+    "sample_seconds": 1.5,
+    "intervention_rms": {
+      "nominal": 0.07339003682136536,
+      "lift_both": 0.0,
+      "lift_bow": 0.05082136392593384,
+      "lift_fingers": 0.06494450569152832,
+      "zero_bow_load": 0.05082136392593384
+    }
+  },
+  "viola": {
+    "runs": {
+      "reference": {
+        "total": 186,
+        "audible": 186,
+        "bow": 186,
+        "stop": 172,
+        "both": 172,
+        "pitch_confident": 177,
+        "pitch50": 133,
+        "pitch25": 132,
+        "peak50": 75,
+        "pitch_med_c": 7.823234707448339,
+        "pitch90_c": 1904.2295754411607,
+        "relative_stiffness": 1.0,
+        "elastic_pad": null,
+        "rms": 0.035049378871917725,
+        "peak": 0.49406924843788147,
+        "audio_sha": "160f280adf65b0bf72468bbe9e7c6fbb6e17286daded0ba1430f67787fcb4600"
+      },
+      "medium": {
+        "total": 186,
+        "audible": 186,
+        "bow": 186,
+        "stop": 172,
+        "both": 172,
+        "pitch_confident": 183,
+        "pitch50": 138,
+        "pitch25": 135,
+        "peak50": 61,
+        "pitch_med_c": 10.47543892466332,
+        "pitch90_c": 1894.548851342261,
+        "relative_stiffness": 0.7,
+        "elastic_pad": null,
+        "rms": 0.03327392041683197,
+        "peak": 0.4920293390750885,
+        "audio_sha": "6a362e8fc91ec986237aa8de5f6529e2d3bbd1c406b55bd94956f311b318646f"
+      },
+      "stiff": {
+        "total": 186,
+        "audible": 186,
+        "bow": 186,
+        "stop": 172,
+        "both": 172,
+        "pitch_confident": 177,
+        "pitch50": 132,
+        "pitch25": 128,
+        "peak50": 74,
+        "pitch_med_c": 12.449772964077782,
+        "pitch90_c": 1691.1321504650768,
+        "relative_stiffness": 1.0,
+        "elastic_pad": null,
+        "rms": 0.03409978002309799,
+        "peak": 0.5008885860443115,
+        "audio_sha": "835bd1eb84133c8dbd432933225adb662da43d5ecf898835dcafe75f573ba37a"
+      },
+      "selected": {
+        "total": 186,
+        "audible": 186,
+        "bow": 186,
+        "stop": 172,
+        "both": 172,
+        "pitch_confident": 183,
+        "pitch50": 140,
+        "pitch25": 136,
+        "peak50": 75,
+        "pitch_med_c": 9.421470720313309,
+        "pitch90_c": 1892.8520325378263,
+        "relative_stiffness": 0.66,
+        "elastic_pad": [
+          20000.0,
+          0.6
+        ],
+        "rms": 0.0355500802397728,
+        "peak": 0.49564993381500244,
+        "audio_sha": "80f5a35560a6d65e31543a163b38f8b7c62ca89986da0e952cfd5bc2d05642c8"
+      }
+    },
+    "paired": {
+      "gained": 19,
+      "lost": 12,
+      "bow_stop_and_pitch": 138
+    },
+    "rigid_shell_frames": 8,
+    "unchanged_bow": true,
+    "withdrawn_peak": 0.0,
+    "withdrawn_samples": 9312000,
+    "sample_seconds": 1.5,
+    "intervention_rms": {
+      "nominal": 0.057054370641708374,
+      "lift_both": 0.0,
+      "lift_bow": 0.023955948650836945,
+      "lift_fingers": 0.02954157441854477,
+      "zero_bow_load": 0.023955948650836945
+    }
+  },
+  "cello": {
+    "runs": {
+      "reference": {
+        "total": 298,
+        "audible": 298,
+        "bow": 298,
+        "stop": 294,
+        "both": 294,
+        "pitch_confident": 275,
+        "pitch50": 183,
+        "pitch25": 175,
+        "peak50": 198,
+        "pitch_med_c": 10.261581644525082,
+        "pitch90_c": 1895.2523220281062,
+        "relative_stiffness": 1.0,
+        "elastic_pad": null,
+        "rms": 0.0537087619304657,
+        "peak": 0.5583605766296387,
+        "audio_sha": "01420db8653eee15507b24cd9b3276eda9db1bff3c67aeabe3a9e1cb9a5b09c4"
+      },
+      "medium": {
+        "total": 298,
+        "audible": 298,
+        "bow": 298,
+        "stop": 294,
+        "both": 294,
+        "pitch_confident": 291,
+        "pitch50": 225,
+        "pitch25": 214,
+        "peak50": 192,
+        "pitch_med_c": 9.082494840829273,
+        "pitch90_c": 1210.5771115309237,
+        "relative_stiffness": 0.55,
+        "elastic_pad": null,
+        "rms": 0.04005768522620201,
+        "peak": 0.36728838086128235,
+        "audio_sha": "8b983e45035c0b0615307dd2e11333307cd718ac17d78e5f3d2148cb95337a44"
+      },
+      "stiff": {
+        "total": 298,
+        "audible": 298,
+        "bow": 298,
+        "stop": 294,
+        "both": 294,
+        "pitch_confident": 294,
+        "pitch50": 228,
+        "pitch25": 216,
+        "peak50": 202,
+        "pitch_med_c": 9.7925064654534,
+        "pitch90_c": 1210.9835196240253,
+        "relative_stiffness": 0.7,
+        "elastic_pad": null,
+        "rms": 0.04451610893011093,
+        "peak": 0.381227970123291,
+        "audio_sha": "a5ab376d0dcaddbab5fe59ea15ade58da3631ac1f306918ae79209da3ae59d7e"
+      },
+      "selected": {
+        "total": 298,
+        "audible": 298,
+        "bow": 298,
+        "stop": 294,
+        "both": 294,
+        "pitch_confident": 294,
+        "pitch50": 229,
+        "pitch25": 215,
+        "peak50": 203,
+        "pitch_med_c": 8.662344563390711,
+        "pitch90_c": 1218.6706961264663,
+        "relative_stiffness": 0.65,
+        "elastic_pad": [
+          20000.0,
+          2.0
+        ],
+        "rms": 0.049678098410367966,
+        "peak": 0.36746329069137573,
+        "audio_sha": "3db8a58f829e77fbfa606e8756ac6003ef87ba607193d9e41bc24bbaeae1693b"
+      }
+    },
+    "paired": {
+      "gained": 67,
+      "lost": 21,
+      "bow_stop_and_pitch": 229
+    },
+    "rigid_shell_frames": 85,
+    "unchanged_bow": true,
+    "withdrawn_peak": 0.0,
+    "withdrawn_samples": 9312000,
+    "sample_seconds": 1.5,
+    "intervention_rms": {
+      "nominal": 0.08678045123815536,
+      "lift_both": 0.0,
+      "lift_bow": 0.008314023725688457,
+      "lift_fingers": 0.06494991481304169,
+      "zero_bow_load": 0.008314023725688457
+    }
+  }
+}

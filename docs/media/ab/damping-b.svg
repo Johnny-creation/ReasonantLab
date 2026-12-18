@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70" role="img">
+<title>Damping · B · 3.00×</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 0H360V58Q360 70 348 70H12Q0 70 0 58Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+
+<g transform="translate(0 31)">
+<circle cx="37" r="17.5" fill="#f5ddbb"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5ddbb" font-size="16" text-anchor="middle" font-weight="600">B</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.00V-0.00M91.6 -17.11V18.87M94.2 -15.83V17.90M96.8 -12.87V10.81M99.4 -11.69V11.95M102.0 -8.31V10.34M104.6 -8.45V8.06M107.2 -7.31V6.71M109.8 -5.82V8.10M112.4 -5.76V5.72M115.0 -5.67V4.80M117.6 -4.84V4.98M120.2 -3.93V5.00M122.8 -3.72V3.38M125.4 -3.98V3.45M128.0 -3.01V3.05M130.6 -2.71V2.97M133.2 -2.68V2.34M135.8 -2.65V2.14M138.4 -1.89V2.07M141.0 -1.90V1.83M143.6 -1.78V1.68M146.2 -1.70V1.37M148.8 -1.21V1.36M151.4 -1.28V1.26M154.0 -1.11V0.88M156.6 -0.93V0.96M159.2 -0.71V0.89M161.8 -0.78V0.73M164.4 -0.69V0.60M167.0 -0.57V0.68M169.6 -0.51V0.58M172.2 -0.51V0.44M174.8 -0.45V0.41M177.4 -0.33V0.46M180.0 -0.34V0.34M182.6 -0.35V0.28M185.2 -0.28V0.30M187.8 -0.22V0.28M190.4 -0.24V0.20M193.0 -0.20V0.20M195.6 -0.19V0.19M198.2 -0.15V0.18M200.8 -0.16V0.12M203.4 -0.13V0.14M206.0 -0.10V0.12M208.6 -0.10V0.09M211.2 -0.10V0.08M213.8 -0.08V0.09M216.4 -0.07V0.08M219.0 -0.08V0.06M221.6 -0.07V0.06M224.2 -0.05V0.06M226.8 -0.05V0.05M229.4 -0.05V0.04M232.0 -0.04V0.04M234.6 -0.03V0.04M237.2 -0.04V0.04M239.8 -0.03V0.03M242.4 -0.03V0.03" stroke="#f5ddbb" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">3.00×</text>
+</g></g>
+</svg>

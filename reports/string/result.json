@@ -1,0 +1,60 @@
+{
+  "id": "string.tension",
+  "controls": {
+    "pluck": {
+      "tension": 82.0,
+      "force": 0.75,
+      "position": 0.22
+    },
+    "retune": {
+      "tension": 118.0,
+      "force": 0.75,
+      "position": 0.22
+    },
+    "release": {
+      "tension": 82.0,
+      "force": 0.0,
+      "position": 0.22
+    }
+  },
+  "traces": {
+    "pluck": {
+      "peak_force_N": 0.75
+    },
+    "retune": {
+      "peak_force_N": 0.75
+    },
+    "release": {
+      "peak_force_N": 0.0
+    }
+  },
+  "passed": true,
+  "measured_ratio": 1.201037581581373,
+  "ideal_ratio": 1.199593427059311,
+  "measurements": {
+    "pluck": {
+      "peak": 0.1229597353949024,
+      "tracked_hz": 291.46353743438505,
+      "strongest_hz": 583.4089569042901,
+      "rms_dbfs": -29.138534226473087,
+      "late_dbfs": -46.84028950161502,
+      "centroid_hz": 684.550422037625,
+      "decay_db": 17.70175527514193,
+      "h2_h1_db": 6.542245284064011
+    },
+    "retune": {
+      "peak": 0.09682922628560534,
+      "tracked_hz": 350.0586621193458,
+      "strongest_hz": 350.0586621193458,
+      "rms_dbfs": -34.07630224689715,
+      "late_dbfs": -51.968129272299386,
+      "centroid_hz": 830.7779850802623,
+      "decay_db": 17.891827025402236,
+      "h2_h1_db": -9.498228357792232
+    },
+    "release": {
+      "peak": 0.0,
+      "silence": true
+    }
+  }
+}

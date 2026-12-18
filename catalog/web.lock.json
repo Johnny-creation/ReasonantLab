@@ -1,0 +1,801 @@
+{
+  "schema": 1,
+  "files": {
+    "licenses/NOTICE.txt": {
+      "bytes": 2045,
+      "sha256": "176d450116098ace750445e6183b7d6dd158b3c1bf54b76d28b753c89eb85d1b"
+    },
+    "licenses/resonantlab/THREE-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    "licenses/runs/bowed/NOTICE.md": {
+      "bytes": 2448,
+      "sha256": "cac5f49b6a9a86cee96f7c6dedbf3124c64707d6c5a8ae987a878167564fd642"
+    },
+    "accordion/model.usdc": {
+      "bytes": 194863,
+      "sha256": "df0b5260e4aaf387976bcfe87af8c73cdc50bfd77b28febe5647552c5d5718cc"
+    },
+    "accordion/preview.bin": {
+      "bytes": 743344,
+      "sha256": "e6639da1fc98756ca6a868981eb91bab13b131c8c1c25e824d8e0bc770bd4a1d"
+    },
+    "accordion/arm.bin": {
+      "bytes": 746696,
+      "sha256": "6c58ac54d75fc0652c704fce92988e09b4eeed89af1806ddad84e1f5cff1e2a4"
+    },
+    "banhu/model.usdc": {
+      "bytes": 193018,
+      "sha256": "f609d0687103cd8176c81df70101f08de8c22c93a15ebddaaadcef8b57260e10"
+    },
+    "banhu/preview.bin": {
+      "bytes": 538564,
+      "sha256": "33cc90570ab7b510442d002130ef9216f485e5d03d4a058884b61a5325da7fc5"
+    },
+    "banhu/arm.bin": {
+      "bytes": 481328,
+      "sha256": "733347e94440bf56deaffc19a9c61ca6854aeec9210523dc6654b84accc43217"
+    },
+    "bass_drum/model.usdc": {
+      "bytes": 417741,
+      "sha256": "aa0b922de8020de52d302651d7d54eab02d11a87629dda1aac787c94e2996da7"
+    },
+    "bass_drum/preview.bin": {
+      "bytes": 1449164,
+      "sha256": "6c8700f39ff753f82fafd07f892332f3b1f50d424213e5fef0094df1cfe83458"
+    },
+    "bass_drum/arm.bin": {
+      "bytes": 1449692,
+      "sha256": "3125ee71523782d0e7a3794c7b9aede3de1a4254bd3ba9a5fc25ee5361c3fb0c"
+    },
+    "bassoon/model.usdc": {
+      "bytes": 2087250,
+      "sha256": "b98c729144b5af23e41b371f85e7b98650a3e97dd6326e9c3b0bb472cab67ba5"
+    },
+    "bassoon/preview.bin": {
+      "bytes": 4926704,
+      "sha256": "514c1c3a1b3562acf0e956db358bd8972dbffed6c72dc2df52b1b0dd865c8f94"
+    },
+    "bianzhong/model.usdc": {
+      "bytes": 667829,
+      "sha256": "788911431d5300f2403739bb33ca72516270ceb87708d85ecef608bc8f3cd82c"
+    },
+    "bianzhong/preview.bin": {
+      "bytes": 6449480,
+      "sha256": "9eb0495c599b23c78de39b53d5c932ce0ae08105a700a36dbf0f7b3b5816bfba"
+    },
+    "bianzhong/arm.bin": {
+      "bytes": 6426672,
+      "sha256": "8e3c5bf502b07cf6dd37c76eccd573327b8cb25a73da16bd333ac53f9972d86b"
+    },
+    "cajon/model.usdc": {
+      "bytes": 228192,
+      "sha256": "5a18e3ed7e388cf2dc6a383297a43dfdd43ed315e057e9924c35104b1eedc77b"
+    },
+    "cajon/preview.bin": {
+      "bytes": 723908,
+      "sha256": "25f70d08ff7152555f1dd50e3fe62329914d202a8d7415a47a1eada4e0668d8d"
+    },
+    "cajon/arm.bin": {
+      "bytes": 667752,
+      "sha256": "ba6950a76a8a3ffe53676f6ff0054d07e875c5373153ab18eb4a17a34ec6ebfc"
+    },
+    "castanets/model.usdc": {
+      "bytes": 76532,
+      "sha256": "bc317f1e36eff32161a1cd5015c0b6859a62628c4bbc3d036b2967da01444a46"
+    },
+    "castanets/preview.bin": {
+      "bytes": 1189564,
+      "sha256": "6cad1122100376dd3b1ab9c03329f7eb26dddbcde861dd524468b874309b9941"
+    },
+    "castanets/arm.bin": {
+      "bytes": 1190044,
+      "sha256": "fef88a0f4e6ab887a64bfa9db37430f11ff949f63f16983da3043fdafd70874f"
+    },
+    "cello/model.usdc": {
+      "bytes": 700191,
+      "sha256": "d0876bcc22558fed34543115118d5b8d321642483f20b25c1a2e0dbb695caaa5"
+    },
+    "cello/preview.bin": {
+      "bytes": 2063548,
+      "sha256": "078d970be9a95ee8adf0d69850791a3b21cf6876f532f3a1aadab9740aa13462"
+    },
+    "cello/arm.bin": {
+      "bytes": 2034148,
+      "sha256": "eb4b3d90e6eb45059582f3e225167fcf08a401c6a5a47e069f7823c065b5ef86"
+    },
+    "clarinet/model.usdc": {
+      "bytes": 1422222,
+      "sha256": "8fae6a25ba386dfa2f9e1859a148290779903cf1f7e386677eb16c3401f9da90"
+    },
+    "clarinet/preview.bin": {
+      "bytes": 2997724,
+      "sha256": "78200be118e31d76b867a8a3ce7b31aea675f4b187d053197a0766af762178d6"
+    },
+    "clash_cymbals/model.usdc": {
+      "bytes": 441594,
+      "sha256": "6b45984ca3e59985cbd526e11171d77dc90ba94e60d69ba85c6b029ff67c8d4e"
+    },
+    "clash_cymbals/preview.bin": {
+      "bytes": 1387492,
+      "sha256": "134de3d4e62b18ea8ebe72d9b38b1427af5450edff486f46a390c8b0a3a33045"
+    },
+    "clash_cymbals/arm.bin": {
+      "bytes": 1388436,
+      "sha256": "5ccc3e34da5d183d9fe373916f86387825d92b7d6e81cb0359d0639afd775de5"
+    },
+    "classical_guitar/model.usdc": {
+      "bytes": 1212177,
+      "sha256": "0c2014320b303ffc8d42b7c537fcd104a5d0dafe4ce7ca4d5cc1574cbbe849b1"
+    },
+    "classical_guitar/preview.bin": {
+      "bytes": 3303748,
+      "sha256": "dba42e2744ddedb6c0eb7f334675bef3760002fe08ab8712bf068ae92df79dea"
+    },
+    "classical_guitar/arm.bin": {
+      "bytes": 3303816,
+      "sha256": "0a01b541a7ee145c19e85b01c8dc28be44a08679961898b0a5f5170056d839b3"
+    },
+    "classical_guitar/guitar.usd.wood.png": {
+      "bytes": 4120653,
+      "sha256": "bb5093995252b07e14795b1774de8be14294519ce0b3236cb1dcea84481311ae"
+    },
+    "clavichord/model.usdc": {
+      "bytes": 853576,
+      "sha256": "26225e3c710443e26488f5634359959b00e951c76961fdd70f3cb9172ab5a31a"
+    },
+    "clavichord/preview.bin": {
+      "bytes": 2267336,
+      "sha256": "c27ae972f7905eaed774f4d26252e8f75c9ac486af22baade37eb0fb9180d9da"
+    },
+    "clavichord/arm.bin": {
+      "bytes": 2277732,
+      "sha256": "8280bd4adf2c589dd90be9a2ea3d1fdcba942b3065feab508745feca631c1c85"
+    },
+    "cor_anglais/model.usdc": {
+      "bytes": 1106706,
+      "sha256": "d0e3def580a352b52eb79ec29c3859616e454b31c474d5bd7f2e9daaade1772d"
+    },
+    "cor_anglais/preview.bin": {
+      "bytes": 2789840,
+      "sha256": "b860302e53923c6b27a8e91b7d21a762ab84a53cafa30838793b08988b7db54c"
+    },
+    "dizi/model.usdc": {
+      "bytes": 1092051,
+      "sha256": "3f16ce1ea7b27d8547269f1433a97f5f8900a5c30fc6f3c8381db6666347e3fc"
+    },
+    "dizi/preview.bin": {
+      "bytes": 2693916,
+      "sha256": "bba4301e430fdbf6ae8024d860315963d7defb20df2613e4e4e3a42b07ba1d2f"
+    },
+    "djembe/model.usdc": {
+      "bytes": 276221,
+      "sha256": "c1b0d3f71783e508955fe581b96a81d7e15f98fdebf777b022ea1a0e5c16f040"
+    },
+    "djembe/preview.bin": {
+      "bytes": 1435736,
+      "sha256": "aeda5170c8eced848b95a1971d7dd5a74940ae5f85e12798c6c6ede33e2be7b1"
+    },
+    "djembe/arm.bin": {
+      "bytes": 1409748,
+      "sha256": "2d8153738e1311842eec9bfa6f9ce99669ebb631c69acdfc62943468908efd73"
+    },
+    "double_bass/model.usdc": {
+      "bytes": 776803,
+      "sha256": "47ec79010903b52791661327fbbd6f4b753686378f72219ed91c3ff552bab42d"
+    },
+    "double_bass/preview.bin": {
+      "bytes": 2438668,
+      "sha256": "cb2b631790f84b083254605f260337bd696f6b8f2d18e53f71db657b4d2b6fa4"
+    },
+    "double_bass/arm.bin": {
+      "bytes": 2409160,
+      "sha256": "bb227f9ff45f266ed1df32fafc4b9cd44dd49dda2fbf769ddf9a9ac67bbf3fec"
+    },
+    "electric_bass/model.usdc": {
+      "bytes": 345102,
+      "sha256": "d9237ad3aaf1ba8d2d88efbdde19f0cdb0514e19ff2a0ac8c4002f37612a3241"
+    },
+    "electric_bass/preview.bin": {
+      "bytes": 1091308,
+      "sha256": "05b29dc772256be12fb8c3d2cb5c49c2c34ee5b3af2e5f080ae1bafb15247352"
+    },
+    "electric_bass/arm.bin": {
+      "bytes": 1070008,
+      "sha256": "91b100dc09656d1f778e6d294a0ead5f88c9f850d311babd56d9d2cceee4d0cd"
+    },
+    "electric_guitar/model.usdc": {
+      "bytes": 360714,
+      "sha256": "8512a5db7fd7c7292804199a8368d53af2db44cdeed6f45b6abc66d1326d3b78"
+    },
+    "electric_guitar/preview.bin": {
+      "bytes": 965468,
+      "sha256": "2a6621678b68915850df73b96004ec439693d24802afb0b1c140a021e7d7bfbc"
+    },
+    "electric_guitar/arm.bin": {
+      "bytes": 965516,
+      "sha256": "3fdae69a867178d5015e53c4d9e00233cb62ddb49522403cbc3e86a49838ce5c"
+    },
+    "erhu/model.usdc": {
+      "bytes": 101250,
+      "sha256": "ca682142b764491be13447a690b586a2c1eb055659f9a7ad43599224dec9907c"
+    },
+    "erhu/preview.bin": {
+      "bytes": 282460,
+      "sha256": "28a322f7ca1940796f8811a010458dfdb227c44a09a9e7f020cb7eebd4cf19dd"
+    },
+    "erhu/arm.bin": {
+      "bytes": 237748,
+      "sha256": "847d2bf6647afa4b7473075e8177bb61b39e02b25ce58878165a6f116714895e"
+    },
+    "flute/model.usdc": {
+      "bytes": 871794,
+      "sha256": "ef6aeb2e147a5d9015dd38bc4ab02455ffeca616dc36f79aeb0e28a6d0f44b98"
+    },
+    "flute/preview.bin": {
+      "bytes": 3394824,
+      "sha256": "aa8ec39f70ee6f8e22ae03e4f8d0a15c029d2ce86b8ee46ed0a6d3bfd5bc338b"
+    },
+    "gaohu/model.usdc": {
+      "bytes": 122464,
+      "sha256": "729a242aa095470b2f19e6bc40f90a74adde20443bd0cae7306eba7ebccb11d6"
+    },
+    "gaohu/preview.bin": {
+      "bytes": 365564,
+      "sha256": "c79be592ac6623cc8c8d26337c7535d47f2841e51d4853ff3b1be927c250af2b"
+    },
+    "gaohu/arm.bin": {
+      "bytes": 308420,
+      "sha256": "732103bf9a0699d5a5accb5e090d0a933e7951408cdf260e8894f29f2900e117"
+    },
+    "glockenspiel/model.usdc": {
+      "bytes": 638708,
+      "sha256": "e391013e335b7e56bead820024500545cd0b90373d1ecf9785df2d9459d642e2"
+    },
+    "glockenspiel/preview.bin": {
+      "bytes": 2936852,
+      "sha256": "4443bfdc07924b3177abef31503a27f15e32cfd6bcda2b24400849a69f07b13d"
+    },
+    "glockenspiel/arm.bin": {
+      "bytes": 2906168,
+      "sha256": "172ac38579eea6066a5710683acc060b0064238a206e9685c998b473837fd3fe"
+    },
+    "gong/model.usdc": {
+      "bytes": 136299,
+      "sha256": "9c855ecac4cb1a8dcb5bc75f253a9d1e4180863d91ff264742b2a59e758cf588"
+    },
+    "gong/preview.bin": {
+      "bytes": 437876,
+      "sha256": "184d195e07db571e9aebf3cd89270687592036c1c3125415126bfc326a86b3a5"
+    },
+    "gong/arm.bin": {
+      "bytes": 411696,
+      "sha256": "6d63dfdadbc230005163b9df451a00d8ddd8221453eb3ceedbf804eebf814d18"
+    },
+    "grand_piano/model.usdc": {
+      "bytes": 408765,
+      "sha256": "994589bd37dd37c418b0af4c25e5ce953d31e8cfa34fba75c3aa68b3fed67130"
+    },
+    "grand_piano/preview.bin": {
+      "bytes": 6890168,
+      "sha256": "92de4ca2f5f936e498da76106c703fd0f8e24f59b6f367591605b7682388b162"
+    },
+    "grand_piano/arm.bin": {
+      "bytes": 6937308,
+      "sha256": "4949c72ec2e15a328bc76abc979dd2ad36c886ea0dec994d7b3ff792462796e9"
+    },
+    "guanzi/model.usdc": {
+      "bytes": 367637,
+      "sha256": "ae3caa19c0c1642e6808f5985821cc8b1c152a8b4d7a6829a97e5344bddf9065"
+    },
+    "guanzi/preview.bin": {
+      "bytes": 741384,
+      "sha256": "486c5f871c536822c74d2d28693134e0d000c0f1510b63aed04e826755bfe93b"
+    },
+    "guqin/model.usdc": {
+      "bytes": 368315,
+      "sha256": "3a5e197b1de2b8503d116fd86895f38e178c9d2dd0914902b4044252075fabc1"
+    },
+    "guqin/preview.bin": {
+      "bytes": 1049944,
+      "sha256": "05ca6232b9ccaa7543c5d338913addb0580835ac578db41d537ee0f13e24983c"
+    },
+    "guqin/arm.bin": {
+      "bytes": 1025932,
+      "sha256": "eee76ce94b9c612d2d7937c798a4226d6b7a21e9e56446c03dbb2817c2d9597c"
+    },
+    "guzheng/model.usdc": {
+      "bytes": 668429,
+      "sha256": "3fc556d9ed2320ab0bf2723c4a743b3539411363e875e324a4c849fe677bb030"
+    },
+    "guzheng/preview.bin": {
+      "bytes": 1929596,
+      "sha256": "1f80413f2fed9e16a96b574fd0faa9e82b51096ff1de86c39a2d9e6976f11f88"
+    },
+    "guzheng/arm.bin": {
+      "bytes": 1923212,
+      "sha256": "82e4303ed639c143d06702ad77074a3835653edc66f8662fbcedd30ea8c2dbae"
+    },
+    "harmonica/model.usdc": {
+      "bytes": 107992,
+      "sha256": "878fba4d4bec9b3a474e283d5c9d6bd6ae04fcd45d4c97b4533e1098c3907244"
+    },
+    "harmonica/preview.bin": {
+      "bytes": 345076,
+      "sha256": "1333162bd9a8d70a1e357a0960590dc92059b9f1bb5044e113939be5d6034f1e"
+    },
+    "harp/model.usdc": {
+      "bytes": 973550,
+      "sha256": "8eed3127f6fbf47178815411ef709c809e2d8eb59e6efd9118f6c05986967c5b"
+    },
+    "harp/preview.bin": {
+      "bytes": 2788080,
+      "sha256": "6d69ed48cb5e4a413af38a9e162991407712523534c2544aad05f36254f4317f"
+    },
+    "harp/arm.bin": {
+      "bytes": 2769164,
+      "sha256": "851ba9ca2e74da23fe554b3da9ad2d465e0932defaef5861c2ded2d9723d9284"
+    },
+    "harpsichord/model.usdc": {
+      "bytes": 679876,
+      "sha256": "955680c0d10d40caf838609c9d70271c4242d4ca3bd28365170a66da3831787b"
+    },
+    "harpsichord/preview.bin": {
+      "bytes": 1754648,
+      "sha256": "c0f6b96b1e37eafec15fd49fc189b72617c5f69fe2aea97576f2d784ffe9e17f"
+    },
+    "harpsichord/arm.bin": {
+      "bytes": 1765152,
+      "sha256": "d96a90b252b308763578230d5e237f6b08a0dcbf213bb5c32f1c84222d736aaa"
+    },
+    "hi_hat/model.usdc": {
+      "bytes": 471483,
+      "sha256": "80d7ebf99cc5580c1cc8cbbfc174d59d2d43b06462e1334bdeae6f43134b874a"
+    },
+    "hi_hat/preview.bin": {
+      "bytes": 1474584,
+      "sha256": "184b6bb449b30029ec7255f705595cf8df5ff2f5cb39ac02a885e2162fcf37ae"
+    },
+    "hi_hat/arm.bin": {
+      "bytes": 1460308,
+      "sha256": "71b042a0c22130d9360f7755d3fd3cc7ce6d13df90bd46989360e7f5ba4f92eb"
+    },
+    "horn/model.usdc": {
+      "bytes": 3863565,
+      "sha256": "56624957d4545ef4792a8b52def0d872ee7ce400c3bcb5c03b80e3e28d8056de"
+    },
+    "horn/preview.bin": {
+      "bytes": 11512976,
+      "sha256": "ee9fc637a9ced783b0faf0c79a8ba14fbe35a99ba7662314a3e801541ec25ade"
+    },
+    "hulusi/model.usdc": {
+      "bytes": 740991,
+      "sha256": "79ef364dc71227804b6d5f741deaf325ece9fe4350a631aff63d14f570d9b6f5"
+    },
+    "hulusi/preview.bin": {
+      "bytes": 1581200,
+      "sha256": "65e079d4f781d51c123b73a6147a4f03c987014d7f4a9fa19e26f3bb362874e9"
+    },
+    "kalimba/model.usdc": {
+      "bytes": 103510,
+      "sha256": "b91c447d0cec7f39c414aa679fc43ae202da970c5dfdf6e8b07341196e9a1ab9"
+    },
+    "kalimba/preview.bin": {
+      "bytes": 314956,
+      "sha256": "367a2a54d5dead94943f3636c72bbeaac234996c6f8c867bc0ba332c0a06c4f2"
+    },
+    "kalimba/arm.bin": {
+      "bytes": 302036,
+      "sha256": "b50ec66b4288c0cf9423ab616e7da7c964486a4c974d6cb90ff90924bc58e04c"
+    },
+    "mandolin/model.usdc": {
+      "bytes": 567780,
+      "sha256": "ee96976561cf9d043294080adf8df61807ccaefd3ce0a903ea222eb647935c93"
+    },
+    "mandolin/preview.bin": {
+      "bytes": 1632792,
+      "sha256": "64f2abc0213d34e50c47789364bbd7332e89dbb84a10d42fc8ebfb48e635892b"
+    },
+    "mandolin/arm.bin": {
+      "bytes": 1611496,
+      "sha256": "82375825c806514ec09f07fc9ddac5744f85f809725bb85b7821e07c7e640b59"
+    },
+    "maracas/model.usdc": {
+      "bytes": 220174,
+      "sha256": "310c939315a9016d3b2d3baf75c77f0fffc86e7a0171179b0bc030493c96ae34"
+    },
+    "maracas/preview.bin": {
+      "bytes": 936120,
+      "sha256": "217740fdc5b01445687f7ff6315eabb2066019327e3189e656decc9077527c88"
+    },
+    "maracas/arm.bin": {
+      "bytes": 936196,
+      "sha256": "a554344786bd692a7c0288da83e4ea6f78bd738d37b54e68278d09c00330a2d8"
+    },
+    "marimba/model.usdc": {
+      "bytes": 1369894,
+      "sha256": "224a39fd5a68b40ebc95b4ec714682e9e978b570c25883a2021307a12028b06d"
+    },
+    "marimba/preview.bin": {
+      "bytes": 5084452,
+      "sha256": "dc9b303d7433b147cc68a17a90ed505fbbece0c8bbd41af5a96b54f2c3cd1233"
+    },
+    "marimba/arm.bin": {
+      "bytes": 5058272,
+      "sha256": "f6e22d70ee0208d447d9cdfd4adea686d426a75746ca5f20a70e0c595dc1273c"
+    },
+    "melodica/model.usdc": {
+      "bytes": 168360,
+      "sha256": "133a5b974ed8cc461afbe86483e301c492f6c175719786f4e2173d864c2481d3"
+    },
+    "melodica/preview.bin": {
+      "bytes": 638156,
+      "sha256": "98b7ecdfe407bdb4ca914b7804989a35b2761d61030d551a7c91a977412fc90d"
+    },
+    "muyu/model.usdc": {
+      "bytes": 163762,
+      "sha256": "081c6c49375291dc1df8c23ea40d685c81c40ec926f956e5acb1a36114b78595"
+    },
+    "muyu/preview.bin": {
+      "bytes": 1198312,
+      "sha256": "5e389ff7d702918f5de9af4bc842942f008783bce6f3aa2522b5919e41532f83"
+    },
+    "muyu/arm.bin": {
+      "bytes": 1142252,
+      "sha256": "35f44732bc574d370bb92a5aa73d1965376d8c7ee3e87b9d8a5a250abe822fbc"
+    },
+    "oboe/model.usdc": {
+      "bytes": 1301476,
+      "sha256": "f9e731ea2d3ea2364f0b04684b2f454fc76e55e031034fbff7be3984d288ee96"
+    },
+    "oboe/preview.bin": {
+      "bytes": 2774348,
+      "sha256": "92d28d5782dc93b0f18477287b0f5aba58a53a894b61fcd1326702f503a32f11"
+    },
+    "ocarina/model.usdc": {
+      "bytes": 613681,
+      "sha256": "d4d62a2a67721c343ac8fac975f4a99a5a7ab267dbd3314532b0c967c2dbc62b"
+    },
+    "ocarina/preview.bin": {
+      "bytes": 1071628,
+      "sha256": "bb8cf35ce6f9696e6a15048c695cce41832b6e1d90346789555a7d0e7f77053f"
+    },
+    "panpipes/model.usdc": {
+      "bytes": 143732,
+      "sha256": "9f587c08578cc3cedbddf9bf3bb2af892b216c80852616c2b7dffdb21a044646"
+    },
+    "panpipes/preview.bin": {
+      "bytes": 506776,
+      "sha256": "f0930f1053f536307c3a0a58519bd885f46695b47ee1fb92ee31cecc0308609c"
+    },
+    "piccolo/model.usdc": {
+      "bytes": 491638,
+      "sha256": "4d4456ccb264ae806e3a2fb426046ecc880fc17f16935dec9376ad34e258c662"
+    },
+    "piccolo/preview.bin": {
+      "bytes": 1467048,
+      "sha256": "5fe6e6b8f2b764020be94c51da3870d0c2aa133592b2ba51178d7e6e1296991c"
+    },
+    "pipa/model.usdc": {
+      "bytes": 378198,
+      "sha256": "cfc29ca9230f2a7c677a1199374974c5ff282fc3f5bc2f7da7aba0d45ae343e3"
+    },
+    "pipa/preview.bin": {
+      "bytes": 1145908,
+      "sha256": "0a5aafca9a5d38cc4e9eaf72a284351f199acebbc0570f5bf60258a85089d33a"
+    },
+    "pipa/arm.bin": {
+      "bytes": 1139532,
+      "sha256": "9eb52f0c68785b6454d8466d17a5f41289989a82c9cfc45cda964e524408516d"
+    },
+    "pipe_organ/model.usdc": {
+      "bytes": 122866,
+      "sha256": "4717ff9f486ef91defddb91c547e3cba6be5003340179481321b938cea1b0c1b"
+    },
+    "pipe_organ/preview.bin": {
+      "bytes": 719872,
+      "sha256": "5b3a40b6b9dc9fb5482549bf25bb6e39991c7f9a3762b160a1a3c3fbe0a90014"
+    },
+    "pipe_organ/arm.bin": {
+      "bytes": 723800,
+      "sha256": "5b2cd88c6f94c54decd697373722c419f9ce9acb6fa5e8aa4136e73f727a5abc"
+    },
+    "recorder/model.usdc": {
+      "bytes": 475018,
+      "sha256": "98558642b8f4859e409c92ce20b285f2634f9594bc868e4809abfbb466c50123"
+    },
+    "recorder/preview.bin": {
+      "bytes": 1346316,
+      "sha256": "9c6f32d9fd77b570a4a8adbe98da762f1f333cedcf927b4358cca4be307cb3f5"
+    },
+    "saxophone/model.usdc": {
+      "bytes": 1375221,
+      "sha256": "3aaf4301cac03e0536d3a3b4364a00664b58d4f7ab96708e1f044237a7416338"
+    },
+    "saxophone/preview.bin": {
+      "bytes": 3327144,
+      "sha256": "79865fb5a42f60fb10f96f5e3dfead627893630e094542448ea2fc0174c88fbf"
+    },
+    "sheng/model.usdc": {
+      "bytes": 1707031,
+      "sha256": "f26164bdb08aa31e9c62efd7513c59b84d2faaa04b88d811b2cf7bc8b1a3a3f3"
+    },
+    "sheng/preview.bin": {
+      "bytes": 3869536,
+      "sha256": "40d1b1f5e2924b673982eb7ce17dc61996a4219be127959a8d2dd4bc2d8cdd71"
+    },
+    "small_gong/model.usdc": {
+      "bytes": 177368,
+      "sha256": "c7b0ace2ee3f0cb389ed2d1dcd03a1fc07c516c645c731e708735de0467b6e9f"
+    },
+    "small_gong/preview.bin": {
+      "bytes": 533848,
+      "sha256": "d60106d3ed3ef1ff267894e3e1a6ee480e8b08625799c5844dc0b856c51998ee"
+    },
+    "small_gong/arm.bin": {
+      "bytes": 518408,
+      "sha256": "fa93f4585176a1b3635546b941c65e680918f534313d0f732c6f9f137dc9ff7d"
+    },
+    "snare/model.usdc": {
+      "bytes": 273156,
+      "sha256": "58f238a6497ed181840c48bd21e658ebe914ab13cdaa8ee58bba754bc9c8fc2a"
+    },
+    "snare/preview.bin": {
+      "bytes": 926904,
+      "sha256": "aad8c0392c8452c41906f972f169058a3c38665780ce2dbea83c3e00b73b7c13"
+    },
+    "snare/arm.bin": {
+      "bytes": 905728,
+      "sha256": "e287ed1312d883bcef94f486ed2db0801a0da5fcf71515510796261d1d0c2b0a"
+    },
+    "steel_guitar/model.usdc": {
+      "bytes": 783391,
+      "sha256": "05e96ece2861728d5f5895dad21aded94298a6eb1bef5be44121de5c7e93d702"
+    },
+    "steel_guitar/preview.bin": {
+      "bytes": 2189196,
+      "sha256": "4794b3235ec991fde17682f8b9dd0ad4c35a298c1190d66fc46ea0afa4272347"
+    },
+    "steel_guitar/arm.bin": {
+      "bytes": 2189260,
+      "sha256": "271917d7b2aecb37bcc493da1617f858e8572b8ffe1eeb7ddee029bb0bb0fe04"
+    },
+    "steel_guitar/guitar.usd.wood.png": {
+      "bytes": 4120653,
+      "sha256": "bb5093995252b07e14795b1774de8be14294519ce0b3236cb1dcea84481311ae"
+    },
+    "suona/model.usdc": {
+      "bytes": 643070,
+      "sha256": "1004a8b08134c10ceb30f25ee02846e1e3781d2afc02ba56a84dc75e7ff25d1d"
+    },
+    "suona/preview.bin": {
+      "bytes": 1314496,
+      "sha256": "1caa1b174ce9a0b7f295af12bba93671de8efada8d417001a0dcc65a990e06d5"
+    },
+    "suspended_cymbal/model.usdc": {
+      "bytes": 240175,
+      "sha256": "bdffef316af00c02b2a06508c4011743a0048d1b722f18266c9f7b4c6998f5c8"
+    },
+    "suspended_cymbal/preview.bin": {
+      "bytes": 777696,
+      "sha256": "01d1d93781d08a24d02917372982926e21f427960857e729e4ccee8a5cf41a0c"
+    },
+    "suspended_cymbal/arm.bin": {
+      "bytes": 762040,
+      "sha256": "67899eb9c83d94d8d393b9cfdff8506fb2771b6a100b34e2d1306732727690a9"
+    },
+    "tambourine/model.usdc": {
+      "bytes": 128270,
+      "sha256": "5381189d2a905f59a87c794b5e6200fdf0c751517d9d51cea0d96f1fa36be3c3"
+    },
+    "tambourine/preview.bin": {
+      "bytes": 638464,
+      "sha256": "97ff0a81b73daa1484d97bc8574fd31582c99fa2b753ece86dbdc3fb6f020e50"
+    },
+    "tambourine/arm.bin": {
+      "bytes": 625528,
+      "sha256": "25e824b0dda300636583aeaef4a0243b4aa7e6cdce0d247c3d6df6f7c451848b"
+    },
+    "tanggu/model.usdc": {
+      "bytes": 284925,
+      "sha256": "93737c625049b65bea04a42fcdde298cbf0818adf64a80eea5042f4a5a9450db"
+    },
+    "tanggu/preview.bin": {
+      "bytes": 2062864,
+      "sha256": "ad3a823d133f17a7a24d09c9eb9e777187e9a1c4ac915ba1aa32086d90eb8a83"
+    },
+    "tanggu/arm.bin": {
+      "bytes": 2036872,
+      "sha256": "e9774e5fe20750a85cb88a28313517ab99525733b8da3b7b53ab32da7d5ecd4d"
+    },
+    "timpani/model.usdc": {
+      "bytes": 160317,
+      "sha256": "82c8715267788f303402210e2d29ef1279f41a4c426992c3795fc9b1df12acdc"
+    },
+    "timpani/preview.bin": {
+      "bytes": 574952,
+      "sha256": "8e5c5488ee7e34a1b13076ac9b1a70eff066d2949d1875dd0d1898dc5a21032b"
+    },
+    "timpani/arm.bin": {
+      "bytes": 548768,
+      "sha256": "a8d286be17242539f40541ae749f829491987b25a422ceffd3cb49631215493c"
+    },
+    "tom_tom/model.usdc": {
+      "bytes": 358721,
+      "sha256": "c33d76c24d27854093a113aca33ffb1606b4940bd3bf3fb21e8c293340f51060"
+    },
+    "tom_tom/preview.bin": {
+      "bytes": 1247244,
+      "sha256": "93cf9ce2035007166a61de7f56f3f4b0999145fa9fa51031d03b423c4d2aa295"
+    },
+    "tom_tom/arm.bin": {
+      "bytes": 1221152,
+      "sha256": "2d3af87d2d757fbfbd8669af2e459c7417916dfd2d647538e353e354c3d360ee"
+    },
+    "triangle/model.usdc": {
+      "bytes": 235317,
+      "sha256": "ee2cbb07bdbfc17b892eee0c7b251d9760489330e473e87db3f02b77b01ab8fe"
+    },
+    "triangle/preview.bin": {
+      "bytes": 355924,
+      "sha256": "f9c2218e5b751075d689d5b0da39c7685a67b4197a791dee66c6d45b0739cf82"
+    },
+    "triangle/arm.bin": {
+      "bytes": 325948,
+      "sha256": "d8299fe746fc4987462c3067ff5e64b68883f919f369e7810847c995882e3db8"
+    },
+    "trombone/model.usdc": {
+      "bytes": 1213351,
+      "sha256": "d4b25d86815b69e7cce04ce343b67682678e6a289537a71c3eba16f894d14fa9"
+    },
+    "trombone/preview.bin": {
+      "bytes": 3410656,
+      "sha256": "2f68644e779b69acc579d621875925d2b2db0de9a945530ce3247634a35c84a0"
+    },
+    "trumpet/model.usdc": {
+      "bytes": 1166696,
+      "sha256": "9e989fb5b0312f2594d3f2d1fe7a55024964b78cc9d9d71c440b5c63b1125d46"
+    },
+    "trumpet/preview.bin": {
+      "bytes": 3287716,
+      "sha256": "51426f2a41a09a3bba4ab7ea5074001bb9de843e3b708c68747c3bd4aef084fc"
+    },
+    "tuba/model.usdc": {
+      "bytes": 4046802,
+      "sha256": "4a2be16abfa0e9884c7f21082ebcdfe5567874d9c75e67b9281bd8f4cfe0556f"
+    },
+    "tuba/preview.bin": {
+      "bytes": 11976852,
+      "sha256": "6c1ec6ae96e6965e42190d6ff82b4f0e81613b11b1e21cb7ad5ce6bb9fa3c1b7"
+    },
+    "tubular_bell/model.usdc": {
+      "bytes": 882017,
+      "sha256": "eb9735bd538b0251390906b5e974950846927c1504b8d4b7dac1b1465dc2741a"
+    },
+    "tubular_bell/preview.bin": {
+      "bytes": 3013924,
+      "sha256": "8d414b49d267479c1e785663dc73dfeb7d4c4c2c24dc64e7a17559cb678c47ad"
+    },
+    "tubular_bell/arm.bin": {
+      "bytes": 2991216,
+      "sha256": "474cb23b37e85979824ebbf04f5de6c9d48d088b5f83d9df423480472bc24a1b"
+    },
+    "ukulele/model.usdc": {
+      "bytes": 432628,
+      "sha256": "ae8b8166bee386bd0a48f2fe5901a075ee66bf070b901907df790bb5f65419cb"
+    },
+    "ukulele/preview.bin": {
+      "bytes": 1191276,
+      "sha256": "d5c56606a0403202f9742d1f5318fa563b20f6f42224ac57a74c792c60ac54a5"
+    },
+    "ukulele/arm.bin": {
+      "bytes": 1169980,
+      "sha256": "3486ffebc8c3895ec727e8a93320cf50a5852aa4e5e6c814d405668d4a7bbc38"
+    },
+    "upright_piano/model.usdc": {
+      "bytes": 582051,
+      "sha256": "5c95facf66a89d1330e749a680b6045bdd7c1db21889bdabd1cc787bcbcbcb84"
+    },
+    "upright_piano/preview.bin": {
+      "bytes": 5336072,
+      "sha256": "1043cd198ba9a2b5be1d7f544b7aac378b9d5281d8172b274df6fa5ec3253f30"
+    },
+    "upright_piano/arm.bin": {
+      "bytes": 5363952,
+      "sha256": "4e087ee4789cb60418280745654b63590965583d535c6bc4161be33ab05e3580"
+    },
+    "vibraphone/model.usdc": {
+      "bytes": 521217,
+      "sha256": "8e34f2ebbdfcded99e8032a7d2ad672a49627af1e6d4dc8ff5c38492366e92d0"
+    },
+    "vibraphone/preview.bin": {
+      "bytes": 2451160,
+      "sha256": "77180aca231f5763abae4e820ed68358ef9043ffdc57fcac0e5f83ce041d5625"
+    },
+    "vibraphone/arm.bin": {
+      "bytes": 2358052,
+      "sha256": "c6a3e5fefea37f14dc886aed63c8feac833775f6e64a157a38acc08ff983106f"
+    },
+    "viola/model.usdc": {
+      "bytes": 781286,
+      "sha256": "3e20cef9a8898060a1d1fc256483aa30969896fd242ee03261745ba01f0df1fe"
+    },
+    "viola/preview.bin": {
+      "bytes": 2297600,
+      "sha256": "d0af961fb2ebc17b22ffdf5d83ff9cb9520fa64bfe98693203ba2a02ddab6d6a"
+    },
+    "viola/arm.bin": {
+      "bytes": 2268296,
+      "sha256": "c8c53fa6751cc4272515d74f9917b9a0403a3e7fd209d109a3e9d217bd9d8f69"
+    },
+    "violin/model.usdc": {
+      "bytes": 755348,
+      "sha256": "2c6a255b2e67665aae48d45be01f0c1dab9a781b331000f656f9f294742e2c85"
+    },
+    "violin/preview.bin": {
+      "bytes": 2221856,
+      "sha256": "815ec2f21a649960da1bfde3dae9843339b1e39053de0d19c0fc22bde2411d97"
+    },
+    "violin/arm.bin": {
+      "bytes": 2192452,
+      "sha256": "392f6dc3c59414c1db7521269076f2c4a0f95198cc2e1a41d6762f0148f8abc6"
+    },
+    "xiao/model.usdc": {
+      "bytes": 577171,
+      "sha256": "113e98328c84d52b7f000fe1d35148b6e7490facd25b466105399df393999eda"
+    },
+    "xiao/preview.bin": {
+      "bytes": 1135108,
+      "sha256": "9075454b4340acb9edd2b38dce5e837224432391cf690f6c282f6aab0dab51d8"
+    },
+    "xylophone/model.usdc": {
+      "bytes": 652056,
+      "sha256": "c579d4e274728d3863e4909301a8b7422db6e5db6d49d3669f2f32c5b71b013b"
+    },
+    "xylophone/preview.bin": {
+      "bytes": 2844156,
+      "sha256": "a8c35267018b17555e4738d3cebe518e562cefef0ade41df1843fd3ee217df53"
+    },
+    "xylophone/arm.bin": {
+      "bytes": 2813476,
+      "sha256": "2c8d012bd433d7690ff150ad5682478700f371caf1adcba12ddc32a58ac2b16e"
+    },
+    "yangqin/model.usdc": {
+      "bytes": 1358478,
+      "sha256": "f97d35f7cf340f8a749074b7369e0ebf918103ed9f72cc92f7d53eb9a484b350"
+    },
+    "yangqin/preview.bin": {
+      "bytes": 3822264,
+      "sha256": "dc55fa12ba094c46ce73be337cb02bbeb359aab58904c0db87dd5d4832a82304"
+    },
+    "yangqin/arm.bin": {
+      "bytes": 3762764,
+      "sha256": "16cc6cb7c14d9104ce25cdb21a42221e8ce200e93134e6041876865b14969fe3"
+    },
+    "zhonghu/model.usdc": {
+      "bytes": 122462,
+      "sha256": "f7d44ddc24c2730e8bc178b1c24ecc5a6469405edba8f12574e288c9d28be38c"
+    },
+    "zhonghu/preview.bin": {
+      "bytes": 357884,
+      "sha256": "ba6c0df3435311d876b2ebf2b9829b1f74cba93efa01bb0069f76074828609ab"
+    },
+    "zhonghu/arm.bin": {
+      "bytes": 300740,
+      "sha256": "559eb07cda2ffb3796523fa14a6706459c790a21fa754e623fead98d67ae1a12"
+    },
+    "zhongruan/model.usdc": {
+      "bytes": 429114,
+      "sha256": "294c2d68f66ccbb33910330e26476424d0b5c8ad49ba9df9aa8effe92888f58a"
+    },
+    "zhongruan/preview.bin": {
+      "bytes": 1187240,
+      "sha256": "cb48b22f365015f160fd07e68ab1d2710a5f220856c97f4709e5005372bb90cb"
+    },
+    "zhongruan/arm.bin": {
+      "bytes": 1165940,
+      "sha256": "2c4d3370ff8ad7e9951f3639c3f7c6debe6a56613c723349b12beb730e3cb350"
+    }
+  }
+}

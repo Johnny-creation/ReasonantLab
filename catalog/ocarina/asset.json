@@ -1,0 +1,43 @@
+{
+  "id": "ocarina",
+  "name_zh": "陶笛",
+  "family": "气鸣",
+  "path": "instruments/ocarina/ocarina.usdz",
+  "bytes": 3399554,
+  "sha256": "c2e5184baefe650e026e6c8abbb0c65e4d818dbce4d6a599f225a0b9e7387d2e",
+  "input": "air",
+  "engine": "ocarina",
+  "mechanism_zh": "气道 · 刃口 · 压缩空气与孔颈",
+  "controls": [
+    "pressure_pa",
+    "windway_open",
+    "open_1",
+    "open_2",
+    "open_3",
+    "open_4",
+    "open_5",
+    "open_6",
+    "leak_mm2"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 10,
+  "collision_prims": 9,
+  "rigid_body_prims": 0,
+  "texture_files": 4,
+  "driver": "Voice",
+  "group": "Air",
+  "input_shape": "N x channels, supply",
+  "limitation_zh": "额外供气阻力使主窗低约4音分。缺同器多力度配对。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "有限阻容供气与负载流量反馈，风道面积、孔颈损失和腔体容积",
+    "reference": "Versilian Studios · VCSL · StdOcarina_Sus_D4.wav · 未标注 · 586.57 Hz · 同音近邻，未实测等压",
+    "reference_url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_D4.wav",
+    "reference_sha256": "af2bd7b09c74e87f7f45c957b0cde10260fe2240727bdf629e1476a85baf2d92",
+    "candidate_selected": false,
+    "js48_selected": 0.029114545814545603,
+    "js48_interactive": 0.029233991471723283
+  }
+}

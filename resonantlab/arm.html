@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResonantLab · 双臂演奏台</title><link rel="stylesheet" href="/arm.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 36 36" width="33" height="33" aria-hidden="true"><rect width="36" height="36" fill="#163c35" rx="11"/><path d="M7 16v5m5-10v15m6-20v24m6-19v14m5-10v6" stroke="#bcf0c6" stroke-width="2.6" stroke-linecap="round"/></svg> ResonantLab</div>
+<div class="subbrand">双臂演奏台</div>
+<select aria-label="切换乐器" id="picker"></select><a href="/" id="legacy">原试奏室 ↗</a>
+<button id="listen" class="primary">开启监听</button></header>
+<main>
+<section id="left">
+<div class="studio">
+<canvas id="stage" aria-label="双臂与实体乐器模型，拖动末端以移动手臂，拖动背景以旋转"></canvas>
+<div class="intro"><span id="family"></span><h1 id="title">载入工位</h1><div id="chain"></div></div>
+<div class="camera"><button id="overall">全景</button><button id="close">手部</button><button id="top">俯视</button></div>
+<div id="loading">正在连接物理引擎…</div>
+<div id="ruler"></div><div class="foot"><span id="hint">拖动指尖移动 · 拖背景旋转 · 滚轮缩放</span><button id="pause">暂停</button><button id="reset">重置</button></div>
+</div>
+<div class="lower">
+<div class="xy card"><div class="row"><b>落点微调</b><span class="dim" id="target">X / Y</span><button id="out" aria-label="缩小范围">−</button><button id="in" aria-label="放大范围">＋</button></div>
+<canvas id="map" aria-label="在顶视接触图拖动工具，双击重新居中"></canvas>
+<div class="caption">拖动改变 X / Y　·　<span id="span"></span></div></div>
+<div class="meter card"><div class="row"><b>接触与声音</b><span class="flag" id="status">待操作</span></div>
+<canvas id="scope" aria-label="原始声音的波形"></canvas>
+<div class="reads"><div>左手峰力 <strong id="f0">—</strong></div><div>右手峰力 <strong id="f1">—</strong></div><div>频谱主峰 <strong id="freq">—</strong></div></div>
+<div class="caption" id="event">等候第一次接触</div></div>
+</div>
+</section>
+<aside class="card">
+<div class="row"><b>机械臂控制</b><span id="tool" class="dim"></span></div>
+<div class="seg hands"><button id="leftArm">左臂 <i>L</i></button><button id="rightArm">右臂 <i>R</i></button></div>
+<div id="guide"></div>
+<div class="seg modes"><button id="xyz">末端移动</button><button id="joint">逐关节</button></div>
+<div class="row units"><span id="label">设定值</span><span>实际</span></div>
+<div id="axis"></div>
+<div class="row speed"><label for="speed">按键速度</label><input type="range" id="speed" min="5" max="900" value="270" step="5"><output id="v"></output></div>
+<div id="pedals"></div>
+<div id="kbd"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 平移</span><span><kbd>Q</kbd> 升 <kbd>E</kbd> 降</span><span><kbd>⇧</kbd> 微动</span></div>
+<button id="press">按住下移　Space</button>
+<div id="posebar"><button id="moveHome">返回起始位</button><button id="save">保存手位</button><button id="factory">标准位</button></div>
+<div class="caption" id="poseNote"></div>
+</aside>
+</main>
+<footer>
+<div class="row"><span id="clock">0.00 s</span><span id="perf">48 kHz</span></div>
+<label>监听音量 <input id="volume" type="range" min="0" max="150" value="50"></label>
+<div class="row"><button id="log">导出动作</button><button id="wav">导出 WAV</button><button id="help">操作说明</button></div>
+</footer>
+<dialog id="helpbox"><button id="exit">关闭</button><h2>用动作检查乐器</h2>
+<p>选好乐器后，开启监听。每件乐器的两只手都从演奏区域附近开始。切换手臂不会抬起另一只手，可以左手保持按弦，右手拨弦。</p>
+<p>在落点图上拖动来对准，或在三维画面拖动彩色指尖。按住空格向下运动，松开回到按下前高度。用 Q、E 或高度滑杆保持深度，再用 W、S 拨弦或运弓。按住 Shift 以十分之一速度微调。逐关节模式可直接调两个滑台和六个旋转关节。空格和方向控制仅在末端移动模式下启用。</p>
+<p>“保存手位”在当前浏览器为这一件乐器记住两臂的目标位置。返回起始位通过关节驱动移动，经过琴弦时可能发声。标准位清除个人手位。重置会清空余振和本次记录。</p>
+<p>灰色圆环表示设定位置。末端坐标是机械臂的实际自由端，工具受力后的接触位置可因弹性而不同。接触图显示支持的交互区域。两臂连杆间有碰撞约束，琴箱、机架与手掌等没有逐面碰撞，部分力度来自等效接触模型。声学反力用于观察，未回传为关节力矩。</p>
+<p>每块 20 毫秒。输出为仿真波形，频谱主峰不一定是基频。键盘的音名由低频谱线估计，只适用于单音。瞬时接触不保证起音，余振也能产生波形。持续发声有时需超过几个计算块。导出保留最近 60 秒的动作、接触读数与 48 kHz 单声道浮点 WAV，未经监听增益处理。超过实时预算时会提示缓冲不足。</p>
+<p>原试奏室保留全部 72 件。需要口唇、吹气的 22 件暂用原气流控制。模型能发声仅代表所测接触路径打通，音色和音准需分别与实录核验。</p>
+</dialog>
+<script id="setup" type="application/json">__SETUP__</script><script type="module" src="/arm.js"></script>
+</body></html>

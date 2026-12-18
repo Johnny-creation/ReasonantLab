@@ -1,0 +1,40 @@
+{
+  "id": "horn",
+  "name_zh": "圆号",
+  "family": "铜管",
+  "path": "instruments/horn/horn.usdz",
+  "bytes": 21221315,
+  "sha256": "b910ad3cec70112d387851f127a6a46a176f179bf71fe997a56acdf95f04cc29",
+  "input": "air",
+  "engine": "lowbrass",
+  "mechanism_zh": "圆号 · 三组旋转阀 · 盘管",
+  "controls": [
+    "pressure_pa",
+    "lip_tension_ratio",
+    "rest_gap_mm",
+    "rotor_1_deg",
+    "rotor_2_deg",
+    "rotor_3_deg"
+  ],
+  "control_hz": 2400,
+  "audio_hz": 48000,
+  "solver_sha256": "4cddfa7c1d7859f531ba7805cdce40bc281df0f2ff229b4a661d33c55da50c2c",
+  "visible_meshes": 123,
+  "collision_prims": 145,
+  "rigid_body_prims": 9,
+  "texture_files": 2,
+  "driver": "Voice",
+  "group": "Air",
+  "input_shape": "N x channels, supply",
+  "limitation_zh": "固定唇张力比较四种遮挡。降三半音仍未测得稳定基频，无多方向真值。",
+  "historical": {
+    "source": "Evidence/isaac71.json",
+    "trial_change_zh": "有限阻容供气与负载流量反馈，唇动力学与号口手掌等效遮挡",
+    "reference": "Philharmonia · french-horn_C3_1_mezzo-forte_normal.mp3 · mf · 130.58 Hz · 同音近邻，未实测等压",
+    "reference_url": "https://github.com/skratchdot/philharmonia-samples/blob/717b7de2bcae05e44aa8a3dde143c8d093b8f6c8/audio/french%20horn/french-horn_C3_1_mezzo-forte_normal.mp3",
+    "reference_sha256": "56882ce5f5dfb5b9fe8f561ffeb48d917742227ef1a8d60656053a5145fd8963",
+    "candidate_selected": false,
+    "js48_selected": 0.6234788364168528,
+    "js48_interactive": 0.6168672750945741
+  }
+}

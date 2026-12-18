@@ -1,0 +1,10 @@
+{
+  "id":"impact.triangle",
+  "action":"Hit a bent steel bar with a mallet and compare a clear miss.",
+  "conditions":{
+    "strike":{"speed":0.9, "position":0.17, "length":0.18},
+    "soft":{"speed":0.45, "position":0.17, "length":0.18},
+    "miss":{"speed":0.9, "position":0.17, "length":0.18, "miss":true}
+  },
+  "energy_tolerance":0.00002
+}

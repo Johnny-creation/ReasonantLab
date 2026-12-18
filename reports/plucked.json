@@ -1,0 +1,290 @@
+{
+  "guitar": {
+    "seat": "guitar",
+    "notes": 274,
+    "matched": 273,
+    "correct_fret_at_peak": 266,
+    "extra_physical_contacts": 0,
+    "delay_ms_p50_p95_max": [
+      1.6666666666666667,
+      5.99999999999999,
+      9.583333333333334
+    ],
+    "force_p50_p99_N": [
+      0.7099558711051941,
+      1.4527954220771788
+    ],
+    "peak_match_30c": 219,
+    "matched_cents_p10_p50_p90": [
+      -19.35976230344772,
+      -1.891871555996285,
+      18.177824138946768
+    ],
+    "audio_rms": 0.023588676005601883,
+    "audio_peak": 0.37712371349334717,
+    "matched_and_spectral_30c": 218,
+    "fret_and_spectral_30c": 212,
+    "frames": 9312,
+    "duration_s": 194,
+    "sample_rate_hz": 48000,
+    "finger_stiffness_N_per_m": 21000,
+    "source_sha256": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8",
+    "negative": {
+      "probe_actual": {
+        "max_plucking_force_N": 1.6465544700622559,
+        "max_fret_force_N": 23.291318893432617,
+        "samples": 288000,
+        "rms": 0.04282103106379509,
+        "peak": 0.37263646721839905,
+        "source_hash": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8"
+      },
+      "withdrawn": {
+        "max_plucking_force_N": 0.0,
+        "max_fret_force_N": 0.0,
+        "samples": 288000,
+        "rms": 0.0,
+        "peak": 0.0,
+        "source_hash": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8"
+      }
+    },
+    "body_check": {
+      "seat": "guitar",
+      "source_hash": "f08e8565d11f0a15c80121613d6473e20d016b53969b0dc5ddfcffbcebe658e8",
+      "frame_count": 9312,
+      "links_tested": 76,
+      "instrument_faces": 169072,
+      "triangles_sha256": "6aa33f0d717c6f6113ed480ead2c546103a3c8ff25b1b4b08d1270e2cbfe76d1",
+      "intersecting_frames": 0,
+      "hit_pairs": 0,
+      "exclusions": [
+        "static strings"
+      ],
+      "check": "triangle mesh intersections at discrete poses"
+    },
+    "additional_contacts": {
+      "total": 0,
+      "count": {},
+      "attack_wrong_events": 0,
+      "attack_both": 0,
+      "attack_wrong_only": 0,
+      "fraction_impulse": 0.0,
+      "events_by_each_neighbourhood_size": {},
+      "only_target_hits": 273,
+      "no_contact_events": 1
+    },
+    "solver_wire_capsule": {
+      "frames": 0,
+      "peak_plane_exit_mm": 0.0
+    },
+    "solver": "dual.py",
+    "render_wire_mesh": {
+      "layer_sha256": "7d1c18358ed11cf840fab6f53e2232b0660898fc8e977291a2c6be7e60427168",
+      "frames": 0,
+      "in_frustum_frames": 0,
+      "plane_exit_mm_max": 0.0,
+      "in_frustum_1080p_scale_px": 0.0
+    },
+    "max_abs_displacement_m": 0.004556344822049141,
+    "sha256": {
+      "guitar.audio.npy": "51126e72321d70c75a9eb99d7625a6d21fff4c2cb5e074e3ec57060063cb6ae9",
+      "guitar.visual.npz": "8d7614a6f90b32f812621360af17379bcac13d2ac41a115374b9f74f6d61f322",
+      "guitar.forces.npz": "7967c44df2874dbe4ae542ecf0209e60becf720452b3daa477b3114153022d72",
+      "guitar.judge.json": "538a612c76e1d51428b1491eb591a12f59438ca124baf793aa2672988bc42dfd",
+      "guitar.negative.json": "180fdee1c4faf3598aa84f7b8c1322904479e4367cb74399d17655b1c1f62509",
+      "guitar.body1.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "guitar.provenance.json": "cc5610d4735c8936fc169ecbb1bd0bd5006d9b3784c4140040773bffc1c8bfb8"
+    }
+  },
+  "bass": {
+    "seat": "bass",
+    "notes": 225,
+    "matched": 225,
+    "correct_fret_at_peak": 225,
+    "extra_physical_contacts": 0,
+    "delay_ms_p50_p95_max": [
+      4.166666666666667,
+      24.583333333333332,
+      24.583333333333332
+    ],
+    "force_p50_p99_N": [
+      5.846902847290039,
+      11.018922233581543
+    ],
+    "peak_match_30c": 225,
+    "matched_cents_p10_p50_p90": [
+      -8.660096111238074,
+      -2.849429354644936,
+      10.240302259514262
+    ],
+    "audio_rms": 0.03931897133588791,
+    "audio_peak": 0.28460612893104553,
+    "matched_and_spectral_30c": 225,
+    "fret_and_spectral_30c": 225,
+    "frames": 9312,
+    "duration_s": 194,
+    "sample_rate_hz": 48000,
+    "finger_stiffness_N_per_m": 34000,
+    "source_sha256": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663",
+    "negative": {
+      "probe_actual": {
+        "max_plucking_force_N": 10.935376167297363,
+        "max_fret_force_N": 22.476530075073242,
+        "samples": 288000,
+        "rms": 0.04098701849579811,
+        "peak": 0.2818957567214966,
+        "source_hash": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663"
+      },
+      "withdrawn": {
+        "max_plucking_force_N": 0.0,
+        "max_fret_force_N": 0.0,
+        "samples": 288000,
+        "rms": 0.0,
+        "peak": 0.0,
+        "source_hash": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663"
+      }
+    },
+    "body_check": {
+      "seat": "bass",
+      "source_hash": "04909c1e2f78c7cce78a38bb466500ead44b994df33242193ea9003e40538663",
+      "frame_count": 9312,
+      "links_tested": 76,
+      "instrument_faces": 50563,
+      "triangles_sha256": "9d487f005ded3423b98929c065c2a09c7bc300ddc6be37315aa272cd40d1b7de",
+      "intersecting_frames": 0,
+      "hit_pairs": 0,
+      "exclusions": [
+        "static strings"
+      ],
+      "check": "triangle mesh intersections at discrete poses"
+    },
+    "additional_contacts": {
+      "total": 0,
+      "count": {},
+      "attack_wrong_events": 0,
+      "attack_both": 0,
+      "attack_wrong_only": 0,
+      "fraction_impulse": 0.0,
+      "events_by_each_neighbourhood_size": {},
+      "only_target_hits": 225,
+      "no_contact_events": 0
+    },
+    "solver_wire_capsule": {
+      "frames": 0,
+      "peak_plane_exit_mm": 0.0
+    },
+    "solver": "dual.py",
+    "render_wire_mesh": {
+      "layer_sha256": "15c5e3ce1f49c76e01ed46188ef39e8273bebd894c52b3d7b2f18e5f10d1e25c",
+      "frames": 0,
+      "in_frustum_frames": 0,
+      "plane_exit_mm_max": 0.0,
+      "in_frustum_1080p_scale_px": 0.0
+    },
+    "max_abs_displacement_m": 0.005103352479636669,
+    "sha256": {
+      "bass.audio.npy": "253b78e5f53b999bd470bfad029d552ac21e59434e389b8689ed7b628f5cc3a8",
+      "bass.visual.npz": "114f0361f7806ed8cbde97df33dedd2e7a3950240d61e280d8bf26d332a21833",
+      "bass.forces.npz": "7a50a4594b9c0991083ec2d56126b205d47928796f23c74d2fa5da0e8a9f06b6",
+      "bass.judge.json": "46eb079dac65e9979c12cfa4b82c1fddb92d6a22c50f145074533fc8c3496268",
+      "bass.negative.json": "f1ac93ef81d090f597011c60b343a2650195cec7a548cd2c8aabe782e19d32a8",
+      "bass.body1.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "bass.provenance.json": "c5bee613ac4bc757af881fb1e5c8bbb0f7277ac5f47a13fb7c39af311c08a973"
+    }
+  },
+  "harp": {
+    "seat": "harp",
+    "notes": 161,
+    "matched": 161,
+    "correct_fret_at_peak": null,
+    "extra_physical_contacts": 0,
+    "delay_ms_p50_p95_max": [
+      2.9166666666666665,
+      16.666666666666668,
+      28.75
+    ],
+    "force_p50_p99_N": [
+      3.426867723464966,
+      7.608490085601806
+    ],
+    "peak_match_30c": 148,
+    "matched_cents_p10_p50_p90": [
+      -1.5289222404156881,
+      0.6571938169862477,
+      2.869349942538564
+    ],
+    "audio_rms": 0.04205982759594917,
+    "audio_peak": 0.635378360748291,
+    "matched_and_spectral_30c": 148,
+    "fret_and_spectral_30c": null,
+    "frames": 9312,
+    "duration_s": 194,
+    "sample_rate_hz": 48000,
+    "finger_stiffness_N_per_m": null,
+    "source_sha256": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9",
+    "negative": {
+      "probe_actual": {
+        "max_plucking_force_N": 4.150913715362549,
+        "max_fret_force_N": 0.0,
+        "samples": 288000,
+        "rms": 0.006293988320976496,
+        "peak": 0.07308360934257507,
+        "source_hash": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9"
+      },
+      "withdrawn": {
+        "max_plucking_force_N": 0.0,
+        "max_fret_force_N": 0.0,
+        "samples": 288000,
+        "rms": 0.0,
+        "peak": 0.0,
+        "source_hash": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9"
+      }
+    },
+    "body_check": {
+      "seat": "harp",
+      "source_hash": "203b6f52c7aaa4f08d00642cd80acb9707b06445887eb1730d1f9c74c82460a9",
+      "frame_count": 9312,
+      "links_tested": 76,
+      "instrument_faces": 117318,
+      "triangles_sha256": "32c90800dedd4356a1689f23426ac690c6037e59a40f1208425c4d744612ff0e",
+      "intersecting_frames": 0,
+      "hit_pairs": 0,
+      "exclusions": [
+        "static strings"
+      ],
+      "check": "triangle mesh intersections at discrete poses"
+    },
+    "additional_contacts": {
+      "total": 0,
+      "count": {},
+      "attack_wrong_events": 0,
+      "attack_both": 0,
+      "attack_wrong_only": 0,
+      "fraction_impulse": 0.0,
+      "events_by_each_neighbourhood_size": {},
+      "only_target_hits": 161,
+      "no_contact_events": 0
+    },
+    "solver_wire_capsule": {
+      "frames": 0,
+      "peak_plane_exit_mm": 0.0
+    },
+    "solver": "acoustics.py",
+    "render_wire_mesh": {
+      "layer_sha256": "a5443fd901c9944a8082b2a008a9a03467283a040aa5a4ba4241fac421030464",
+      "frames": 0,
+      "in_frustum_frames": 0,
+      "plane_exit_mm_max": 0.0,
+      "in_frustum_1080p_scale_px": 0.0
+    },
+    "max_abs_displacement_m": 0.005001732613891363,
+    "sha256": {
+      "harp.audio.npy": "813dab65c079b56cbcb6b5d77c45db05a742fe2d72b0d290c99fa7fcb97af774",
+      "harp.visual.npz": "112d9adea3bbe2f34630e382dcaccdb75efd1353c1b4e1454131ed3d4af83463",
+      "harp.forces.npz": "59f85bd65c17fa6b81467b87416f2cc433a3baa5d06d627fdcefe496de8539cc",
+      "harp.judge.json": "1d0f70045f1f97f5e7cf22269ba58db92f14ba58a4e053106d36b0436e3cd35c",
+      "harp.negative.json": "c6d827cc58df1ab54d9cabd5da465db3208bb80208cbb9e6c22dbd5dec2a3de7",
+      "harp.body1.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "harp.provenance.json": "4c8bf7d95271362845de40df6af044d1b4525e95664ce8b591aae7dd884220c3"
+    }
+  }
+}

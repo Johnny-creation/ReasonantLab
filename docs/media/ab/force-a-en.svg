@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" width="360" height="112" role="img">
+<title>Pluck force · A · 0.30 N</title>
+<style>
+@media (max-width:190px) {
+  .heading {font-size:31px}
+  .letter {font-size:23px;transform:translateY(2px)}
+  .bars {transform:translateX(32px) scaleX(.64)}
+  .value {font-size:32px;transform:translateY(4px)}
+}
+</style>
+<path d="M0 112V12Q0 0 12 0H348Q360 0 360 12V112Z" fill="#211d1b"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20" y="37" class="heading" fill="#fff6e8" font-size="22" font-weight="600">Pluck force</text>
+<g transform="translate(0 80)">
+<circle cx="37" r="17.5" fill="#f5bf80"/>
+<path d="M33 -7.1L44.7 0 33 7.1Z" fill="#211d1b" stroke="#211d1b" stroke-linejoin="round" stroke-width="1.5"/>
+<text class="letter" x="69" y="6" fill="#f5bf80" font-size="16" text-anchor="middle" font-weight="600">A</text>
+<g class="bars"><path d="M88 0H244" fill="none" stroke="#78654e"/>
+<path d="M89.0 -0.01V0.01M91.6 -0.01V0.01M94.2 -5.31V5.73M96.8 -4.42V5.41M99.4 -2.85V4.29M102.0 -2.43V3.92M104.6 -2.36V3.58M107.2 -2.18V3.39M109.8 -2.10V3.23M112.4 -2.11V3.06M115.0 -2.09V2.91M117.6 -2.05V2.75M120.2 -2.03V2.58M122.8 -2.03V2.44M125.4 -2.03V2.28M128.0 -2.00V2.16M130.6 -1.97V2.01M133.2 -1.91V1.86M135.8 -1.85V1.74M138.4 -1.78V1.62M141.0 -1.70V1.51M143.6 -1.62V1.39M146.2 -1.55V1.26M148.8 -1.49V1.20M151.4 -1.41V1.13M154.0 -1.32V1.05M156.6 -1.26V0.96M159.2 -1.20V0.92M161.8 -1.13V0.88M164.4 -1.06V0.84M167.0 -1.03V0.79M169.6 -1.00V0.75M172.2 -0.95V0.72M174.8 -0.91V0.69M177.4 -0.87V0.66M180.0 -0.84V0.63M182.6 -0.81V0.61M185.2 -0.78V0.61M187.8 -0.74V0.61M190.4 -0.71V0.60M193.0 -0.68V0.59M195.6 -0.64V0.57M198.2 -0.61V0.56M200.8 -0.58V0.54M203.4 -0.55V0.53M206.0 -0.52V0.51M208.6 -0.48V0.49M211.2 -0.46V0.47M213.8 -0.43V0.45M216.4 -0.40V0.43M219.0 -0.37V0.41M221.6 -0.35V0.39M224.2 -0.33V0.37M226.8 -0.31V0.35M229.4 -0.29V0.33M232.0 -0.28V0.32M234.6 -0.27V0.30M237.2 -0.26V0.29M239.8 -0.26V0.27M242.4 -0.25V0.27" stroke="#f5bf80" stroke-width="1.9" stroke-linecap="round"/></g>
+<text class="value" x="340" y="6.5" font-size="19" text-anchor="end" fill="#fff6e8">0.30 N</text>
+</g></g>
+</svg>

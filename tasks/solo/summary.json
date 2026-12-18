@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "solo.classical_guitar",
+  "bars": 115,
+  "trials": {
+    "virtual_contacts": {
+      "attacks": 946,
+      "attack_ok": 946,
+      "median_abs_cents": 1.351,
+      "max_abs_cents": 9.158,
+      "fretted": 497,
+      "internal_ge10ms": 0,
+      "internal_string_s": 0.0,
+      "tail_ge100ms": 0,
+      "windows": 6369,
+      "in_tune": 6292,
+      "supported": 6369,
+      "both": 6292,
+      "all_windows_ok": 895
+    },
+    "previous_robot": {
+      "attacks": 946,
+      "attack_ok": 946,
+      "median_abs_cents": 2.978,
+      "max_abs_cents": 9.731,
+      "fretted": 497,
+      "internal_ge10ms": 81,
+      "internal_string_s": 7.151,
+      "tail_ge100ms": 0,
+      "windows": 6369,
+      "in_tune": 6175,
+      "supported": 5873,
+      "both": 5820,
+      "all_windows_ok": 657,
+      "shift_groups": 321,
+      "reviewable": 276,
+      "extra_shift_sounds": 11
+    },
+    "final_robot": {
+      "attacks": 946,
+      "attack_ok": 946,
+      "median_abs_cents": 2.885,
+      "max_abs_cents": 9.335,
+      "fretted": 497,
+      "internal_ge10ms": 80,
+      "internal_string_s": 7.159,
+      "tail_ge100ms": 0,
+      "windows": 6369,
+      "in_tune": 6169,
+      "supported": 5872,
+      "both": 5812,
+      "all_windows_ok": 653,
+      "shift_groups": 321,
+      "reviewable": 289,
+      "extra_shift_sounds": 7
+    }
+  },
+  "balances": {
+    "voice_pairs": 107,
+    "matched_shifts": 248,
+    "independent_extra": 4,
+    "pickup_decreases_ge6dB": 7,
+    "string_decreases_ge6dB": 0,
+    "previous_robot": {
+      "melody_minus_bass_dB": -4.928,
+      "matched_confirmed": 7
+    },
+    "final_robot": {
+      "melody_minus_bass_dB": -5.322,
+      "matched_confirmed": 6
+    }
+  },
+  "onset_with_minor_contact_gaps": 4,
+  "control": {
+    "steps": 56640,
+    "finger_ticks": 64893,
+    "previous_force_mismatch": 0,
+    "previous_fret_mismatch": 0,
+    "current_force_mismatch": 59367,
+    "current_fret_mismatch": 851,
+    "same_string": {
+      "planned": 128,
+      "new_support": 123,
+      "support_overlap": 0,
+      "confirmed_before_release": 0
+    },
+    "correction_mm": 0.0684,
+    "active_correction_steps": 2491,
+    "archived_control_errors": 0
+  },
+  "geometry_and_runtime": {
+    "dof": 63,
+    "rate_hz": 240,
+    "loop_s": 243.036,
+    "real_time_factor": 0.97105,
+    "rigid_samples": 56640,
+    "rigid_overlap_gt_1um": 0,
+    "measured_speed_over_tolerance": 0,
+    "differenced_speed_over_tolerance": 3,
+    "max_differenced_excess_rad_s": 0.10082,
+    "left": {
+      "count": 17494,
+      "above_0_1_mm": 64,
+      "above_0_1_mm_and_3_N": 38,
+      "maximum_mm": 0.406568
+    },
+    "right": {
+      "count": 982,
+      "above_0_1_mm": 0,
+      "above_0_1_mm_and_3_N": 0,
+      "maximum_mm": 0.079333
+    }
+  },
+  "delivery": {
+    "duration_s": 236.0,
+    "frames": 11328,
+    "shots": 26,
+    "pcm_samples": 11328000,
+    "sample_rate_hz": 48000,
+    "frame_rate": 48,
+    "pcm_max_error_lsb": 0.753386,
+    "verified_segments": 4,
+    "archived_max_lag_samples": 0
+  }
+}
